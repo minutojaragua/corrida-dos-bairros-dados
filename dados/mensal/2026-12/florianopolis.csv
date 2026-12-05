@@ -1,0 +1,260 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Florianópolis,Abraão,apartamento,venda,10152.1,7980.5,12476.6,176,5.06,dezembro/2026
+Florianópolis,Abraão,apartamento,aluguel,42.8,34.4,52.8,51,5.06,dezembro/2026
+Florianópolis,Agronômica,apartamento,venda,15384.6,11112.6,20970.0,379,4.68,dezembro/2026
+Florianópolis,Agronômica,apartamento,aluguel,60.0,44.8,81.6,138,4.68,dezembro/2026
+Florianópolis,Alto Ribeirão Leste,apartamento,aluguel,77.6,74.4,78.1,5,,dezembro/2026
+Florianópolis,Armação,apartamento,aluguel,79.3,54.1,96.6,6,,dezembro/2026
+Florianópolis,Balneário,apartamento,venda,11256.4,8115.2,13448.9,156,4.5,dezembro/2026
+Florianópolis,Balneário,apartamento,aluguel,42.2,34.6,54.9,34,4.5,dezembro/2026
+Florianópolis,Barra da Lagoa,apartamento,venda,15918.4,12312.5,20654.6,47,6.54,dezembro/2026
+Florianópolis,Barra da Lagoa,apartamento,aluguel,86.7,76.0,87.5,5,6.54,dezembro/2026
+Florianópolis,Beiramar,apartamento,venda,17196.7,13627.9,21926.3,47,,dezembro/2026
+Florianópolis,Bom Abrigo,apartamento,venda,9833.3,8218.0,11712.6,63,5.71,dezembro/2026
+Florianópolis,Bom Abrigo,apartamento,aluguel,46.8,39.7,56.1,14,5.71,dezembro/2026
+Florianópolis,Cachoeira do Bom Jesus,apartamento,venda,12578.6,10184.0,16113.9,319,4.77,dezembro/2026
+Florianópolis,Cachoeira do Bom Jesus,apartamento,aluguel,50.0,41.6,67.4,48,4.77,dezembro/2026
+Florianópolis,Cachoeira do Bom Jesus Leste,apartamento,venda,17161.9,16874.3,17200.0,5,,dezembro/2026
+Florianópolis,Cacupé,apartamento,venda,17162.1,14257.0,20706.2,220,4.98,dezembro/2026
+Florianópolis,Cacupé,apartamento,aluguel,71.2,51.3,88.3,27,4.98,dezembro/2026
+Florianópolis,Campeche,apartamento,venda,17029.2,12667.8,21626.8,482,5.0,dezembro/2026
+Florianópolis,Campeche,apartamento,aluguel,71.0,55.5,93.4,200,5.0,dezembro/2026
+Florianópolis,Canasvieiras,apartamento,venda,12060.1,9808.3,15457.6,396,4.71,dezembro/2026
+Florianópolis,Canasvieiras,apartamento,aluguel,47.3,36.8,62.3,66,4.71,dezembro/2026
+Florianópolis,Canto,apartamento,venda,10057.5,7876.7,12603.8,137,4.74,dezembro/2026
+Florianópolis,Canto,apartamento,aluguel,39.7,34.1,48.6,36,4.74,dezembro/2026
+Florianópolis,Capoeiras,apartamento,venda,7675.8,6071.4,9529.4,209,6.46,dezembro/2026
+Florianópolis,Capoeiras,apartamento,aluguel,41.3,32.9,48.9,79,6.46,dezembro/2026
+Florianópolis,Carianos,apartamento,venda,10969.9,8517.0,13436.4,20,5.45,dezembro/2026
+Florianópolis,Carianos,apartamento,aluguel,49.8,43.5,56.4,14,5.45,dezembro/2026
+Florianópolis,Carvoeira,apartamento,venda,11035.4,8875.3,13902.4,138,5.61,dezembro/2026
+Florianópolis,Carvoeira,apartamento,aluguel,51.6,39.5,67.5,119,5.61,dezembro/2026
+Florianópolis,Centro,apartamento,venda,13822.2,9700.0,19491.5,969,5.15,dezembro/2026
+Florianópolis,Centro,apartamento,aluguel,59.3,43.8,84.6,521,5.15,dezembro/2026
+Florianópolis,Coloninha,apartamento,venda,7495.2,6891.1,8660.2,12,,dezembro/2026
+Florianópolis,Coqueiros,apartamento,venda,10618.9,7927.9,14041.9,344,5.36,dezembro/2026
+Florianópolis,Coqueiros,apartamento,aluguel,47.4,37.9,64.4,93,5.36,dezembro/2026
+Florianópolis,Córrego Grande,apartamento,venda,13042.8,10356.3,17427.8,162,4.77,dezembro/2026
+Florianópolis,Córrego Grande,apartamento,aluguel,51.8,42.6,61.8,92,4.77,dezembro/2026
+Florianópolis,Costeira do Pirajubaé,apartamento,venda,8550.7,6762.8,9317.2,7,,dezembro/2026
+Florianópolis,Daniela,apartamento,aluguel,13.8,11.2,17.1,9,,dezembro/2026
+Florianópolis,Estreito,apartamento,venda,10662.7,7911.1,13890.3,394,4.83,dezembro/2026
+Florianópolis,Estreito,apartamento,aluguel,42.9,36.5,55.7,100,4.83,dezembro/2026
+Florianópolis,Ingleses,apartamento,venda,8974.4,6250.0,12586.5,865,5.35,dezembro/2026
+Florianópolis,Ingleses,apartamento,aluguel,40.0,31.0,50.0,217,5.35,dezembro/2026
+Florianópolis,Ingleses Centro,apartamento,venda,11281.3,8326.1,13198.5,7,,dezembro/2026
+Florianópolis,Itacorubi,apartamento,venda,12393.2,9819.3,15217.3,383,5.11,dezembro/2026
+Florianópolis,Itacorubi,apartamento,aluguel,52.8,43.1,62.7,210,5.11,dezembro/2026
+Florianópolis,Itaguaçu,apartamento,venda,9770.1,7042.5,11350.5,30,,dezembro/2026
+Florianópolis,Jardim Atlântico,apartamento,venda,11333.3,8471.7,15493.5,199,5.29,dezembro/2026
+Florianópolis,Jardim Atlântico,apartamento,aluguel,50.0,43.2,67.3,48,5.29,dezembro/2026
+Florianópolis,João Paulo,apartamento,venda,16747.3,13196.2,20368.9,333,4.57,dezembro/2026
+Florianópolis,João Paulo,apartamento,aluguel,63.8,49.2,77.5,88,4.57,dezembro/2026
+Florianópolis,Jurerê,apartamento,venda,21791.0,16283.7,27908.8,608,4.19,dezembro/2026
+Florianópolis,Jurerê,apartamento,aluguel,76.0,54.2,110.6,116,4.19,dezembro/2026
+Florianópolis,Jurerê Tradicional,apartamento,venda,25000.0,22015.6,27617.4,7,,dezembro/2026
+Florianópolis,Lagoa da Conceição,apartamento,venda,14518.7,11601.1,18771.0,86,5.23,dezembro/2026
+Florianópolis,Lagoa da Conceição,apartamento,aluguel,63.3,50.8,83.1,68,5.23,dezembro/2026
+Florianópolis,Monte Verde,apartamento,venda,13986.4,10625.0,15982.1,53,4.9,dezembro/2026
+Florianópolis,Monte Verde,apartamento,aluguel,57.1,46.2,83.3,17,4.9,dezembro/2026
+Florianópolis,Morro das Pedras,apartamento,venda,14593.2,12128.3,18187.8,54,8.22,dezembro/2026
+Florianópolis,Morro das Pedras,apartamento,aluguel,100.0,69.2,129.5,19,8.22,dezembro/2026
+Florianópolis,Pantanal,apartamento,venda,11792.7,8988.3,14837.5,74,5.28,dezembro/2026
+Florianópolis,Pantanal,apartamento,aluguel,51.9,39.8,65.3,86,5.28,dezembro/2026
+Florianópolis,Pântano do Sul,apartamento,venda,13339.3,11833.3,14887.6,39,4.96,dezembro/2026
+Florianópolis,Pântano do Sul,apartamento,aluguel,55.1,48.2,66.7,20,4.96,dezembro/2026
+Florianópolis,Parque São Jorge,apartamento,venda,13170.3,12512.7,13900.9,8,,dezembro/2026
+Florianópolis,Ponta das Canas,apartamento,venda,11607.0,10566.9,14326.8,28,4.76,dezembro/2026
+Florianópolis,Ponta das Canas,apartamento,aluguel,46.0,29.5,66.7,5,4.76,dezembro/2026
+Florianópolis,Praia Brava,apartamento,venda,18461.5,13768.1,30105.5,97,3.48,dezembro/2026
+Florianópolis,Praia Brava,apartamento,aluguel,53.6,50.0,65.9,5,3.48,dezembro/2026
+Florianópolis,Ribeirão da Ilha,apartamento,venda,10292.8,8602.9,12431.2,78,6.77,dezembro/2026
+Florianópolis,Ribeirão da Ilha,apartamento,aluguel,58.1,47.6,70.8,36,6.77,dezembro/2026
+Florianópolis,Rio Tavares,apartamento,venda,14848.0,13049.6,18443.4,43,5.2,dezembro/2026
+Florianópolis,Rio Tavares,apartamento,aluguel,64.3,55.6,79.5,33,5.2,dezembro/2026
+Florianópolis,Rio Vermelho,apartamento,venda,4666.7,4074.5,6319.2,30,11.34,dezembro/2026
+Florianópolis,Rio Vermelho,apartamento,aluguel,44.1,31.5,50.2,18,11.34,dezembro/2026
+Florianópolis,Saco dos Limões,apartamento,venda,11778.8,9366.5,14527.9,70,5.87,dezembro/2026
+Florianópolis,Saco dos Limões,apartamento,aluguel,57.6,40.2,72.5,47,5.87,dezembro/2026
+Florianópolis,Saco Grande,apartamento,venda,14290.9,11189.5,18170.1,152,4.86,dezembro/2026
+Florianópolis,Saco Grande,apartamento,aluguel,57.9,46.2,80.8,74,4.86,dezembro/2026
+Florianópolis,Santa Mônica,apartamento,venda,12285.7,10084.1,13149.8,17,12.56,dezembro/2026
+Florianópolis,Santa Mônica,apartamento,aluguel,128.6,119.7,138.9,5,12.56,dezembro/2026
+Florianópolis,Santinho,apartamento,venda,11588.4,8534.5,17922.1,43,4.58,dezembro/2026
+Florianópolis,Santinho,apartamento,aluguel,44.2,34.0,56.0,10,4.58,dezembro/2026
+Florianópolis,Santo Antônio de Lisboa,apartamento,venda,16627.1,12835.5,18617.7,56,5.19,dezembro/2026
+Florianópolis,Santo Antônio de Lisboa,apartamento,aluguel,71.9,65.0,100.9,14,5.19,dezembro/2026
+Florianópolis,Trindade,apartamento,venda,11974.4,9154.6,15874.2,361,5.46,dezembro/2026
+Florianópolis,Trindade,apartamento,aluguel,54.5,43.1,81.5,223,5.46,dezembro/2026
+Florianópolis,Vargem do Bom Jesus,apartamento,venda,7166.3,6351.4,8199.8,27,6.7,dezembro/2026
+Florianópolis,Vargem do Bom Jesus,apartamento,aluguel,40.0,35.6,41.1,7,6.7,dezembro/2026
+Florianópolis,Vargem Grande,apartamento,venda,8833.3,8266.1,9524.0,15,,dezembro/2026
+Florianópolis,Vargem Pequena,apartamento,venda,10762.7,9641.0,12366.9,7,,dezembro/2026
+Florianópolis,Abraão,casa,venda,8522.7,7275.6,12895.8,32,6.87,dezembro/2026
+Florianópolis,Abraão,casa,aluguel,48.8,40.8,50.0,9,6.87,dezembro/2026
+Florianópolis,Agronômica,casa,venda,7775.6,5747.8,10588.7,71,7.22,dezembro/2026
+Florianópolis,Agronômica,casa,aluguel,46.8,40.9,56.9,24,7.22,dezembro/2026
+Florianópolis,Alto Ribeirão,casa,venda,7099.3,6434.3,8235.0,6,,dezembro/2026
+Florianópolis,Armação,casa,venda,10143.7,7816.4,14037.5,72,,dezembro/2026
+Florianópolis,Balneário,casa,venda,7675.4,5925.9,11562.5,49,7.82,dezembro/2026
+Florianópolis,Balneário,casa,aluguel,50.0,46.5,52.3,19,7.82,dezembro/2026
+Florianópolis,Barra da Lagoa,casa,venda,9428.6,5428.6,13238.1,69,7.42,dezembro/2026
+Florianópolis,Barra da Lagoa,casa,aluguel,58.3,39.7,72.7,17,7.42,dezembro/2026
+Florianópolis,Bom Abrigo,casa,venda,10000.0,6281.4,11546.4,33,,dezembro/2026
+Florianópolis,Cachoeira do Bom Jesus,casa,venda,9068.6,7500.0,10890.4,237,7.25,dezembro/2026
+Florianópolis,Cachoeira do Bom Jesus,casa,aluguel,54.8,43.0,66.5,20,7.25,dezembro/2026
+Florianópolis,Cacupé,casa,venda,13867.5,10841.2,18282.6,114,4.14,dezembro/2026
+Florianópolis,Cacupé,casa,aluguel,47.9,43.4,58.0,17,4.14,dezembro/2026
+Florianópolis,Campeche,casa,venda,10361.8,8404.4,13157.9,459,6.58,dezembro/2026
+Florianópolis,Campeche,casa,aluguel,56.8,46.7,73.7,159,6.58,dezembro/2026
+Florianópolis,Campeche Central,casa,venda,8823.5,7668.0,9217.9,5,,dezembro/2026
+Florianópolis,Canasvieiras,casa,venda,9100.3,7856.9,10641.0,149,5.38,dezembro/2026
+Florianópolis,Canasvieiras,casa,aluguel,40.8,24.1,48.4,7,5.38,dezembro/2026
+Florianópolis,Canto,casa,venda,7527.0,6216.8,9342.8,28,,dezembro/2026
+Florianópolis,Canto da Lagoa,casa,venda,13987.7,12055.8,16647.1,8,,dezembro/2026
+Florianópolis,Capoeiras,casa,venda,6291.8,4865.1,8086.7,100,6.39,dezembro/2026
+Florianópolis,Capoeiras,casa,aluguel,33.5,25.5,36.5,16,6.39,dezembro/2026
+Florianópolis,Carianos,casa,venda,6897.8,5988.0,9266.7,61,8.04,dezembro/2026
+Florianópolis,Carianos,casa,aluguel,46.2,37.1,53.9,12,8.04,dezembro/2026
+Florianópolis,Carvoeira,casa,venda,7607.7,6593.4,10000.0,33,,dezembro/2026
+Florianópolis,Centro,casa,venda,8451.2,6375.0,11075.5,100,7.0,dezembro/2026
+Florianópolis,Centro,casa,aluguel,49.3,33.3,61.7,42,7.0,dezembro/2026
+Florianópolis,Coloninha,casa,venda,6357.1,3887.1,8066.3,13,,dezembro/2026
+Florianópolis,Coqueiros,casa,venda,8150.9,6217.0,10285.0,82,6.63,dezembro/2026
+Florianópolis,Coqueiros,casa,aluguel,45.0,40.1,58.8,11,6.63,dezembro/2026
+Florianópolis,Córrego Grande,casa,venda,9689.2,8210.2,11404.6,111,5.68,dezembro/2026
+Florianópolis,Córrego Grande,casa,aluguel,45.9,36.3,54.9,16,5.68,dezembro/2026
+Florianópolis,Costeira do Pirajubaé,casa,venda,6606.1,4144.0,7643.7,12,,dezembro/2026
+Florianópolis,Daniela,casa,venda,10333.3,8771.9,12077.3,41,1.1,dezembro/2026
+Florianópolis,Daniela,casa,aluguel,9.5,6.7,14.4,62,1.1,dezembro/2026
+Florianópolis,Estreito,casa,venda,6443.5,5172.4,8000.0,69,6.05,dezembro/2026
+Florianópolis,Estreito,casa,aluguel,32.5,30.2,44.9,6,6.05,dezembro/2026
+Florianópolis,Ingleses,casa,venda,6879.1,5030.1,9049.8,602,7.08,dezembro/2026
+Florianópolis,Ingleses,casa,aluguel,40.6,28.0,52.6,47,7.08,dezembro/2026
+Florianópolis,Itacorubi,casa,venda,9904.4,7933.6,11447.2,77,4.62,dezembro/2026
+Florianópolis,Itacorubi,casa,aluguel,38.1,26.9,45.8,13,4.62,dezembro/2026
+Florianópolis,Itaguaçu,casa,venda,8955.4,7346.5,11131.1,72,6.85,dezembro/2026
+Florianópolis,Itaguaçu,casa,aluguel,51.1,39.5,55.8,11,6.85,dezembro/2026
+Florianópolis,Jardim Anchieta,casa,venda,9955.1,9316.7,10353.1,6,,dezembro/2026
+Florianópolis,Jardim Atlântico,casa,venda,5882.4,4628.5,7111.1,83,6.63,dezembro/2026
+Florianópolis,Jardim Atlântico,casa,aluguel,32.5,25.0,41.4,16,6.63,dezembro/2026
+Florianópolis,João Paulo,casa,venda,9591.3,7912.6,11681.1,80,4.83,dezembro/2026
+Florianópolis,João Paulo,casa,aluguel,38.6,33.7,45.2,15,4.83,dezembro/2026
+Florianópolis,José Mendes,casa,venda,6797.4,4556.9,7289.6,10,,dezembro/2026
+Florianópolis,Jurerê,casa,venda,16666.7,13521.5,20851.4,251,3.41,dezembro/2026
+Florianópolis,Jurerê,casa,aluguel,47.4,15.4,68.2,98,3.41,dezembro/2026
+Florianópolis,Lagoa da Conceição,casa,venda,12115.4,9170.9,15477.3,231,5.54,dezembro/2026
+Florianópolis,Lagoa da Conceição,casa,aluguel,55.9,42.9,66.7,57,5.54,dezembro/2026
+Florianópolis,Monte Verde,casa,venda,7012.1,3727.0,9355.7,16,,dezembro/2026
+Florianópolis,Morro das Pedras,casa,venda,11666.7,8782.4,14491.4,103,4.95,dezembro/2026
+Florianópolis,Morro das Pedras,casa,aluguel,48.1,35.8,54.9,16,4.95,dezembro/2026
+Florianópolis,Pantanal,casa,venda,7391.3,5642.5,9424.6,47,6.74,dezembro/2026
+Florianópolis,Pantanal,casa,aluguel,41.5,32.9,54.1,7,6.74,dezembro/2026
+Florianópolis,Pântano do Sul,casa,venda,9112.8,6583.3,10726.3,75,6.62,dezembro/2026
+Florianópolis,Pântano do Sul,casa,aluguel,50.3,37.5,61.1,17,6.62,dezembro/2026
+Florianópolis,Parque São Jorge,casa,venda,10079.3,8046.2,10993.1,20,,dezembro/2026
+Florianópolis,Ponta das Canas,casa,venda,9162.0,7398.3,10891.9,56,6.98,dezembro/2026
+Florianópolis,Ponta das Canas,casa,aluguel,53.3,37.5,55.6,5,6.98,dezembro/2026
+Florianópolis,Porto da Lagoa,casa,venda,10060.7,6635.5,14211.1,6,,dezembro/2026
+Florianópolis,Praia Brava,casa,venda,13131.3,11850.5,14243.8,17,,dezembro/2026
+Florianópolis,Praia Mole,casa,venda,17500.0,16060.8,18436.6,7,,dezembro/2026
+Florianópolis,Ratones,casa,venda,10800.0,8063.8,11743.2,27,,dezembro/2026
+Florianópolis,Ribeirão da Ilha,casa,venda,7741.9,6095.2,9875.0,133,6.71,dezembro/2026
+Florianópolis,Ribeirão da Ilha,casa,aluguel,43.3,34.0,48.8,21,6.71,dezembro/2026
+Florianópolis,Rio Tavares,casa,venda,10574.9,8246.1,12686.3,186,6.94,dezembro/2026
+Florianópolis,Rio Tavares,casa,aluguel,61.2,48.4,74.8,58,6.94,dezembro/2026
+Florianópolis,Rio Vermelho,casa,venda,5731.5,4238.1,7294.8,421,8.65,dezembro/2026
+Florianópolis,Rio Vermelho,casa,aluguel,41.3,33.1,48.0,41,8.65,dezembro/2026
+Florianópolis,Saco dos Limões,casa,venda,6824.4,5042.1,8333.3,57,7.54,dezembro/2026
+Florianópolis,Saco dos Limões,casa,aluguel,42.9,23.1,47.7,11,7.54,dezembro/2026
+Florianópolis,Saco Grande,casa,venda,8594.6,3846.2,10839.9,23,5.74,dezembro/2026
+Florianópolis,Saco Grande,casa,aluguel,41.1,34.9,44.5,10,5.74,dezembro/2026
+Florianópolis,Sambaqui,casa,venda,9500.0,7692.3,12857.1,69,5.81,dezembro/2026
+Florianópolis,Sambaqui,casa,aluguel,46.0,34.3,50.0,23,5.81,dezembro/2026
+Florianópolis,Santa Mônica,casa,venda,10738.5,9478.9,12057.7,63,6.32,dezembro/2026
+Florianópolis,Santa Mônica,casa,aluguel,56.6,45.8,71.0,22,6.32,dezembro/2026
+Florianópolis,Santinho,casa,venda,6285.7,4947.4,9312.5,16,,dezembro/2026
+Florianópolis,Santo Antônio de Lisboa,casa,venda,9110.2,7451.0,11050.7,114,5.49,dezembro/2026
+Florianópolis,Santo Antônio de Lisboa,casa,aluguel,41.7,32.3,50.2,15,5.49,dezembro/2026
+Florianópolis,Tapera,casa,venda,6486.0,4783.5,7774.6,20,,dezembro/2026
+Florianópolis,Tapera da Base,casa,venda,5292.0,3550.0,7267.4,18,,dezembro/2026
+Florianópolis,Trindade,casa,venda,7275.0,5595.8,10936.5,100,8.03,dezembro/2026
+Florianópolis,Trindade,casa,aluguel,48.7,37.4,54.3,15,8.03,dezembro/2026
+Florianópolis,Vargem do Bom Jesus,casa,venda,6907.4,6038.5,8530.7,66,,dezembro/2026
+Florianópolis,Vargem Grande,casa,venda,7607.7,5608.1,8982.9,63,,dezembro/2026
+Florianópolis,Vargem Pequena,casa,venda,8227.8,7153.1,8967.7,55,8.93,dezembro/2026
+Florianópolis,Vargem Pequena,casa,aluguel,61.2,54.4,67.8,5,8.93,dezembro/2026
+Florianópolis,Agronômica,terreno,venda,2017.4,1228.7,3207.6,16,,dezembro/2026
+Florianópolis,Armação,terreno,venda,1593.1,950.2,2088.6,10,,dezembro/2026
+Florianópolis,Balneário,terreno,venda,3992.8,3693.1,4227.6,6,,dezembro/2026
+Florianópolis,Barra da Lagoa,terreno,venda,1950.8,1496.9,2735.1,8,,dezembro/2026
+Florianópolis,Cachoeira do Bom Jesus,terreno,venda,1968.4,1496.6,2386.4,24,,dezembro/2026
+Florianópolis,Cacupé,terreno,venda,3294.3,2536.8,4145.8,27,,dezembro/2026
+Florianópolis,Campeche,terreno,venda,2967.3,2400.0,3823.4,120,,dezembro/2026
+Florianópolis,Canasvieiras,terreno,venda,1944.4,1514.5,3479.4,35,,dezembro/2026
+Florianópolis,Canto,terreno,venda,3379.3,2462.2,4444.4,9,,dezembro/2026
+Florianópolis,Capoeiras,terreno,venda,2328.3,1849.2,3579.7,30,,dezembro/2026
+Florianópolis,Carianos,terreno,venda,1517.6,1313.9,1805.6,17,,dezembro/2026
+Florianópolis,Carvoeira,terreno,venda,2250.8,2043.0,2711.2,11,,dezembro/2026
+Florianópolis,Centro,terreno,venda,2582.2,1492.5,4908.3,19,,dezembro/2026
+Florianópolis,Coqueiros,terreno,venda,1881.7,1401.5,3036.8,9,,dezembro/2026
+Florianópolis,Córrego Grande,terreno,venda,1670.0,1409.7,2487.0,27,,dezembro/2026
+Florianópolis,Estreito,terreno,venda,2906.9,2224.6,4727.2,24,,dezembro/2026
+Florianópolis,Ingleses,terreno,venda,1320.4,1022.9,2016.4,131,,dezembro/2026
+Florianópolis,Itacorubi,terreno,venda,2321.5,1602.6,2830.4,46,,dezembro/2026
+Florianópolis,Jardim Atlântico,terreno,venda,2096.8,1337.8,2673.5,23,,dezembro/2026
+Florianópolis,João Paulo,terreno,venda,2400.4,1328.7,3446.6,34,,dezembro/2026
+Florianópolis,Jurerê,terreno,venda,5569.2,4219.2,6229.5,43,,dezembro/2026
+Florianópolis,Lagoa da Conceição,terreno,venda,2517.0,1141.1,3316.3,32,,dezembro/2026
+Florianópolis,Morro das Pedras,terreno,venda,1555.6,1128.2,2100.0,9,,dezembro/2026
+Florianópolis,Pantanal,terreno,venda,1805.6,1666.7,1929.8,9,,dezembro/2026
+Florianópolis,Pântano do Sul,terreno,venda,2133.3,1788.8,2505.7,31,,dezembro/2026
+Florianópolis,Ponta das Canas,terreno,venda,2100.0,1747.3,3800.0,9,,dezembro/2026
+Florianópolis,Ratones,terreno,venda,1126.9,356.1,1564.9,47,,dezembro/2026
+Florianópolis,Ribeirão da Ilha,terreno,venda,1513.9,1019.2,1872.9,48,,dezembro/2026
+Florianópolis,Rio Tavares,terreno,venda,2566.5,1457.9,3141.3,30,,dezembro/2026
+Florianópolis,Rio Vermelho,terreno,venda,1130.5,946.8,1350.0,85,,dezembro/2026
+Florianópolis,Saco dos Limões,terreno,venda,2432.2,1250.9,5176.1,15,,dezembro/2026
+Florianópolis,Saco Grande,terreno,venda,1875.9,1393.4,2170.4,15,,dezembro/2026
+Florianópolis,Sambaqui,terreno,venda,939.8,519.0,2040.8,17,,dezembro/2026
+Florianópolis,Santa Mônica,terreno,venda,4138.9,3729.6,5322.0,5,,dezembro/2026
+Florianópolis,Santo Antônio de Lisboa,terreno,venda,1213.1,902.3,2616.3,29,,dezembro/2026
+Florianópolis,Tapera,terreno,venda,1587.3,1107.5,1616.9,5,,dezembro/2026
+Florianópolis,Tapera da Base,terreno,venda,1459.6,1288.2,1783.9,8,,dezembro/2026
+Florianópolis,Trindade,terreno,venda,2388.3,1944.4,4040.4,29,,dezembro/2026
+Florianópolis,Vargem do Bom Jesus,terreno,venda,1177.3,1083.0,1423.2,16,,dezembro/2026
+Florianópolis,Vargem Grande,terreno,venda,1155.5,780.8,1314.2,35,,dezembro/2026
+Florianópolis,Vargem Pequena,terreno,venda,1162.4,831.7,1562.0,18,,dezembro/2026
+Florianópolis,Agronômica,sala,venda,10079.4,9054.6,11658.3,8,6.52,dezembro/2026
+Florianópolis,Agronômica,sala,aluguel,54.8,42.9,58.7,8,6.52,dezembro/2026
+Florianópolis,Balneário,sala,venda,11542.7,6171.0,14577.2,10,7.01,dezembro/2026
+Florianópolis,Balneário,sala,aluguel,67.4,34.1,83.3,9,7.01,dezembro/2026
+Florianópolis,Beiramar,sala,venda,11175.0,11142.9,11428.6,5,,dezembro/2026
+Florianópolis,Cachoeira do Bom Jesus,sala,venda,14000.0,11307.0,17387.8,7,,dezembro/2026
+Florianópolis,Campeche,sala,venda,18162.1,16680.9,19172.6,10,6.82,dezembro/2026
+Florianópolis,Campeche,sala,aluguel,103.2,95.2,196.3,13,6.82,dezembro/2026
+Florianópolis,Canasvieiras,sala,venda,11013.7,8866.6,12833.1,6,,dezembro/2026
+Florianópolis,Canto,sala,venda,16336.8,11730.7,16773.7,8,5.96,dezembro/2026
+Florianópolis,Canto,sala,aluguel,81.2,80.0,87.7,15,5.96,dezembro/2026
+Florianópolis,Capoeiras,sala,venda,9459.5,7633.3,10039.2,17,5.58,dezembro/2026
+Florianópolis,Capoeiras,sala,aluguel,44.0,38.8,52.0,15,5.58,dezembro/2026
+Florianópolis,Carvoeira,sala,aluguel,57.9,52.1,63.3,5,,dezembro/2026
+Florianópolis,Centro,sala,venda,7299.6,5452.0,10755.6,208,6.53,dezembro/2026
+Florianópolis,Centro,sala,aluguel,39.7,27.6,69.4,154,6.53,dezembro/2026
+Florianópolis,Coqueiros,sala,venda,9099.4,7693.6,10304.6,8,8.0,dezembro/2026
+Florianópolis,Coqueiros,sala,aluguel,60.7,53.3,67.4,6,8.0,dezembro/2026
+Florianópolis,Estreito,sala,venda,11111.1,9210.5,14684.7,49,6.49,dezembro/2026
+Florianópolis,Estreito,sala,aluguel,60.1,48.9,78.0,44,6.49,dezembro/2026
+Florianópolis,Ingleses,sala,venda,9791.1,8519.1,12005.2,41,9.4,dezembro/2026
+Florianópolis,Ingleses,sala,aluguel,76.7,58.3,83.8,18,9.4,dezembro/2026
+Florianópolis,Itacorubi,sala,venda,9360.7,7726.6,11380.4,24,7.64,dezembro/2026
+Florianópolis,Itacorubi,sala,aluguel,59.6,53.4,68.1,15,7.64,dezembro/2026
+Florianópolis,João Paulo,sala,venda,10905.1,10179.6,12365.9,5,8.33,dezembro/2026
+Florianópolis,João Paulo,sala,aluguel,75.7,57.1,79.8,15,8.33,dezembro/2026
+Florianópolis,Jurerê,sala,aluguel,104.0,96.1,113.9,8,,dezembro/2026
+Florianópolis,Lagoa da Conceição,sala,aluguel,78.3,56.7,99.2,6,,dezembro/2026
+Florianópolis,Saco Grande,sala,venda,12400.0,11925.9,14154.0,27,6.15,dezembro/2026
+Florianópolis,Saco Grande,sala,aluguel,63.6,46.5,73.6,27,6.15,dezembro/2026
+Florianópolis,Santo Antônio de Lisboa,sala,aluguel,82.5,76.9,99.0,12,,dezembro/2026
+Florianópolis,Trindade,sala,venda,7975.4,6808.9,9577.6,46,8.59,dezembro/2026
+Florianópolis,Trindade,sala,aluguel,57.1,45.5,72.4,41,8.59,dezembro/2026

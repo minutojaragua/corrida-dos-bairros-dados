@@ -1,0 +1,28 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Araquari,Areias Pequenas,casa,venda,2742.2,2137.5,3965.3,22,,dezembro/2026
+Araquari,Barra do Itapocú,casa,venda,3543.6,2037.3,4979.6,20,,dezembro/2026
+Araquari,Centro,casa,venda,4452.1,2650.0,5526.3,33,,dezembro/2026
+Araquari,Colégio Agrícola,casa,venda,2500.0,1874.6,3255.8,9,,dezembro/2026
+Araquari,Itapocu,casa,venda,3188.8,1962.3,3700.0,6,,dezembro/2026
+Araquari,Itinga,casa,venda,4565.1,3345.3,5595.7,156,6.68,dezembro/2026
+Araquari,Itinga,casa,aluguel,25.4,22.5,30.0,29,6.68,dezembro/2026
+Araquari,Porto Grande,casa,venda,4491.5,2958.4,4948.6,19,,dezembro/2026
+Araquari,Volta Redonda,casa,venda,2491.7,2197.8,3705.1,11,,dezembro/2026
+Araquari,Centro,apartamento,aluguel,23.4,23.2,75.0,5,,dezembro/2026
+Araquari,Itinga,apartamento,venda,4692.7,3967.3,5359.3,18,7.16,dezembro/2026
+Araquari,Itinga,apartamento,aluguel,28.0,23.9,38.7,7,7.16,dezembro/2026
+Araquari,Areias Pequenas,terreno,venda,467.1,259.6,598.1,20,,dezembro/2026
+Araquari,Barra do Itapocú,terreno,venda,1470.0,681.8,1701.1,55,,dezembro/2026
+Araquari,Centro,terreno,venda,626.2,451.3,868.5,43,,dezembro/2026
+Araquari,Colégio Agrícola,terreno,venda,550.4,445.6,677.5,11,,dezembro/2026
+Araquari,Corveta,terreno,venda,259.2,198.3,332.6,15,,dezembro/2026
+Araquari,Itapocu,terreno,venda,968.9,571.4,1496.7,21,,dezembro/2026
+Araquari,Itinga,terreno,venda,745.5,579.7,948.9,100,,dezembro/2026
+Araquari,Porto Grande,terreno,venda,379.4,286.9,571.2,39,,dezembro/2026
+Araquari,Volta Redonda,terreno,venda,472.4,396.2,614.3,22,,dezembro/2026
+Araquari,Itinga,sala,aluguel,32.5,30.0,44.1,12,,dezembro/2026
+Araquari,Corveta,galpao,aluguel,28.0,23.5,29.2,19,,dezembro/2026
+Araquari,Itinga,galpao,venda,2927.0,938.2,3924.3,8,12.38,dezembro/2026
+Araquari,Itinga,galpao,aluguel,30.2,24.2,34.9,6,12.38,dezembro/2026
+Araquari,Porto Grande,galpao,aluguel,16.7,11.9,21.5,17,,dezembro/2026
+Araquari,Volta Redonda,galpao,aluguel,20.5,16.2,26.5,6,,dezembro/2026

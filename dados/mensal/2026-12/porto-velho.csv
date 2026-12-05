@@ -1,0 +1,155 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Porto Velho,Aeroclube,casa,venda,5620.1,3617.4,6839.5,86,7.43,dezembro/2026
+Porto Velho,Aeroclube,casa,aluguel,34.8,30.2,39.3,6,7.43,dezembro/2026
+Porto Velho,Agenor de Carvalho,casa,venda,2416.5,1817.5,3591.8,50,,dezembro/2026
+Porto Velho,Agenor M. de Carvalho,casa,venda,2534.6,2400.0,3071.4,17,,dezembro/2026
+Porto Velho,Alphaville,casa,venda,6843.6,5738.6,8711.7,10,,dezembro/2026
+Porto Velho,Aponiã,casa,venda,3826.1,2166.7,7471.3,121,,dezembro/2026
+Porto Velho,Areal,casa,venda,1689.2,1194.7,3021.3,15,,dezembro/2026
+Porto Velho,Bairro Industrial,casa,venda,5383.0,4333.3,6190.5,17,,dezembro/2026
+Porto Velho,Bairro Novo,casa,venda,4461.8,3829.4,5607.0,30,,dezembro/2026
+Porto Velho,Baixa União,casa,venda,2500.0,1782.1,3552.8,7,,dezembro/2026
+Porto Velho,Caiari,casa,venda,3125.0,2651.5,5675.7,9,,dezembro/2026
+Porto Velho,Caladinho,casa,venda,1771.6,1278.4,2375.0,11,,dezembro/2026
+Porto Velho,Castanheira,casa,venda,1832.5,1585.7,3147.3,23,,dezembro/2026
+Porto Velho,Centro,casa,venda,3059.1,1960.3,3725.5,18,,dezembro/2026
+Porto Velho,Cidade Jardim,casa,venda,6405.8,5338.4,7374.6,26,,dezembro/2026
+Porto Velho,Cidade Nova,casa,venda,2312.5,1453.0,2479.2,7,,dezembro/2026
+Porto Velho,Cohab,casa,venda,2527.1,2154.4,3761.9,24,,dezembro/2026
+Porto Velho,Conceição,casa,venda,1765.0,1457.6,2691.2,28,,dezembro/2026
+Porto Velho,Conjunto Alphaville,casa,venda,6000.0,4854.4,6932.8,5,,dezembro/2026
+Porto Velho,Costa e Silva,casa,venda,5892.1,3628.2,7258.5,36,5.38,dezembro/2026
+Porto Velho,Costa e Silva,casa,aluguel,26.4,24.0,34.3,5,5.38,dezembro/2026
+Porto Velho,Cuniã,casa,venda,2200.0,1733.3,2863.6,33,,dezembro/2026
+Porto Velho,Eldorado,casa,venda,3500.0,1877.4,6201.4,23,,dezembro/2026
+Porto Velho,Eletronorte,casa,venda,3101.8,1917.3,4001.3,16,,dezembro/2026
+Porto Velho,Embratel,casa,venda,2677.0,2202.4,3958.3,35,10.58,dezembro/2026
+Porto Velho,Embratel,casa,aluguel,23.6,13.8,35.2,6,10.58,dezembro/2026
+Porto Velho,Escola de Polícia,casa,venda,1533.3,1266.7,2777.8,9,,dezembro/2026
+Porto Velho,Esperança da Comunidade,casa,venda,2014.9,1681.3,3805.6,19,,dezembro/2026
+Porto Velho,Flodoaldo Pontes Pinto,casa,venda,3333.3,2400.0,4888.9,73,8.39,dezembro/2026
+Porto Velho,Flodoaldo Pontes Pinto,casa,aluguel,23.3,14.6,30.8,7,8.39,dezembro/2026
+Porto Velho,Floresta,casa,venda,2171.4,1781.2,2605.8,16,,dezembro/2026
+Porto Velho,Igarapé,casa,venda,2266.7,1714.3,3285.7,41,,dezembro/2026
+Porto Velho,Industrial,casa,venda,5871.2,4800.0,6167.3,17,,dezembro/2026
+Porto Velho,Jardim Santana,casa,venda,1350.0,1161.3,2120.0,9,,dezembro/2026
+Porto Velho,Juscelino Kubitschek,casa,venda,2100.0,1615.4,3000.0,13,,dezembro/2026
+Porto Velho,Lagoa,casa,venda,4807.7,3212.5,5954.8,55,,dezembro/2026
+Porto Velho,Lagoinha,casa,venda,2384.2,1645.8,3104.0,22,,dezembro/2026
+Porto Velho,Lagunas Residencial Club,casa,venda,6579.2,6521.7,8461.5,5,,dezembro/2026
+Porto Velho,Liberdade,casa,venda,3278.7,2293.8,4640.5,23,,dezembro/2026
+Porto Velho,Locacao Casa,casa,venda,5999.1,4864.1,6673.5,6,,dezembro/2026
+Porto Velho,Marcos Freire,casa,venda,1855.7,1365.6,5080.1,7,,dezembro/2026
+Porto Velho,Mariana,casa,venda,1600.0,1509.8,3078.0,6,,dezembro/2026
+Porto Velho,Nossa Senhora das Graças,casa,venda,3265.5,2675.0,4000.0,21,,dezembro/2026
+Porto Velho,Nova Esperança,casa,venda,4387.8,3020.1,5696.2,165,7.68,dezembro/2026
+Porto Velho,Nova Esperança,casa,aluguel,28.1,18.7,32.1,6,7.68,dezembro/2026
+Porto Velho,Nova Floresta,casa,venda,2200.0,1575.0,2816.2,21,,dezembro/2026
+Porto Velho,Nova Porto Velho,casa,venda,2545.5,2000.0,4516.1,35,,dezembro/2026
+Porto Velho,Novo Horizonte,casa,venda,3875.0,2412.5,5857.5,51,,dezembro/2026
+Porto Velho,Olaria,casa,venda,2846.2,2120.6,3824.2,22,,dezembro/2026
+Porto Velho,Panair,casa,venda,3205.1,2185.7,4582.0,14,,dezembro/2026
+Porto Velho,Pedrinhas,casa,venda,3075.2,1961.7,5347.5,24,,dezembro/2026
+Porto Velho,Planalto,casa,venda,4285.7,2185.8,5193.2,23,,dezembro/2026
+Porto Velho,Rio Madeira,casa,venda,5582.5,3809.5,6868.1,109,6.02,dezembro/2026
+Porto Velho,Rio Madeira,casa,aluguel,28.0,20.8,33.6,10,6.02,dezembro/2026
+Porto Velho,São Cristóvão,casa,venda,4202.9,2666.7,6061.7,17,,dezembro/2026
+Porto Velho,São João Bosco,casa,venda,2750.0,2154.5,4450.0,41,,dezembro/2026
+Porto Velho,São Sebastião,casa,venda,2783.3,1666.7,3000.0,5,,dezembro/2026
+Porto Velho,Socialista,casa,venda,1545.8,1438.1,1718.8,6,,dezembro/2026
+Porto Velho,Tancredo Neves,casa,venda,1250.0,1058.8,1737.7,13,,dezembro/2026
+Porto Velho,Tiradentes,casa,venda,3266.3,2339.4,4655.3,22,,dezembro/2026
+Porto Velho,Três Marias,casa,venda,2000.0,1481.9,2942.1,27,,dezembro/2026
+Porto Velho,Triângulo,casa,venda,6268.7,5600.0,7142.9,57,,dezembro/2026
+Porto Velho,Vila Eletronorte,casa,venda,1930.4,1119.8,3925.7,6,,dezembro/2026
+Porto Velho,Aeroclube,apartamento,venda,3508.6,2964.8,4500.0,8,11.87,dezembro/2026
+Porto Velho,Aeroclube,apartamento,aluguel,34.7,32.7,35.6,5,11.87,dezembro/2026
+Porto Velho,Agenor de Carvalho,apartamento,venda,4762.2,4291.2,5504.6,22,9.1,dezembro/2026
+Porto Velho,Agenor de Carvalho,apartamento,aluguel,36.1,25.7,51.7,6,9.1,dezembro/2026
+Porto Velho,Agenor M. de Carvalho,apartamento,venda,5393.3,3903.4,6264.9,7,,dezembro/2026
+Porto Velho,Aponiã,apartamento,venda,6529.9,5816.2,7307.7,10,,dezembro/2026
+Porto Velho,Bairro Industrial,apartamento,venda,5666.7,5000.0,6458.3,13,10.59,dezembro/2026
+Porto Velho,Bairro Industrial,apartamento,aluguel,50.0,40.0,53.8,5,10.59,dezembro/2026
+Porto Velho,Bairro Novo,apartamento,venda,3584.4,3198.8,3928.1,8,,dezembro/2026
+Porto Velho,Baixa União,apartamento,venda,6117.9,3842.5,7982.9,8,,dezembro/2026
+Porto Velho,Centro,apartamento,venda,5949.9,4717.8,9841.6,7,,dezembro/2026
+Porto Velho,Cohab,apartamento,venda,3555.6,3392.9,3991.4,5,,dezembro/2026
+Porto Velho,Costa e Silva,apartamento,venda,5076.8,4644.3,7284.1,10,,dezembro/2026
+Porto Velho,Embratel,apartamento,venda,6134.0,4048.4,7713.3,42,,dezembro/2026
+Porto Velho,Esperança da Comunidade,apartamento,venda,5681.8,5192.3,6481.5,9,,dezembro/2026
+Porto Velho,Flodoaldo Pontes Pinto,apartamento,venda,6406.2,5446.4,7946.3,22,8.07,dezembro/2026
+Porto Velho,Flodoaldo Pontes Pinto,apartamento,aluguel,43.1,41.1,48.3,5,8.07,dezembro/2026
+Porto Velho,Floresta,apartamento,venda,4095.7,3588.1,4849.1,10,,dezembro/2026
+Porto Velho,Igarapé,apartamento,venda,5887.3,4957.6,6245.7,14,6.69,dezembro/2026
+Porto Velho,Igarapé,apartamento,aluguel,32.8,27.8,34.0,5,6.69,dezembro/2026
+Porto Velho,Industrial,apartamento,venda,5568.4,4914.8,6449.5,23,,dezembro/2026
+Porto Velho,Lagoa,apartamento,venda,6790.0,5539.3,7366.2,33,,dezembro/2026
+Porto Velho,Lagoinha,apartamento,venda,5352.4,3888.9,5528.8,9,,dezembro/2026
+Porto Velho,Liberdade,apartamento,venda,5271.1,4469.3,6449.2,16,,dezembro/2026
+Porto Velho,Nossa Senhora das Graças,apartamento,venda,7697.8,5057.7,8905.5,16,5.28,dezembro/2026
+Porto Velho,Nossa Senhora das Graças,apartamento,aluguel,33.9,21.5,38.4,6,5.28,dezembro/2026
+Porto Velho,Nova Esperança,apartamento,venda,5126.9,4840.8,6781.6,20,9.5,dezembro/2026
+Porto Velho,Nova Esperança,apartamento,aluguel,40.6,37.4,45.9,11,9.5,dezembro/2026
+Porto Velho,Nova Porto Velho,apartamento,venda,6131.4,5078.5,7153.2,20,,dezembro/2026
+Porto Velho,Olaria,apartamento,venda,6952.9,5250.8,9155.0,70,6.61,dezembro/2026
+Porto Velho,Olaria,apartamento,aluguel,38.3,29.2,47.1,26,6.61,dezembro/2026
+Porto Velho,Pedrinhas,apartamento,venda,5107.5,4416.7,6976.7,29,9.28,dezembro/2026
+Porto Velho,Pedrinhas,apartamento,aluguel,39.5,28.7,46.0,12,9.28,dezembro/2026
+Porto Velho,Residencial Brisas do Madeira,apartamento,venda,7171.1,6776.3,7335.5,6,,dezembro/2026
+Porto Velho,Rio Madeira,apartamento,venda,6481.5,5000.0,7428.6,77,8.07,dezembro/2026
+Porto Velho,Rio Madeira,apartamento,aluguel,43.6,35.4,51.0,28,8.07,dezembro/2026
+Porto Velho,São Cristóvão,apartamento,aluguel,32.1,29.4,38.1,6,,dezembro/2026
+Porto Velho,São João Bosco,apartamento,venda,6666.7,5468.8,7952.9,25,8.59,dezembro/2026
+Porto Velho,São João Bosco,apartamento,aluguel,47.7,42.8,55.3,8,8.59,dezembro/2026
+Porto Velho,Tiradentes,apartamento,venda,7395.3,5801.2,8564.0,10,,dezembro/2026
+Porto Velho,Triângulo,apartamento,venda,4732.1,4459.5,5494.5,25,6.8,dezembro/2026
+Porto Velho,Triângulo,apartamento,aluguel,26.8,24.3,32.2,9,6.8,dezembro/2026
+Porto Velho,Aeroclube,terreno,venda,548.2,375.0,605.4,33,,dezembro/2026
+Porto Velho,Agenor de Carvalho,terreno,venda,658.3,612.5,777.8,8,,dezembro/2026
+Porto Velho,Alphaville,terreno,venda,609.1,582.1,629.6,8,,dezembro/2026
+Porto Velho,Aponiã,terreno,venda,863.3,550.9,1274.5,32,,dezembro/2026
+Porto Velho,Areal,terreno,venda,706.7,509.8,719.2,7,,dezembro/2026
+Porto Velho,Arigolândia,terreno,venda,983.0,822.2,1204.0,6,,dezembro/2026
+Porto Velho,Castanheira,terreno,venda,298.3,255.6,375.2,8,,dezembro/2026
+Porto Velho,Centro,terreno,venda,1151.4,946.9,1459.8,15,,dezembro/2026
+Porto Velho,Cidade Jardim,terreno,venda,400.0,90.0,550.0,9,,dezembro/2026
+Porto Velho,Conjunto Alphaville,terreno,venda,586.9,576.8,612.8,6,,dezembro/2026
+Porto Velho,Cuniã,terreno,venda,583.3,535.3,729.0,7,,dezembro/2026
+Porto Velho,Eldorado,terreno,venda,460.2,388.9,666.7,9,,dezembro/2026
+Porto Velho,Embratel,terreno,venda,1066.7,1053.7,1600.0,9,,dezembro/2026
+Porto Velho,Flodoaldo Pontes Pinto,terreno,venda,800.0,609.5,961.9,11,,dezembro/2026
+Porto Velho,Floresta,terreno,venda,311.6,284.8,493.3,6,,dezembro/2026
+Porto Velho,Greenville,terreno,venda,347.8,333.3,400.0,5,,dezembro/2026
+Porto Velho,Igarapé,terreno,venda,702.6,537.6,1041.7,11,,dezembro/2026
+Porto Velho,Lagoa,terreno,venda,500.0,412.5,857.5,14,,dezembro/2026
+Porto Velho,Lagoinha,terreno,venda,421.9,255.0,554.5,10,,dezembro/2026
+Porto Velho,Liberdade,terreno,venda,942.5,788.8,960.0,5,,dezembro/2026
+Porto Velho,Nossa Senhora das Graças,terreno,venda,1215.8,1172.6,1242.4,6,,dezembro/2026
+Porto Velho,Nova Esperança,terreno,venda,383.3,221.3,679.0,32,,dezembro/2026
+Porto Velho,Nova Porto Velho,terreno,venda,840.0,746.7,1136.4,5,,dezembro/2026
+Porto Velho,Novo Horizonte,terreno,venda,170.0,120.0,361.3,5,,dezembro/2026
+Porto Velho,Olaria,terreno,venda,1333.3,1059.5,1515.2,13,,dezembro/2026
+Porto Velho,Pedrinhas,terreno,venda,739.4,661.6,839.8,12,,dezembro/2026
+Porto Velho,Planalto,terreno,venda,106.7,80.0,265.6,9,,dezembro/2026
+Porto Velho,Residencial Viena,terreno,venda,266.7,83.3,383.3,5,,dezembro/2026
+Porto Velho,Rio Madeira,terreno,venda,766.7,446.8,1432.8,10,,dezembro/2026
+Porto Velho,São Cristóvão,terreno,venda,1371.4,1200.0,1597.8,7,,dezembro/2026
+Porto Velho,São João Bosco,terreno,venda,718.2,610.1,836.2,6,,dezembro/2026
+Porto Velho,Socialista,terreno,venda,250.9,150.6,488.5,10,,dezembro/2026
+Porto Velho,Teixeirão,terreno,venda,200.0,117.6,220.0,9,,dezembro/2026
+Porto Velho,Três Marias,terreno,venda,245.0,226.7,285.8,6,,dezembro/2026
+Porto Velho,Triângulo,terreno,venda,449.8,391.4,501.1,42,,dezembro/2026
+Porto Velho,Caiari,sala,aluguel,62.2,59.4,79.3,7,,dezembro/2026
+Porto Velho,Castanheira,sala,aluguel,20.0,15.0,25.0,5,,dezembro/2026
+Porto Velho,Centro,sala,aluguel,38.0,25.0,57.0,26,,dezembro/2026
+Porto Velho,Embratel,sala,aluguel,55.2,44.2,84.1,7,,dezembro/2026
+Porto Velho,Liberdade,sala,aluguel,50.5,47.1,87.7,6,,dezembro/2026
+Porto Velho,Olaria,sala,venda,10451.3,10374.8,12024.0,5,6.36,dezembro/2026
+Porto Velho,Olaria,sala,aluguel,55.4,46.7,81.3,18,6.36,dezembro/2026
+Porto Velho,São Cristóvão,sala,venda,8333.3,7237.5,8990.9,7,8.78,dezembro/2026
+Porto Velho,São Cristóvão,sala,aluguel,61.0,40.0,100.0,15,8.78,dezembro/2026
+Porto Velho,Square Office Salas Comercial,sala,venda,11000.0,11000.0,11000.0,7,9.82,dezembro/2026
+Porto Velho,Square Office Salas Comercial,sala,aluguel,90.0,90.0,90.0,7,9.82,dezembro/2026
+Porto Velho,Centro,galpao,aluguel,15.2,11.9,22.5,12,,dezembro/2026
+Porto Velho,Nova Porto Velho,galpao,aluguel,23.0,20.2,28.2,6,,dezembro/2026
+Porto Velho,São Cristóvão,galpao,aluguel,18.9,9.7,23.8,5,,dezembro/2026

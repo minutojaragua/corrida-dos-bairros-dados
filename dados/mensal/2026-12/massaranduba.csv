@@ -1,0 +1,10 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Massaranduba,Campinha,casa,venda,5151.5,3682.6,5850.2,7,,dezembro/2026
+Massaranduba,Centro,casa,venda,4088.2,2786.5,6166.7,36,,dezembro/2026
+Massaranduba,Patrimônio,casa,venda,2636.4,1198.4,4561.7,7,,dezembro/2026
+Massaranduba,Butuca,terreno,venda,463.7,364.7,585.4,5,,dezembro/2026
+Massaranduba,Campinha,terreno,venda,298.9,227.3,404.3,9,,dezembro/2026
+Massaranduba,Centro,terreno,venda,631.5,140.0,905.8,31,,dezembro/2026
+Massaranduba,Guarani Mirim,terreno,venda,150.0,60.5,296.8,7,,dezembro/2026
+Massaranduba,Patrimônio,terreno,venda,262.8,177.0,355.8,10,,dezembro/2026
+Massaranduba,Patrimônio,galpao,venda,1183.0,677.3,2328.1,8,,dezembro/2026

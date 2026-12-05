@@ -1,0 +1,19 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Timon,Boa Esperança,casa,venda,2754.7,2558.6,3022.0,6,,dezembro/2026
+Timon,Centro,casa,venda,3500.0,1701.9,3832.0,15,,dezembro/2026
+Timon,Cidade Nova,casa,venda,3166.7,2307.7,3692.3,5,,dezembro/2026
+Timon,Flores,casa,venda,2692.5,2481.4,2959.0,6,,dezembro/2026
+Timon,Jóia,casa,venda,3937.8,2631.6,4587.5,56,6.55,dezembro/2026
+Timon,Jóia,casa,aluguel,21.5,12.7,27.6,7,6.55,dezembro/2026
+Timon,Parque Alvorada,casa,venda,2621.4,2222.5,3307.0,12,,dezembro/2026
+Timon,Parque Piauí,casa,venda,2725.0,1888.4,3279.1,30,,dezembro/2026
+Timon,Parque Piauí II,casa,venda,3324.2,2992.8,3687.7,6,,dezembro/2026
+Timon,Planalto Boa Esperança,casa,venda,2602.4,2085.7,2829.5,7,,dezembro/2026
+Timon,São Benedito,casa,venda,2894.7,1200.0,3000.0,5,,dezembro/2026
+Timon,Sete Estrelas,casa,venda,2618.9,2269.7,2834.7,6,,dezembro/2026
+Timon,Mateuzinho,apartamento,venda,3157.9,2857.1,3246.8,5,,dezembro/2026
+Timon,Centro,terreno,venda,438.5,343.1,553.8,7,,dezembro/2026
+Timon,Jóia,terreno,venda,506.5,208.0,534.4,10,,dezembro/2026
+Timon,Mateuzinho,terreno,venda,390.6,275.0,541.5,5,,dezembro/2026
+Timon,Parque Piauí,terreno,venda,366.7,197.9,576.2,8,,dezembro/2026
+Timon,Reserva das Flores,terreno,venda,360.0,200.0,520.0,5,,dezembro/2026

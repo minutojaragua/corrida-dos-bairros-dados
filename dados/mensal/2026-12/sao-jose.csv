@@ -1,0 +1,123 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+São José,Areias,apartamento,venda,6337.4,5176.4,7844.8,234,7.78,dezembro/2026
+São José,Areias,apartamento,aluguel,41.1,33.2,47.0,63,7.78,dezembro/2026
+São José,Barreiros,apartamento,venda,7925.3,6539.0,9990.7,399,6.12,dezembro/2026
+São José,Barreiros,apartamento,aluguel,40.4,33.3,47.4,100,6.12,dezembro/2026
+São José,Bela Vista,apartamento,venda,6786.6,5961.8,7618.4,60,6.12,dezembro/2026
+São José,Bela Vista,apartamento,aluguel,34.6,28.8,39.8,17,6.12,dezembro/2026
+São José,Campinas,apartamento,venda,8592.9,6797.5,11129.7,646,5.81,dezembro/2026
+São José,Campinas,apartamento,aluguel,41.6,33.3,52.7,125,5.81,dezembro/2026
+São José,Centro,apartamento,venda,9124.7,7490.4,13756.4,64,5.8,dezembro/2026
+São José,Centro,apartamento,aluguel,44.1,40.3,55.3,16,5.8,dezembro/2026
+São José,Distrito Industrial,apartamento,venda,8758.4,7976.3,9185.4,8,,dezembro/2026
+São José,Fazenda Santo Antônio,apartamento,venda,7467.9,6379.9,8252.5,38,5.51,dezembro/2026
+São José,Fazenda Santo Antônio,apartamento,aluguel,34.3,29.7,44.2,25,5.51,dezembro/2026
+São José,Flor de Nápolis,apartamento,venda,6325.1,5800.9,6824.7,10,,dezembro/2026
+São José,Floresta,apartamento,venda,8930.8,7690.2,9917.6,56,,dezembro/2026
+São José,Forquilhas,apartamento,venda,6297.6,5026.6,7086.1,78,7.36,dezembro/2026
+São José,Forquilhas,apartamento,aluguel,38.6,31.2,43.3,39,7.36,dezembro/2026
+São José,Forquilhas Leste,apartamento,venda,7009.9,6709.2,7511.9,12,,dezembro/2026
+São José,Forquilhinhas,apartamento,venda,6075.3,5050.5,7142.9,53,7.25,dezembro/2026
+São José,Forquilhinhas,apartamento,aluguel,36.7,33.8,38.6,22,7.25,dezembro/2026
+São José,Ipiranga,apartamento,venda,6585.4,5583.9,7656.7,91,7.22,dezembro/2026
+São José,Ipiranga,apartamento,aluguel,39.6,32.7,47.3,42,7.22,dezembro/2026
+São José,Jardim Cidade de Florianópolis,apartamento,venda,6800.0,5974.9,7777.8,65,6.88,dezembro/2026
+São José,Jardim Cidade de Florianópolis,apartamento,aluguel,39.0,33.3,44.2,25,6.88,dezembro/2026
+São José,Kobrasol,apartamento,venda,8968.9,6744.3,11488.7,460,6.54,dezembro/2026
+São José,Kobrasol,apartamento,aluguel,48.9,37.7,59.0,103,6.54,dezembro/2026
+São José,Nossa Senhora do Rosário,apartamento,venda,7894.7,6393.2,9963.0,199,5.68,dezembro/2026
+São José,Nossa Senhora do Rosário,apartamento,aluguel,37.4,31.3,42.4,44,5.68,dezembro/2026
+São José,Picadas do Sul,apartamento,venda,5460.0,4973.2,6024.0,6,6.68,dezembro/2026
+São José,Picadas do Sul,apartamento,aluguel,30.4,27.6,35.4,8,6.68,dezembro/2026
+São José,Ponta de Baixo,apartamento,venda,5860.6,5025.9,7701.3,12,6.78,dezembro/2026
+São José,Ponta de Baixo,apartamento,aluguel,33.1,28.3,47.1,8,6.78,dezembro/2026
+São José,Potecas,apartamento,venda,5646.6,4683.4,6733.0,32,6.74,dezembro/2026
+São José,Potecas,apartamento,aluguel,31.7,26.6,45.1,10,6.74,dezembro/2026
+São José,Praia Comprida,apartamento,venda,8484.7,6294.9,11274.2,136,5.29,dezembro/2026
+São José,Praia Comprida,apartamento,aluguel,37.4,32.4,44.9,28,5.29,dezembro/2026
+São José,Real Parque,apartamento,venda,5303.0,4704.7,6106.2,38,7.69,dezembro/2026
+São José,Real Parque,apartamento,aluguel,34.0,31.0,43.5,21,7.69,dezembro/2026
+São José,Roçado,apartamento,venda,7303.4,6020.8,8750.0,97,7.62,dezembro/2026
+São José,Roçado,apartamento,aluguel,46.4,38.4,56.6,38,7.62,dezembro/2026
+São José,Serraria,apartamento,venda,6038.6,4978.0,7210.9,143,7.41,dezembro/2026
+São José,Serraria,apartamento,aluguel,37.3,32.0,43.6,51,7.41,dezembro/2026
+São José,Sertão do Maruim,apartamento,venda,6082.4,5135.1,6995.5,67,6.39,dezembro/2026
+São José,Sertão do Maruim,apartamento,aluguel,32.4,26.5,39.1,22,6.39,dezembro/2026
+São José,Areias,casa,venda,6058.5,4548.9,7209.6,128,9.01,dezembro/2026
+São José,Areias,casa,aluguel,45.5,29.7,49.3,8,9.01,dezembro/2026
+São José,Barreiros,casa,venda,5555.6,4024.8,7375.8,169,6.67,dezembro/2026
+São José,Barreiros,casa,aluguel,30.9,22.6,50.0,33,6.67,dezembro/2026
+São José,Bela Vista,casa,venda,5170.2,3572.8,7377.6,50,6.92,dezembro/2026
+São José,Bela Vista,casa,aluguel,29.8,22.1,42.3,6,6.92,dezembro/2026
+São José,Bosque das Mansões,casa,venda,10020.1,7421.3,13858.7,38,,dezembro/2026
+São José,Campinas,casa,venda,6848.6,5614.5,9043.6,20,,dezembro/2026
+São José,Ceniro Martins,casa,venda,5582.0,3690.0,7550.4,8,,dezembro/2026
+São José,Centro,casa,venda,5379.6,4316.9,7190.5,54,7.65,dezembro/2026
+São José,Centro,casa,aluguel,34.3,30.0,45.1,8,7.65,dezembro/2026
+São José,Colônia Santana,casa,venda,5135.4,3890.9,5935.6,6,,dezembro/2026
+São José,Fazenda Santo Antônio,casa,venda,5603.8,4245.4,7246.8,32,6.87,dezembro/2026
+São José,Fazenda Santo Antônio,casa,aluguel,32.1,23.5,48.7,6,6.87,dezembro/2026
+São José,Flor de Nápolis,casa,venda,3695.5,2539.2,5513.3,20,,dezembro/2026
+São José,Forquilhas,casa,venda,5250.0,3788.5,7101.8,615,8.14,dezembro/2026
+São José,Forquilhas,casa,aluguel,35.6,30.5,46.2,24,8.14,dezembro/2026
+São José,Forquilhas Leste,casa,venda,5582.3,4230.8,6804.1,45,,dezembro/2026
+São José,Forquilhas Oeste,casa,venda,4610.0,3491.8,5597.6,10,,dezembro/2026
+São José,Forquilhinhas,casa,venda,5604.4,4296.9,7066.7,113,3.83,dezembro/2026
+São José,Forquilhinhas,casa,aluguel,17.9,17.0,28.4,7,3.83,dezembro/2026
+São José,Ipiranga,casa,venda,5112.9,3644.5,6744.3,150,7.23,dezembro/2026
+São José,Ipiranga,casa,aluguel,30.8,24.9,36.3,7,7.23,dezembro/2026
+São José,Jardim Botânico,casa,venda,5768.5,4155.8,6085.3,6,,dezembro/2026
+São José,Jardim Cidade de Florianópolis,casa,venda,5281.7,3679.7,6552.4,67,,dezembro/2026
+São José,Kobrasol,casa,venda,7468.3,4644.8,9788.0,16,,dezembro/2026
+São José,Lisboa,casa,venda,4852.5,3687.4,6138.4,24,,dezembro/2026
+São José,Nossa Senhora do Rosário,casa,venda,6710.3,4852.8,7773.6,14,,dezembro/2026
+São José,Picadas do Sul,casa,venda,5375.0,4287.5,8359.4,30,,dezembro/2026
+São José,Ponta de Baixo,casa,venda,6244.4,4186.5,8525.4,40,,dezembro/2026
+São José,Potecas,casa,venda,5625.0,4303.3,6961.5,311,8.11,dezembro/2026
+São José,Potecas,casa,aluguel,38.0,35.0,46.4,11,8.11,dezembro/2026
+São José,Praia Comprida,casa,venda,6275.2,4983.3,8327.1,28,,dezembro/2026
+São José,Real Parque,casa,venda,5612.9,4450.0,6929.8,71,,dezembro/2026
+São José,Roçado,casa,venda,4300.0,3613.0,6800.0,38,,dezembro/2026
+São José,San Marino,casa,venda,5699.2,4251.1,6618.4,12,,dezembro/2026
+São José,São Luiz,casa,venda,3846.2,2369.8,5086.4,7,,dezembro/2026
+São José,Serraria,casa,venda,5000.0,3453.4,6602.8,159,7.8,dezembro/2026
+São José,Serraria,casa,aluguel,32.5,25.6,40.0,9,7.8,dezembro/2026
+São José,Sertão do Maruim,casa,venda,5524.7,4316.9,6798.7,248,6.95,dezembro/2026
+São José,Sertão do Maruim,casa,aluguel,32.0,20.0,35.2,5,6.95,dezembro/2026
+São José,Areias,terreno,venda,1013.9,892.4,1111.1,29,,dezembro/2026
+São José,Barreiros,terreno,venda,1790.3,1538.8,2197.1,60,,dezembro/2026
+São José,Bela Vista,terreno,venda,1998.5,1680.6,2063.6,7,,dezembro/2026
+São José,Bosque das Mansões,terreno,venda,2438.5,2250.1,3481.1,14,,dezembro/2026
+São José,Campinas,terreno,venda,2612.4,1687.6,3658.5,6,,dezembro/2026
+São José,Centro,terreno,venda,1301.9,1138.1,2518.0,14,,dezembro/2026
+São José,Colônia Santana,terreno,venda,720.5,539.4,1165.4,11,,dezembro/2026
+São José,Distrito Industrial,terreno,venda,902.7,825.0,938.8,6,,dezembro/2026
+São José,Fazenda Santo Antônio,terreno,venda,879.6,592.0,1045.9,8,,dezembro/2026
+São José,Forquilhas,terreno,venda,893.9,773.8,1113.2,128,,dezembro/2026
+São José,Forquilhas Leste,terreno,venda,881.2,815.3,1075.0,9,,dezembro/2026
+São José,Forquilhinhas,terreno,venda,917.0,749.3,1417.0,20,,dezembro/2026
+São José,Ipiranga,terreno,venda,1039.4,811.8,1722.7,22,,dezembro/2026
+São José,Jardim Cidade de Florianópolis,terreno,venda,1750.0,1659.7,1858.9,7,,dezembro/2026
+São José,Kobrasol,terreno,venda,3656.2,3562.0,4035.3,8,,dezembro/2026
+São José,Nossa Senhora do Rosário,terreno,venda,2320.3,1930.0,2972.5,10,,dezembro/2026
+São José,Picadas do Sul,terreno,venda,1359.8,1245.5,1678.3,7,,dezembro/2026
+São José,Ponta de Baixo,terreno,venda,1162.8,628.6,1639.2,25,,dezembro/2026
+São José,Potecas,terreno,venda,972.2,763.1,2102.3,93,,dezembro/2026
+São José,Praia Comprida,terreno,venda,2237.2,1869.1,2818.7,10,,dezembro/2026
+São José,Real Parque,terreno,venda,1112.2,950.2,1370.7,8,,dezembro/2026
+São José,Roçado,terreno,venda,1121.2,999.9,1428.7,19,,dezembro/2026
+São José,Serraria,terreno,venda,999.7,625.0,1204.9,33,,dezembro/2026
+São José,Sertão do Maruim,terreno,venda,968.7,819.5,1100.0,95,,dezembro/2026
+São José,Barreiros,sala,venda,10535.7,8181.8,11208.4,9,7.12,dezembro/2026
+São José,Barreiros,sala,aluguel,62.5,38.9,75.6,26,7.12,dezembro/2026
+São José,Bela Vista,sala,aluguel,45.0,27.8,58.3,5,,dezembro/2026
+São José,Campinas,sala,venda,10000.0,7550.8,12867.6,56,7.85,dezembro/2026
+São José,Campinas,sala,aluguel,65.4,45.1,78.8,40,7.85,dezembro/2026
+São José,Ipiranga,sala,aluguel,47.2,39.5,51.4,7,,dezembro/2026
+São José,Jardim Cidade de Florianópolis,sala,aluguel,76.7,70.0,88.0,5,,dezembro/2026
+São José,Kobrasol,sala,venda,7250.0,6639.7,8945.0,8,9.02,dezembro/2026
+São José,Kobrasol,sala,aluguel,54.5,36.7,70.8,30,9.02,dezembro/2026
+São José,Nossa Senhora do Rosário,sala,aluguel,47.9,43.5,50.4,6,,dezembro/2026
+São José,Praia Comprida,sala,aluguel,60.6,55.8,68.6,6,,dezembro/2026
+São José,Roçado,sala,aluguel,55.0,46.7,68.5,9,,dezembro/2026
+São José,Sertão do Maruim,galpao,venda,4697.1,4259.3,4761.9,5,,dezembro/2026

@@ -1,0 +1,941 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Belo Horizonte,Aarão Reis,casa,venda,3020.9,2500.0,3581.7,5,,dezembro/2026
+Belo Horizonte,Acaiaca,casa,venda,2619.4,1891.5,3156.8,10,,dezembro/2026
+Belo Horizonte,Aeroporto,casa,venda,4130.6,3509.2,5918.5,10,,dezembro/2026
+Belo Horizonte,Alípio de Melo,casa,venda,4484.8,3551.9,5878.2,175,8.43,dezembro/2026
+Belo Horizonte,Alípio de Melo,casa,aluguel,31.5,27.7,36.6,14,8.43,dezembro/2026
+Belo Horizonte,Alto Barroca,casa,venda,4416.7,3736.1,5854.9,26,6.79,dezembro/2026
+Belo Horizonte,Alto Barroca,casa,aluguel,25.0,22.3,29.6,6,6.79,dezembro/2026
+Belo Horizonte,Alto Caiçaras,casa,venda,4151.6,3028.4,5081.5,39,8.09,dezembro/2026
+Belo Horizonte,Alto Caiçaras,casa,aluguel,28.0,18.4,29.5,6,8.09,dezembro/2026
+Belo Horizonte,Alto dos Pinheiros,casa,venda,4511.3,2932.6,6221.2,25,7.18,dezembro/2026
+Belo Horizonte,Alto dos Pinheiros,casa,aluguel,27.0,24.6,27.8,8,7.18,dezembro/2026
+Belo Horizonte,Álvaro Camargos,casa,venda,5000.0,4325.6,5541.2,10,,dezembro/2026
+Belo Horizonte,Anchieta,casa,venda,6333.3,5555.6,7067.1,29,6.39,dezembro/2026
+Belo Horizonte,Anchieta,casa,aluguel,33.7,29.4,37.7,10,6.39,dezembro/2026
+Belo Horizonte,Aparecida,casa,venda,3130.4,2696.3,4160.6,38,6.59,dezembro/2026
+Belo Horizonte,Aparecida,casa,aluguel,17.2,13.9,27.5,5,6.59,dezembro/2026
+Belo Horizonte,Araguaia,casa,venda,2777.3,2036.6,3938.1,34,,dezembro/2026
+Belo Horizonte,Átila de Paiva,casa,venda,3404.3,2959.9,4866.5,11,,dezembro/2026
+Belo Horizonte,Bairro da Graça,casa,venda,3678.2,2856.7,4166.9,8,,dezembro/2026
+Belo Horizonte,Bandeirantes,casa,venda,7000.0,5447.1,8962.0,203,5.85,dezembro/2026
+Belo Horizonte,Bandeirantes,casa,aluguel,34.1,26.6,43.0,28,5.85,dezembro/2026
+Belo Horizonte,Barreiro,casa,venda,5173.9,3762.5,6319.7,82,5.87,dezembro/2026
+Belo Horizonte,Barreiro,casa,aluguel,25.3,23.2,34.8,18,5.87,dezembro/2026
+Belo Horizonte,Barro Preto,casa,venda,7483.3,5459.6,8883.3,12,4.28,dezembro/2026
+Belo Horizonte,Barro Preto,casa,aluguel,26.7,25.0,33.3,5,4.28,dezembro/2026
+Belo Horizonte,Barroca,casa,venda,4150.8,3325.9,5347.0,24,7.83,dezembro/2026
+Belo Horizonte,Barroca,casa,aluguel,27.1,16.9,32.2,12,7.83,dezembro/2026
+Belo Horizonte,Belmonte,casa,venda,2952.6,2300.0,4872.4,6,,dezembro/2026
+Belo Horizonte,Belvedere,casa,venda,9522.7,7352.7,11921.3,96,6.3,dezembro/2026
+Belo Horizonte,Belvedere,casa,aluguel,50.0,39.5,61.3,51,6.3,dezembro/2026
+Belo Horizonte,Betânia,casa,venda,4047.6,3192.2,5000.0,89,7.92,dezembro/2026
+Belo Horizonte,Betânia,casa,aluguel,26.7,22.5,32.0,16,7.92,dezembro/2026
+Belo Horizonte,Boa Viagem,casa,venda,9147.8,8717.8,9953.7,6,,dezembro/2026
+Belo Horizonte,Boa Vista,casa,venda,4027.0,2844.2,5001.8,40,6.91,dezembro/2026
+Belo Horizonte,Boa Vista,casa,aluguel,23.2,19.5,33.4,8,6.91,dezembro/2026
+Belo Horizonte,Bom Jesus,casa,venda,2643.7,2336.6,3425.7,15,,dezembro/2026
+Belo Horizonte,Bonfim,casa,venda,2905.6,2425.0,3312.5,18,,dezembro/2026
+Belo Horizonte,Bonsucesso,casa,venda,3164.3,2109.8,5874.6,10,,dezembro/2026
+Belo Horizonte,Brasil Industrial,casa,venda,3899.1,2627.1,5471.8,19,,dezembro/2026
+Belo Horizonte,Braúnas,casa,venda,5786.7,4163.9,7441.9,53,4.38,dezembro/2026
+Belo Horizonte,Braúnas,casa,aluguel,21.1,15.4,28.7,8,4.38,dezembro/2026
+Belo Horizonte,Buritis,casa,venda,9452.1,6680.6,11705.7,101,4.25,dezembro/2026
+Belo Horizonte,Buritis,casa,aluguel,33.5,25.9,44.9,16,4.25,dezembro/2026
+Belo Horizonte,Cachoeirinha,casa,venda,4088.1,3076.9,5194.2,77,,dezembro/2026
+Belo Horizonte,Caiçara-Adelaide,casa,venda,4500.0,3066.7,5303.2,37,,dezembro/2026
+Belo Horizonte,Caiçaras,casa,venda,4290.6,3047.9,5661.1,223,7.19,dezembro/2026
+Belo Horizonte,Caiçaras,casa,aluguel,25.7,18.2,33.4,18,7.19,dezembro/2026
+Belo Horizonte,Calafate,casa,venda,5904.2,4165.2,8104.2,47,,dezembro/2026
+Belo Horizonte,Califórnia,casa,venda,3292.2,2596.3,4212.1,23,7.29,dezembro/2026
+Belo Horizonte,Califórnia,casa,aluguel,20.0,17.9,30.5,11,7.29,dezembro/2026
+Belo Horizonte,Camargos,casa,venda,3943.7,3192.3,5450.0,65,,dezembro/2026
+Belo Horizonte,Campo Alegre,casa,venda,3481.8,2718.8,3713.2,10,,dezembro/2026
+Belo Horizonte,Canaã,casa,venda,4225.4,3328.6,5833.3,45,4.49,dezembro/2026
+Belo Horizonte,Canaã,casa,aluguel,15.8,14.7,16.7,6,4.49,dezembro/2026
+Belo Horizonte,Canadá,casa,venda,4943.3,3307.5,5478.9,6,,dezembro/2026
+Belo Horizonte,Candelária,casa,venda,5270.3,3629.5,6459.1,50,6.56,dezembro/2026
+Belo Horizonte,Candelária,casa,aluguel,28.8,26.4,40.6,5,6.56,dezembro/2026
+Belo Horizonte,Cardoso,casa,venda,4447.2,2964.3,5738.5,40,5.4,dezembro/2026
+Belo Horizonte,Cardoso,casa,aluguel,20.0,15.5,23.6,5,5.4,dezembro/2026
+Belo Horizonte,Carlos Prates,casa,venda,3300.7,2720.4,4214.2,79,10.47,dezembro/2026
+Belo Horizonte,Carlos Prates,casa,aluguel,28.8,20.0,32.4,6,10.47,dezembro/2026
+Belo Horizonte,Carmo,casa,aluguel,55.0,38.0,64.0,5,,dezembro/2026
+Belo Horizonte,Casa Branca,casa,venda,3864.8,3304.6,4361.1,6,,dezembro/2026
+Belo Horizonte,Castelo,casa,venda,7287.9,5945.9,9106.5,165,7.11,dezembro/2026
+Belo Horizonte,Castelo,casa,aluguel,43.2,31.8,49.4,29,7.11,dezembro/2026
+Belo Horizonte,Cenáculo,casa,venda,2895.8,2113.4,3679.1,23,,dezembro/2026
+Belo Horizonte,Centro,casa,venda,5227.3,4062.5,5492.8,6,,dezembro/2026
+Belo Horizonte,Céu Azul,casa,venda,4263.2,3181.8,5682.2,121,5.4,dezembro/2026
+Belo Horizonte,Céu Azul,casa,aluguel,19.2,14.6,25.1,16,5.4,dezembro/2026
+Belo Horizonte,Cidade Jardim,casa,venda,7772.4,6006.8,9408.3,22,,dezembro/2026
+Belo Horizonte,Cidade Nova,casa,venda,6307.8,5098.9,7545.6,20,,dezembro/2026
+Belo Horizonte,Cinquentenario,casa,venda,4365.0,3623.7,6055.0,16,,dezembro/2026
+Belo Horizonte,Colégio Batista,casa,venda,4651.6,3654.8,5088.1,40,7.53,dezembro/2026
+Belo Horizonte,Colégio Batista,casa,aluguel,29.2,17.6,36.3,5,7.53,dezembro/2026
+Belo Horizonte,Comiteco,casa,venda,6391.0,5245.1,7224.1,26,,dezembro/2026
+Belo Horizonte,Concórdia,casa,venda,3274.6,2328.0,4467.0,75,,dezembro/2026
+Belo Horizonte,Confisco,casa,venda,2661.1,2315.2,3694.4,6,,dezembro/2026
+Belo Horizonte,Conjunto Ademar Maldonado,casa,venda,3888.0,3263.8,6142.5,16,,dezembro/2026
+Belo Horizonte,Conjunto Califórnia,casa,venda,3476.0,3185.5,3898.3,9,,dezembro/2026
+Belo Horizonte,Conjunto Celso Machado,casa,venda,4871.8,3484.3,6200.5,38,,dezembro/2026
+Belo Horizonte,Conjunto Helena Antipoff,casa,venda,4666.7,3761.9,4700.8,5,,dezembro/2026
+Belo Horizonte,Conjunto Túnel Ibirité,casa,venda,3500.0,3448.3,3720.9,5,,dezembro/2026
+Belo Horizonte,Copacabana,casa,venda,5031.8,4076.3,6741.0,158,5.56,dezembro/2026
+Belo Horizonte,Copacabana,casa,aluguel,23.3,20.1,28.6,11,5.56,dezembro/2026
+Belo Horizonte,Coqueiros,casa,venda,3487.4,2705.7,4445.6,22,,dezembro/2026
+Belo Horizonte,Coração de Jesus,casa,venda,3589.4,3056.5,4738.2,6,,dezembro/2026
+Belo Horizonte,Coração Eucarístico,casa,venda,4663.5,3954.4,5758.5,14,,dezembro/2026
+Belo Horizonte,Cruzeiro,casa,venda,6000.0,4923.1,6787.0,15,,dezembro/2026
+Belo Horizonte,Diamante,casa,venda,4049.5,3071.0,5291.7,99,10.28,dezembro/2026
+Belo Horizonte,Diamante,casa,aluguel,34.7,24.0,37.1,9,10.28,dezembro/2026
+Belo Horizonte,Diamante (Barreiro),casa,venda,4378.1,2503.1,5028.6,15,,dezembro/2026
+Belo Horizonte,Dom Bosco,casa,venda,3200.0,2461.5,3926.7,37,9.68,dezembro/2026
+Belo Horizonte,Dom Bosco,casa,aluguel,25.8,21.3,29.2,5,9.68,dezembro/2026
+Belo Horizonte,Dom Cabral,casa,venda,3011.1,2562.5,4102.1,40,,dezembro/2026
+Belo Horizonte,Dom Silvério,casa,venda,3732.1,1873.2,3843.2,12,,dezembro/2026
+Belo Horizonte,Dona Clara,casa,venda,5784.2,4915.7,6955.7,99,,dezembro/2026
+Belo Horizonte,Engenho Nogueira,casa,venda,3800.0,3220.8,5031.4,7,,dezembro/2026
+Belo Horizonte,Enseada das Garças,casa,venda,10059.9,6278.6,11209.6,9,,dezembro/2026
+Belo Horizonte,Ermelinda,casa,venda,3284.1,2872.1,4163.9,18,,dezembro/2026
+Belo Horizonte,Esplanada,casa,venda,3811.7,2960.5,5277.8,57,9.22,dezembro/2026
+Belo Horizonte,Esplanada,casa,aluguel,29.3,25.2,32.0,8,9.22,dezembro/2026
+Belo Horizonte,Estoril,casa,venda,7979.5,6603.8,9136.4,31,6.23,dezembro/2026
+Belo Horizonte,Estoril,casa,aluguel,41.4,36.6,45.0,16,6.23,dezembro/2026
+Belo Horizonte,Estrela do Oriente,casa,venda,4672.4,3637.7,6029.6,12,,dezembro/2026
+Belo Horizonte,Etelvina Carneiro,casa,venda,4075.2,3282.7,6379.8,26,,dezembro/2026
+Belo Horizonte,Europa,casa,venda,4272.7,2604.9,5545.5,33,,dezembro/2026
+Belo Horizonte,Eymard,casa,venda,2348.2,1996.1,3162.5,16,,dezembro/2026
+Belo Horizonte,Fernão Dias,casa,venda,5000.0,3654.2,6862.6,95,,dezembro/2026
+Belo Horizonte,Flávio Marques Lisboa,casa,venda,4980.1,3649.4,6503.2,11,,dezembro/2026
+Belo Horizonte,Floramar,casa,venda,4402.0,2991.7,5788.3,48,6.73,dezembro/2026
+Belo Horizonte,Floramar,casa,aluguel,24.7,20.6,31.7,10,6.73,dezembro/2026
+Belo Horizonte,Floresta,casa,venda,5263.2,4466.9,6330.1,103,6.04,dezembro/2026
+Belo Horizonte,Floresta,casa,aluguel,26.5,20.2,31.2,9,6.04,dezembro/2026
+Belo Horizonte,Funcionários,casa,venda,8043.9,7456.4,10007.1,10,7.71,dezembro/2026
+Belo Horizonte,Funcionários,casa,aluguel,51.7,38.8,66.5,12,7.71,dezembro/2026
+Belo Horizonte,Gameleira,casa,venda,3280.5,2366.7,3611.6,10,,dezembro/2026
+Belo Horizonte,Garças,casa,venda,7325.1,4707.2,9810.1,97,8.24,dezembro/2026
+Belo Horizonte,Garças,casa,aluguel,50.3,30.3,56.2,11,8.24,dezembro/2026
+Belo Horizonte,Glória,casa,venda,2835.1,2100.0,4250.0,97,10.88,dezembro/2026
+Belo Horizonte,Glória,casa,aluguel,25.7,20.7,34.6,9,10.88,dezembro/2026
+Belo Horizonte,Goiânia,casa,venda,2922.0,2115.7,3816.2,63,,dezembro/2026
+Belo Horizonte,Graça,casa,venda,3866.7,3093.8,8577.7,22,5.18,dezembro/2026
+Belo Horizonte,Graça,casa,aluguel,16.7,14.8,25.5,10,5.18,dezembro/2026
+Belo Horizonte,Grajaú,casa,venda,6362.8,5106.3,7840.8,8,6.3,dezembro/2026
+Belo Horizonte,Grajaú,casa,aluguel,33.4,29.7,47.7,5,6.3,dezembro/2026
+Belo Horizonte,Guarani,casa,venda,2968.3,2123.0,4071.4,24,,dezembro/2026
+Belo Horizonte,Gutierrez,casa,venda,6857.1,4838.7,8988.8,9,,dezembro/2026
+Belo Horizonte,Havaí,casa,venda,4830.8,3549.4,6000.0,49,6.86,dezembro/2026
+Belo Horizonte,Havaí,casa,aluguel,27.6,22.8,34.6,8,6.86,dezembro/2026
+Belo Horizonte,Heliópolis,casa,venda,3862.1,3133.3,4822.4,43,,dezembro/2026
+Belo Horizonte,Horto,casa,venda,3847.2,3098.7,4135.4,12,,dezembro/2026
+Belo Horizonte,Horto Florestal,casa,venda,3014.4,2023.8,4835.9,17,21.78,dezembro/2026
+Belo Horizonte,Horto Florestal,casa,aluguel,54.7,37.8,71.4,7,21.78,dezembro/2026
+Belo Horizonte,Inconfidência,casa,venda,2607.9,2083.3,3166.2,30,,dezembro/2026
+Belo Horizonte,Indaiá,casa,venda,4422.2,3257.1,5602.8,20,,dezembro/2026
+Belo Horizonte,Independência,casa,venda,1611.1,1062.8,2281.4,11,,dezembro/2026
+Belo Horizonte,Ipê,casa,venda,4099.3,2579.9,4836.7,12,,dezembro/2026
+Belo Horizonte,Ipiranga,casa,venda,4524.4,3840.7,5891.1,40,,dezembro/2026
+Belo Horizonte,Itaipu,casa,venda,3522.0,2896.2,3983.5,16,,dezembro/2026
+Belo Horizonte,Itapoã,casa,venda,5701.8,4464.3,7474.2,165,7.18,dezembro/2026
+Belo Horizonte,Itapoã,casa,aluguel,34.1,20.6,46.6,18,7.18,dezembro/2026
+Belo Horizonte,Jaqueline,casa,venda,3208.3,2192.0,3999.3,54,7.85,dezembro/2026
+Belo Horizonte,Jaqueline,casa,aluguel,21.0,17.5,25.8,6,7.85,dezembro/2026
+Belo Horizonte,Jaraguá,casa,venda,7035.0,5359.6,8894.2,28,,dezembro/2026
+Belo Horizonte,Jardim Alvorada,casa,venda,3127.6,2657.0,3715.6,10,,dezembro/2026
+Belo Horizonte,Jardim América,casa,venda,3310.5,2422.2,4918.2,52,,dezembro/2026
+Belo Horizonte,Jardim Atlântico,casa,venda,5958.6,4882.6,7089.3,84,,dezembro/2026
+Belo Horizonte,Jardim dos Comerciários (Venda Nova),casa,venda,2416.7,1612.5,3964.3,24,,dezembro/2026
+Belo Horizonte,Jardim Felicidade,casa,venda,2315.8,2083.3,4860.0,5,,dezembro/2026
+Belo Horizonte,Jardim Guanabara,casa,venda,4064.1,2241.5,5585.8,42,,dezembro/2026
+Belo Horizonte,Jardim Leblon,casa,venda,4339.6,3573.8,5994.4,111,5.53,dezembro/2026
+Belo Horizonte,Jardim Leblon,casa,aluguel,20.0,18.3,26.4,7,5.53,dezembro/2026
+Belo Horizonte,Jardim Montanhês,casa,venda,3763.1,3252.7,4920.2,14,,dezembro/2026
+Belo Horizonte,Jardim Pirineus,casa,venda,2508.4,1330.8,2981.7,5,,dezembro/2026
+Belo Horizonte,Jardim São José,casa,venda,2321.4,1860.5,3000.0,5,,dezembro/2026
+Belo Horizonte,Jardim Vitória,casa,venda,2828.9,2133.3,4233.3,85,,dezembro/2026
+Belo Horizonte,Jardinópolis,casa,aluguel,23.1,21.1,26.2,5,,dezembro/2026
+Belo Horizonte,João Pinheiro,casa,venda,3446.7,2324.2,4933.3,53,,dezembro/2026
+Belo Horizonte,Juliana,casa,venda,2948.6,2089.0,3948.7,42,,dezembro/2026
+Belo Horizonte,Lagoa,casa,venda,2682.7,1650.0,3187.5,8,,dezembro/2026
+Belo Horizonte,Lagoinha,casa,venda,3198.2,2086.5,3723.7,38,,dezembro/2026
+Belo Horizonte,Lagoinha Leblon,casa,venda,4693.9,3038.2,5229.3,12,,dezembro/2026
+Belo Horizonte,Letícia,casa,venda,4362.7,3000.0,5953.1,64,,dezembro/2026
+Belo Horizonte,Liberdade,casa,venda,5313.7,4375.0,6344.3,56,6.41,dezembro/2026
+Belo Horizonte,Liberdade,casa,aluguel,28.4,21.2,30.6,6,6.41,dezembro/2026
+Belo Horizonte,Lindéia,casa,venda,3160.0,2051.9,4166.7,17,,dezembro/2026
+Belo Horizonte,Lourdes,casa,venda,11274.5,8174.6,12380.8,23,4.87,dezembro/2026
+Belo Horizonte,Lourdes,casa,aluguel,45.8,37.5,56.5,19,4.87,dezembro/2026
+Belo Horizonte,Luxemburgo,casa,venda,8333.3,7777.8,9587.6,13,6.08,dezembro/2026
+Belo Horizonte,Luxemburgo,casa,aluguel,42.2,33.8,45.6,9,6.08,dezembro/2026
+Belo Horizonte,Manacás,casa,venda,6551.7,5764.7,8250.0,45,,dezembro/2026
+Belo Horizonte,Mangabeiras,casa,venda,7058.8,5822.1,8499.7,127,7.29,dezembro/2026
+Belo Horizonte,Mangabeiras,casa,aluguel,42.9,33.6,49.6,30,7.29,dezembro/2026
+Belo Horizonte,Mangueiras,casa,venda,2772.7,1786.1,3393.3,11,,dezembro/2026
+Belo Horizonte,Mantiqueira,casa,venda,4054.3,3255.6,4937.3,55,,dezembro/2026
+Belo Horizonte,Marajó,casa,venda,3892.5,2489.3,4597.6,8,,dezembro/2026
+Belo Horizonte,Maria Goretti,casa,venda,2597.8,1700.1,2970.2,10,,dezembro/2026
+Belo Horizonte,Maria Helena,casa,venda,3178.6,2750.9,4598.3,33,,dezembro/2026
+Belo Horizonte,Maria Virgínia,casa,venda,3292.3,1972.5,3589.7,5,,dezembro/2026
+Belo Horizonte,Milionários,casa,venda,3704.5,3120.7,5192.0,54,10.79,dezembro/2026
+Belo Horizonte,Milionários,casa,aluguel,33.3,19.6,35.6,7,10.79,dezembro/2026
+Belo Horizonte,Minas Brasil,casa,venda,4344.3,3645.4,5008.5,18,,dezembro/2026
+Belo Horizonte,Minascaixa,casa,venda,4066.8,3068.8,6861.9,32,8.68,dezembro/2026
+Belo Horizonte,Minascaixa,casa,aluguel,29.4,27.5,36.1,6,8.68,dezembro/2026
+Belo Horizonte,Minaslândia,casa,venda,3514.5,3136.4,4727.3,9,,dezembro/2026
+Belo Horizonte,Miramar,casa,venda,3614.5,3250.0,5000.0,25,,dezembro/2026
+Belo Horizonte,Monsenhor Messias,casa,venda,3730.0,2880.4,4977.4,10,,dezembro/2026
+Belo Horizonte,Nazaré,casa,venda,2297.3,1733.3,4250.0,13,,dezembro/2026
+Belo Horizonte,Nova Cachoeirinha,casa,venda,3073.4,2652.6,3791.4,16,,dezembro/2026
+Belo Horizonte,Nova Esperança,casa,venda,3514.1,3074.1,4745.9,15,,dezembro/2026
+Belo Horizonte,Nova Floresta,casa,venda,4299.7,3724.1,6593.8,40,,dezembro/2026
+Belo Horizonte,Nova Gameleira,casa,venda,3321.1,2552.7,3620.8,6,,dezembro/2026
+Belo Horizonte,Nova Granada,casa,venda,5232.1,3181.7,6753.0,28,,dezembro/2026
+Belo Horizonte,Nova Suíssa,casa,venda,4310.3,3039.9,5524.6,59,7.71,dezembro/2026
+Belo Horizonte,Nova Suíssa,casa,aluguel,27.7,21.4,32.9,7,7.71,dezembro/2026
+Belo Horizonte,Nova Vista,casa,venda,2734.3,2062.5,4153.1,44,,dezembro/2026
+Belo Horizonte,Novo das Indústrias,casa,venda,4514.6,3479.7,5000.0,5,,dezembro/2026
+Belo Horizonte,Novo Glória,casa,venda,3423.9,2868.0,4292.9,21,,dezembro/2026
+Belo Horizonte,Olaria,casa,venda,2898.6,2170.0,3906.2,11,,dezembro/2026
+Belo Horizonte,Ouro Minas,casa,venda,2643.7,2083.3,3277.8,9,,dezembro/2026
+Belo Horizonte,Ouro Preto,casa,venda,5981.4,4451.8,7711.4,170,7.02,dezembro/2026
+Belo Horizonte,Ouro Preto,casa,aluguel,35.0,27.4,41.0,29,7.02,dezembro/2026
+Belo Horizonte,Padre Eustáquio,casa,venda,3897.1,2901.6,5121.1,99,,dezembro/2026
+Belo Horizonte,Palmares,casa,venda,4666.7,3899.9,6476.7,53,8.41,dezembro/2026
+Belo Horizonte,Palmares,casa,aluguel,32.7,26.6,39.9,16,8.41,dezembro/2026
+Belo Horizonte,Palmeiras,casa,venda,3698.4,3065.5,5096.2,54,8.31,dezembro/2026
+Belo Horizonte,Palmeiras,casa,aluguel,25.6,17.3,33.5,7,8.31,dezembro/2026
+Belo Horizonte,Pampulha,casa,venda,6808.0,4571.4,10000.0,57,,dezembro/2026
+Belo Horizonte,Paquetá,casa,venda,6214.6,4410.1,9820.8,115,8.94,dezembro/2026
+Belo Horizonte,Paquetá,casa,aluguel,46.3,34.8,61.2,23,8.94,dezembro/2026
+Belo Horizonte,Paraíso,casa,venda,3191.5,2833.3,4751.5,21,,dezembro/2026
+Belo Horizonte,Parque Copacabana,casa,venda,6435.1,5752.9,7608.0,26,,dezembro/2026
+Belo Horizonte,Parque São Pedro,casa,venda,4611.7,3171.9,6064.9,14,,dezembro/2026
+Belo Horizonte,Paulo VI,casa,venda,1527.8,1288.5,2053.6,19,,dezembro/2026
+Belo Horizonte,Penha,casa,venda,2614.4,2055.6,4000.0,9,,dezembro/2026
+Belo Horizonte,Pindorama,casa,venda,2659.0,2016.4,3643.3,39,,dezembro/2026
+Belo Horizonte,Pirajá,casa,venda,2598.2,2421.9,4025.8,14,,dezembro/2026
+Belo Horizonte,Piratininga,casa,venda,3939.4,2888.0,5042.6,67,,dezembro/2026
+Belo Horizonte,Planalto,casa,venda,5557.6,4008.9,7200.0,281,7.0,dezembro/2026
+Belo Horizonte,Planalto,casa,aluguel,32.4,24.8,37.2,17,7.0,dezembro/2026
+Belo Horizonte,Pompéia,casa,venda,3703.0,2800.8,4771.1,38,,dezembro/2026
+Belo Horizonte,Pousada Santo Antônio,casa,venda,2976.7,2462.6,3730.3,7,,dezembro/2026
+Belo Horizonte,Prado,casa,venda,5910.2,4708.3,8491.3,66,5.71,dezembro/2026
+Belo Horizonte,Prado,casa,aluguel,28.1,25.2,37.5,13,5.71,dezembro/2026
+Belo Horizonte,Primeiro de Maio,casa,venda,1668.1,1345.9,2014.7,6,,dezembro/2026
+Belo Horizonte,Providência,casa,venda,2702.7,1778.6,3349.4,23,,dezembro/2026
+Belo Horizonte,Renascença,casa,venda,4033.2,3154.7,4832.0,92,6.1,dezembro/2026
+Belo Horizonte,Renascença,casa,aluguel,20.5,16.3,26.0,9,6.1,dezembro/2026
+Belo Horizonte,Ribeiro de Abreu,casa,venda,2432.4,1983.7,3178.1,22,,dezembro/2026
+Belo Horizonte,Rio Branco,casa,venda,4519.8,3275.2,6254.2,111,6.96,dezembro/2026
+Belo Horizonte,Rio Branco,casa,aluguel,26.2,19.8,35.4,8,6.96,dezembro/2026
+Belo Horizonte,Sagrada Família,casa,venda,4165.2,3256.9,5942.4,72,6.37,dezembro/2026
+Belo Horizonte,Sagrada Família,casa,aluguel,22.1,14.8,29.7,24,6.37,dezembro/2026
+Belo Horizonte,Salgado Filho,casa,venda,3878.2,3106.3,5607.5,57,,dezembro/2026
+Belo Horizonte,Santa Amélia,casa,venda,5736.0,4419.6,7264.7,370,7.38,dezembro/2026
+Belo Horizonte,Santa Amélia,casa,aluguel,35.3,31.0,41.8,28,7.38,dezembro/2026
+Belo Horizonte,Santa Branca,casa,venda,5800.5,4536.9,7381.0,147,6.56,dezembro/2026
+Belo Horizonte,Santa Branca,casa,aluguel,31.7,23.0,36.2,15,6.56,dezembro/2026
+Belo Horizonte,Santa Cecília Vale do Jatobá (Barreiro),casa,venda,1666.7,1222.2,2229.1,11,,dezembro/2026
+Belo Horizonte,Santa Cruz,casa,venda,3602.9,2500.0,4687.5,61,7.29,dezembro/2026
+Belo Horizonte,Santa Cruz,casa,aluguel,21.9,18.8,24.7,6,7.29,dezembro/2026
+Belo Horizonte,Santa Efigênia,casa,venda,4907.8,3666.7,7250.0,69,8.14,dezembro/2026
+Belo Horizonte,Santa Efigênia,casa,aluguel,33.3,21.6,41.1,16,8.14,dezembro/2026
+Belo Horizonte,Santa Helena,casa,venda,4201.8,3346.1,5218.4,40,,dezembro/2026
+Belo Horizonte,Santa Inês,casa,venda,4934.2,4081.6,6467.7,49,5.13,dezembro/2026
+Belo Horizonte,Santa Inês,casa,aluguel,21.1,18.8,27.4,7,5.13,dezembro/2026
+Belo Horizonte,Santa Lúcia,casa,venda,5959.8,4917.6,7349.7,99,6.7,dezembro/2026
+Belo Horizonte,Santa Lúcia,casa,aluguel,33.3,27.5,43.4,28,6.7,dezembro/2026
+Belo Horizonte,Santa Maria,casa,venda,2903.2,2498.3,4000.0,25,,dezembro/2026
+Belo Horizonte,Santa Mônica,casa,venda,4703.7,3500.0,6416.7,245,7.6,dezembro/2026
+Belo Horizonte,Santa Mônica,casa,aluguel,29.8,19.0,37.3,22,7.6,dezembro/2026
+Belo Horizonte,Santa Rosa,casa,venda,5398.0,4487.1,6455.1,79,8.2,dezembro/2026
+Belo Horizonte,Santa Rosa,casa,aluguel,36.9,22.1,39.2,5,8.2,dezembro/2026
+Belo Horizonte,Santa Tereza,casa,venda,4675.1,3750.0,6350.5,107,7.6,dezembro/2026
+Belo Horizonte,Santa Tereza,casa,aluguel,29.6,22.6,39.6,11,7.6,dezembro/2026
+Belo Horizonte,Santa Terezinha,casa,venda,3994.1,3199.0,5790.3,56,,dezembro/2026
+Belo Horizonte,Santo Agostinho,casa,venda,9868.4,8278.8,12475.3,11,4.88,dezembro/2026
+Belo Horizonte,Santo Agostinho,casa,aluguel,40.1,32.1,46.8,6,4.88,dezembro/2026
+Belo Horizonte,Santo André,casa,venda,2662.0,2117.7,3958.3,51,12.22,dezembro/2026
+Belo Horizonte,Santo André,casa,aluguel,27.1,16.2,32.1,6,12.22,dezembro/2026
+Belo Horizonte,Santo Antônio,casa,venda,4979.3,3614.8,8159.7,43,6.51,dezembro/2026
+Belo Horizonte,Santo Antônio,casa,aluguel,27.0,21.3,42.2,19,6.51,dezembro/2026
+Belo Horizonte,São Bento,casa,venda,6587.6,5484.8,7937.1,52,6.48,dezembro/2026
+Belo Horizonte,São Bento,casa,aluguel,35.6,28.7,40.3,31,6.48,dezembro/2026
+Belo Horizonte,São Bernardo,casa,venda,3068.6,2864.0,4717.4,11,,dezembro/2026
+Belo Horizonte,São Cristóvão,casa,venda,2928.6,2450.7,4218.6,31,,dezembro/2026
+Belo Horizonte,São Francisco,casa,venda,4345.2,3141.8,4655.8,6,,dezembro/2026
+Belo Horizonte,São Gabriel,casa,venda,4172.4,3004.0,5623.0,12,,dezembro/2026
+Belo Horizonte,São Geraldo,casa,venda,4375.0,3452.7,5136.4,17,,dezembro/2026
+Belo Horizonte,São João Batista,casa,venda,4639.3,3583.3,5736.5,153,4.68,dezembro/2026
+Belo Horizonte,São João Batista,casa,aluguel,18.1,15.4,22.7,9,4.68,dezembro/2026
+Belo Horizonte,São José,casa,venda,6236.3,4466.4,7324.3,20,,dezembro/2026
+Belo Horizonte,São Lucas,casa,venda,4288.9,3621.1,5193.0,38,,dezembro/2026
+Belo Horizonte,São Luiz,casa,venda,6972.8,5091.8,10000.0,167,6.14,dezembro/2026
+Belo Horizonte,São Luiz,casa,aluguel,35.7,30.0,43.8,25,6.14,dezembro/2026
+Belo Horizonte,São Marcos,casa,venda,2616.7,2090.3,3984.3,42,,dezembro/2026
+Belo Horizonte,São Paulo,casa,venda,2651.1,2227.1,3762.8,18,,dezembro/2026
+Belo Horizonte,São Pedro,casa,venda,7187.5,4500.0,8278.1,17,4.71,dezembro/2026
+Belo Horizonte,São Pedro,casa,aluguel,28.2,23.6,37.9,18,4.71,dezembro/2026
+Belo Horizonte,São Pedro (Venda Nova),casa,venda,3975.0,3400.0,7106.6,5,,dezembro/2026
+Belo Horizonte,São Salvador,casa,venda,3823.5,2820.0,5499.5,11,,dezembro/2026
+Belo Horizonte,Saudade,casa,venda,3303.7,2763.4,4225.8,8,,dezembro/2026
+Belo Horizonte,Serra,casa,venda,5205.0,4086.4,6369.9,97,6.04,dezembro/2026
+Belo Horizonte,Serra,casa,aluguel,26.2,20.0,36.0,13,6.04,dezembro/2026
+Belo Horizonte,Serrano,casa,venda,4733.4,3684.8,6376.9,80,,dezembro/2026
+Belo Horizonte,Sinimbu,casa,venda,5877.4,5000.0,7416.7,21,,dezembro/2026
+Belo Horizonte,Sion,casa,venda,7222.5,5769.2,7829.3,9,4.85,dezembro/2026
+Belo Horizonte,Sion,casa,aluguel,29.2,27.0,34.3,7,4.85,dezembro/2026
+Belo Horizonte,Solar do Barreiro,casa,venda,4166.7,2725.0,4627.7,7,,dezembro/2026
+Belo Horizonte,Solar do Barreiro (Barreiro),casa,venda,2604.4,1797.0,3891.7,8,,dezembro/2026
+Belo Horizonte,Suzana,casa,venda,2731.0,1970.6,4013.0,7,,dezembro/2026
+Belo Horizonte,Teixeira Dias,casa,venda,4206.9,2900.0,5544.2,41,,dezembro/2026
+Belo Horizonte,Teixeira Dias (Barreiro),casa,venda,4292.0,3177.1,5208.8,18,,dezembro/2026
+Belo Horizonte,Tirol,casa,venda,4095.6,3078.5,5128.2,85,7.15,dezembro/2026
+Belo Horizonte,Tirol,casa,aluguel,24.4,22.2,29.5,5,7.15,dezembro/2026
+Belo Horizonte,Trevo,casa,venda,5489.4,4226.3,7203.0,182,5.86,dezembro/2026
+Belo Horizonte,Trevo,casa,aluguel,26.8,20.3,42.1,15,5.86,dezembro/2026
+Belo Horizonte,Tupi,casa,venda,2920.0,2621.0,4000.0,5,,dezembro/2026
+Belo Horizonte,Tupi B,casa,venda,1989.6,1691.2,2631.9,22,,dezembro/2026
+Belo Horizonte,União,casa,venda,3511.1,2750.0,4139.2,32,,dezembro/2026
+Belo Horizonte,Universitário,casa,venda,2833.3,2460.8,4340.4,15,,dezembro/2026
+Belo Horizonte,Vale do Jatobá,casa,venda,1817.9,1448.1,2127.9,18,,dezembro/2026
+Belo Horizonte,Venda Nova,casa,venda,3436.5,2279.5,5680.2,39,,dezembro/2026
+Belo Horizonte,Vera Cruz,casa,venda,3281.5,2448.8,3789.7,10,,dezembro/2026
+Belo Horizonte,Vila Cloris,casa,venda,4984.3,3620.2,6247.0,106,,dezembro/2026
+Belo Horizonte,Vila Paris,casa,venda,5346.2,4500.0,5729.2,9,,dezembro/2026
+Belo Horizonte,Vila Pinho Vale do Jatobá,casa,venda,1813.1,1683.9,2174.4,6,,dezembro/2026
+Belo Horizonte,Vista Alegre,casa,venda,2989.0,2299.3,4059.8,16,,dezembro/2026
+Belo Horizonte,Vista do Sol,casa,venda,2000.0,1708.3,2583.3,7,,dezembro/2026
+Belo Horizonte,Vitória,casa,venda,3140.8,2404.4,4161.4,26,,dezembro/2026
+Belo Horizonte,Xodó Marize,casa,venda,2517.9,2155.3,3144.2,8,,dezembro/2026
+Belo Horizonte,Acaiaca,apartamento,venda,3380.5,2923.2,3709.7,8,,dezembro/2026
+Belo Horizonte,Aeroporto,apartamento,venda,8941.9,6468.9,11446.4,79,6.36,dezembro/2026
+Belo Horizonte,Aeroporto,apartamento,aluguel,47.4,29.5,63.0,14,6.36,dezembro/2026
+Belo Horizonte,Alípio de Melo,apartamento,venda,6750.0,5384.6,8955.3,45,5.4,dezembro/2026
+Belo Horizonte,Alípio de Melo,apartamento,aluguel,30.4,27.1,42.2,12,5.4,dezembro/2026
+Belo Horizonte,Alto Barroca,apartamento,venda,8290.7,5725.3,9983.5,66,3.95,dezembro/2026
+Belo Horizonte,Alto Barroca,apartamento,aluguel,27.3,17.6,32.2,13,3.95,dezembro/2026
+Belo Horizonte,Alto Caiçaras,apartamento,venda,6726.1,5556.9,8027.7,38,5.74,dezembro/2026
+Belo Horizonte,Alto Caiçaras,apartamento,aluguel,32.2,31.4,34.7,8,5.74,dezembro/2026
+Belo Horizonte,Alto dos Pinheiros,apartamento,venda,5596.5,4639.2,7066.3,12,,dezembro/2026
+Belo Horizonte,Álvaro Camargos,apartamento,venda,4557.1,3961.8,5075.2,12,,dezembro/2026
+Belo Horizonte,Anchieta,apartamento,venda,12582.6,8376.9,16721.3,311,4.41,dezembro/2026
+Belo Horizonte,Anchieta,apartamento,aluguel,46.2,35.0,66.4,89,4.41,dezembro/2026
+Belo Horizonte,Aparecida,apartamento,venda,5596.3,4650.6,6093.3,18,9.11,dezembro/2026
+Belo Horizonte,Aparecida,apartamento,aluguel,42.5,29.5,47.5,7,9.11,dezembro/2026
+Belo Horizonte,Araguaia,apartamento,venda,6318.2,5446.4,7451.0,49,6.48,dezembro/2026
+Belo Horizonte,Araguaia,apartamento,aluguel,34.1,33.0,36.2,5,6.48,dezembro/2026
+Belo Horizonte,Bairro da Graça,apartamento,venda,6770.8,6272.0,8181.2,18,,dezembro/2026
+Belo Horizonte,Bandeirantes,apartamento,venda,9302.3,7035.0,11027.8,23,6.24,dezembro/2026
+Belo Horizonte,Bandeirantes,apartamento,aluguel,48.4,42.7,56.8,8,6.24,dezembro/2026
+Belo Horizonte,Barreiro,apartamento,venda,8333.3,6758.0,9784.6,241,4.56,dezembro/2026
+Belo Horizonte,Barreiro,apartamento,aluguel,31.7,26.5,39.5,32,4.56,dezembro/2026
+Belo Horizonte,Barreiro de Baixo,apartamento,venda,9142.9,8267.8,9447.3,9,,dezembro/2026
+Belo Horizonte,Barro Preto,apartamento,venda,11081.8,6031.2,14020.6,118,7.18,dezembro/2026
+Belo Horizonte,Barro Preto,apartamento,aluguel,66.3,46.2,80.0,37,7.18,dezembro/2026
+Belo Horizonte,Barroca,apartamento,venda,7792.2,5266.7,12205.9,93,4.65,dezembro/2026
+Belo Horizonte,Barroca,apartamento,aluguel,30.2,22.5,39.7,21,4.65,dezembro/2026
+Belo Horizonte,Belvedere,apartamento,venda,15331.2,13313.8,17575.9,138,5.41,dezembro/2026
+Belo Horizonte,Belvedere,apartamento,aluguel,69.1,57.7,79.3,95,5.41,dezembro/2026
+Belo Horizonte,Betânia,apartamento,venda,9066.7,6034.9,10470.4,71,6.22,dezembro/2026
+Belo Horizonte,Betânia,apartamento,aluguel,47.0,36.5,50.1,12,6.22,dezembro/2026
+Belo Horizonte,Boa Viagem,apartamento,venda,13851.7,7648.1,18807.3,126,4.89,dezembro/2026
+Belo Horizonte,Boa Viagem,apartamento,aluguel,56.4,40.0,79.5,53,4.89,dezembro/2026
+Belo Horizonte,Boa Vista,apartamento,venda,7148.3,6272.9,8495.6,46,5.67,dezembro/2026
+Belo Horizonte,Boa Vista,apartamento,aluguel,33.8,27.8,35.1,6,5.67,dezembro/2026
+Belo Horizonte,Bonsucesso,apartamento,venda,3910.0,3560.1,4493.8,6,,dezembro/2026
+Belo Horizonte,Brasil Industrial,apartamento,venda,7526.1,6265.0,9054.0,36,,dezembro/2026
+Belo Horizonte,Braúnas,apartamento,venda,7800.0,7017.0,8455.3,11,5.49,dezembro/2026
+Belo Horizonte,Braúnas,apartamento,aluguel,35.7,31.1,48.2,11,5.49,dezembro/2026
+Belo Horizonte,Buritis,apartamento,venda,8088.2,6310.0,10525.6,731,6.47,dezembro/2026
+Belo Horizonte,Buritis,apartamento,aluguel,43.6,33.5,56.4,400,6.47,dezembro/2026
+Belo Horizonte,Cachoeirinha,apartamento,venda,5183.6,4044.1,5722.4,32,5.39,dezembro/2026
+Belo Horizonte,Cachoeirinha,apartamento,aluguel,23.3,18.0,27.3,6,5.39,dezembro/2026
+Belo Horizonte,Caiçara-Adelaide,apartamento,venda,7631.1,6119.1,9053.0,56,6.18,dezembro/2026
+Belo Horizonte,Caiçara-Adelaide,apartamento,aluguel,39.3,34.8,44.8,6,6.18,dezembro/2026
+Belo Horizonte,Caiçaras,apartamento,venda,7195.1,5433.1,9145.4,289,5.75,dezembro/2026
+Belo Horizonte,Caiçaras,apartamento,aluguel,34.5,27.0,47.2,47,5.75,dezembro/2026
+Belo Horizonte,Calafate,apartamento,venda,7555.6,5669.6,10364.6,109,7.23,dezembro/2026
+Belo Horizonte,Calafate,apartamento,aluguel,45.5,42.9,52.0,9,7.23,dezembro/2026
+Belo Horizonte,Califórnia,apartamento,venda,4938.4,3670.9,5797.5,46,9.28,dezembro/2026
+Belo Horizonte,Califórnia,apartamento,aluguel,38.2,31.2,43.9,22,9.28,dezembro/2026
+Belo Horizonte,Camargos,apartamento,venda,5860.9,4793.2,7083.9,90,6.37,dezembro/2026
+Belo Horizonte,Camargos,apartamento,aluguel,31.1,28.5,34.0,13,6.37,dezembro/2026
+Belo Horizonte,Canaã,apartamento,venda,4258.5,3767.9,5053.2,16,,dezembro/2026
+Belo Horizonte,Candelária,apartamento,venda,5348.8,4590.2,6730.8,125,6.91,dezembro/2026
+Belo Horizonte,Candelária,apartamento,aluguel,30.8,27.7,36.5,16,6.91,dezembro/2026
+Belo Horizonte,Cardoso,apartamento,venda,4649.1,4156.2,5065.8,16,7.51,dezembro/2026
+Belo Horizonte,Cardoso,apartamento,aluguel,29.1,25.7,32.4,8,7.51,dezembro/2026
+Belo Horizonte,Carlos Prates,apartamento,venda,6526.3,5147.1,9854.9,97,6.56,dezembro/2026
+Belo Horizonte,Carlos Prates,apartamento,aluguel,35.7,24.4,76.3,19,6.56,dezembro/2026
+Belo Horizonte,Carmo,apartamento,venda,14074.0,9074.1,18170.5,185,4.54,dezembro/2026
+Belo Horizonte,Carmo,apartamento,aluguel,53.3,37.8,66.0,31,4.54,dezembro/2026
+Belo Horizonte,Casa Branca,apartamento,venda,5371.4,5300.0,5638.3,5,,dezembro/2026
+Belo Horizonte,Castelo,apartamento,venda,8000.0,5905.0,10273.9,643,6.36,dezembro/2026
+Belo Horizonte,Castelo,apartamento,aluguel,42.4,32.2,54.0,267,6.36,dezembro/2026
+Belo Horizonte,Castelo Manacás,apartamento,venda,6210.5,5862.5,6786.9,12,,dezembro/2026
+Belo Horizonte,Cenáculo,apartamento,venda,5377.4,4483.6,5580.2,11,,dezembro/2026
+Belo Horizonte,Centro,apartamento,venda,7717.5,5029.6,14178.0,204,6.73,dezembro/2026
+Belo Horizonte,Centro,apartamento,aluguel,43.3,31.2,67.9,93,6.73,dezembro/2026
+Belo Horizonte,Céu Azul,apartamento,venda,4535.7,3690.3,5929.6,64,7.22,dezembro/2026
+Belo Horizonte,Céu Azul,apartamento,aluguel,27.3,23.9,29.1,12,7.22,dezembro/2026
+Belo Horizonte,Cidade Jardim,apartamento,venda,10662.7,6126.5,17077.4,66,4.36,dezembro/2026
+Belo Horizonte,Cidade Jardim,apartamento,aluguel,38.7,35.5,40.3,6,4.36,dezembro/2026
+Belo Horizonte,Cidade Nova,apartamento,venda,9210.5,6138.5,12145.9,253,4.04,dezembro/2026
+Belo Horizonte,Cidade Nova,apartamento,aluguel,31.0,26.0,37.9,38,4.04,dezembro/2026
+Belo Horizonte,Cinquentenario,apartamento,venda,6500.0,4842.1,7900.0,49,,dezembro/2026
+Belo Horizonte,Colégio Batista,apartamento,venda,6750.0,5128.2,8192.3,113,6.35,dezembro/2026
+Belo Horizonte,Colégio Batista,apartamento,aluguel,35.7,32.0,39.0,12,6.35,dezembro/2026
+Belo Horizonte,Comiteco,apartamento,venda,9457.8,4049.5,15396.8,12,,dezembro/2026
+Belo Horizonte,Concórdia,apartamento,venda,5714.3,5043.5,7363.6,49,4.64,dezembro/2026
+Belo Horizonte,Concórdia,apartamento,aluguel,22.1,16.5,29.2,6,4.64,dezembro/2026
+Belo Horizonte,Conjunto Califórnia,apartamento,venda,4194.9,3460.1,5340.3,12,,dezembro/2026
+Belo Horizonte,Conjunto Helena Antipoff,apartamento,venda,7400.0,7000.0,8200.0,13,,dezembro/2026
+Belo Horizonte,Copacabana,apartamento,venda,5596.9,4516.3,6710.7,116,,dezembro/2026
+Belo Horizonte,Coqueiros,apartamento,venda,5462.5,4242.9,6118.4,30,,dezembro/2026
+Belo Horizonte,Coração de Jesus,apartamento,venda,6944.4,5392.2,12666.7,109,7.05,dezembro/2026
+Belo Horizonte,Coração de Jesus,apartamento,aluguel,40.8,31.2,44.4,24,7.05,dezembro/2026
+Belo Horizonte,Coração Eucarístico,apartamento,venda,6972.9,5193.9,9396.4,127,6.13,dezembro/2026
+Belo Horizonte,Coração Eucarístico,apartamento,aluguel,35.6,29.1,44.0,23,6.13,dezembro/2026
+Belo Horizonte,Cruzeiro,apartamento,venda,11047.7,7500.0,16252.9,317,4.62,dezembro/2026
+Belo Horizonte,Cruzeiro,apartamento,aluguel,42.5,33.4,56.9,43,4.62,dezembro/2026
+Belo Horizonte,Diamante,apartamento,venda,6125.1,4985.3,7380.8,128,5.82,dezembro/2026
+Belo Horizonte,Diamante,apartamento,aluguel,29.7,25.9,33.3,24,5.82,dezembro/2026
+Belo Horizonte,Diamante (Barreiro),apartamento,venda,6361.8,5634.3,7211.5,7,,dezembro/2026
+Belo Horizonte,Distrito Industrial do Jatobá,apartamento,venda,3333.3,3263.4,3809.5,5,,dezembro/2026
+Belo Horizonte,Distrito Industrial do Jatobá (Barreiro),apartamento,venda,3404.3,3333.3,3466.7,5,,dezembro/2026
+Belo Horizonte,Dom Bosco,apartamento,venda,4545.5,3871.0,5277.8,21,,dezembro/2026
+Belo Horizonte,Dom Cabral,apartamento,venda,10829.0,7632.9,12275.4,32,,dezembro/2026
+Belo Horizonte,Dom Joaquim,apartamento,venda,6931.3,6164.5,8817.2,10,,dezembro/2026
+Belo Horizonte,Dom Silvério,apartamento,venda,4120.4,3346.9,4411.8,9,,dezembro/2026
+Belo Horizonte,Dona Clara,apartamento,venda,7076.5,5733.0,8766.4,230,6.24,dezembro/2026
+Belo Horizonte,Dona Clara,apartamento,aluguel,36.8,32.0,43.0,54,6.24,dezembro/2026
+Belo Horizonte,Engenho Nogueira,apartamento,venda,6860.9,6285.0,8879.3,31,7.68,dezembro/2026
+Belo Horizonte,Engenho Nogueira,apartamento,aluguel,43.9,42.1,48.1,8,7.68,dezembro/2026
+Belo Horizonte,Ermelinda,apartamento,venda,5152.4,4439.8,5887.2,8,,dezembro/2026
+Belo Horizonte,Esplanada,apartamento,venda,6818.2,5783.3,8775.6,83,7.39,dezembro/2026
+Belo Horizonte,Esplanada,apartamento,aluguel,42.0,32.8,51.6,8,7.39,dezembro/2026
+Belo Horizonte,Estoril,apartamento,venda,9319.1,6507.6,12067.5,207,6.9,dezembro/2026
+Belo Horizonte,Estoril,apartamento,aluguel,53.6,37.5,69.2,97,6.9,dezembro/2026
+Belo Horizonte,Estrela Dalva,apartamento,venda,5200.0,4916.7,6076.9,7,,dezembro/2026
+Belo Horizonte,Estrela do Oriente,apartamento,venda,9000.0,7826.1,10213.6,29,,dezembro/2026
+Belo Horizonte,Europa,apartamento,venda,3969.8,3402.6,4269.8,14,,dezembro/2026
+Belo Horizonte,Eymard,apartamento,venda,6097.6,4464.3,6646.1,17,,dezembro/2026
+Belo Horizonte,Fernão Dias,apartamento,venda,6266.1,4797.3,7802.7,204,7.41,dezembro/2026
+Belo Horizonte,Fernão Dias,apartamento,aluguel,38.7,31.3,48.9,15,7.41,dezembro/2026
+Belo Horizonte,Fernão Dias ( Minas Shopping),apartamento,venda,9279.5,9077.4,9549.4,5,,dezembro/2026
+Belo Horizonte,Floramar,apartamento,venda,5970.9,5316.9,6666.7,52,7.15,dezembro/2026
+Belo Horizonte,Floramar,apartamento,aluguel,35.6,29.7,48.9,17,7.15,dezembro/2026
+Belo Horizonte,Floresta,apartamento,venda,6923.5,5282.3,8268.4,138,6.64,dezembro/2026
+Belo Horizonte,Floresta,apartamento,aluguel,38.3,28.3,40.7,21,6.64,dezembro/2026
+Belo Horizonte,Frei Leopoldo,apartamento,venda,3856.8,3266.7,4292.7,16,,dezembro/2026
+Belo Horizonte,Funcionários,apartamento,venda,14444.4,10000.0,18477.7,403,4.85,dezembro/2026
+Belo Horizonte,Funcionários,apartamento,aluguel,58.4,40.7,80.1,104,4.85,dezembro/2026
+Belo Horizonte,Gameleira,apartamento,venda,6183.5,5256.2,7406.6,33,,dezembro/2026
+Belo Horizonte,Glória,apartamento,venda,7017.1,5349.5,8254.3,50,5.87,dezembro/2026
+Belo Horizonte,Glória,apartamento,aluguel,34.3,30.8,36.3,6,5.87,dezembro/2026
+Belo Horizonte,Goiânia,apartamento,venda,5527.2,4524.5,6704.5,48,5.32,dezembro/2026
+Belo Horizonte,Goiânia,apartamento,aluguel,24.5,22.5,24.7,5,5.32,dezembro/2026
+Belo Horizonte,Graça,apartamento,venda,7252.8,5745.8,9296.8,80,6.29,dezembro/2026
+Belo Horizonte,Graça,apartamento,aluguel,38.0,32.1,41.0,12,6.29,dezembro/2026
+Belo Horizonte,Grajaú,apartamento,venda,8277.4,5653.6,12359.6,129,5.39,dezembro/2026
+Belo Horizonte,Grajaú,apartamento,aluguel,37.2,29.5,47.7,30,5.39,dezembro/2026
+Belo Horizonte,Guarani,apartamento,venda,5325.0,4719.3,6979.2,70,5.95,dezembro/2026
+Belo Horizonte,Guarani,apartamento,aluguel,26.4,23.8,28.0,5,5.95,dezembro/2026
+Belo Horizonte,Gutierrez,apartamento,venda,10737.3,6842.0,15463.0,352,5.39,dezembro/2026
+Belo Horizonte,Gutierrez,apartamento,aluguel,48.2,35.0,61.2,89,5.39,dezembro/2026
+Belo Horizonte,Havaí,apartamento,venda,6147.5,5244.3,7142.9,88,6.64,dezembro/2026
+Belo Horizonte,Havaí,apartamento,aluguel,34.0,31.4,37.9,25,6.64,dezembro/2026
+Belo Horizonte,Heliópolis,apartamento,venda,5464.3,4260.8,6641.8,92,5.86,dezembro/2026
+Belo Horizonte,Heliópolis,apartamento,aluguel,26.7,23.9,28.9,6,5.86,dezembro/2026
+Belo Horizonte,Horto,apartamento,venda,5896.5,4480.3,8969.6,22,7.55,dezembro/2026
+Belo Horizonte,Horto,apartamento,aluguel,37.1,19.2,43.7,8,7.55,dezembro/2026
+Belo Horizonte,Inconfidência,apartamento,venda,6302.3,5983.7,7236.8,22,,dezembro/2026
+Belo Horizonte,Indaiá,apartamento,venda,8586.4,6954.5,9693.9,97,5.65,dezembro/2026
+Belo Horizonte,Indaiá,apartamento,aluguel,40.4,35.5,47.0,6,5.65,dezembro/2026
+Belo Horizonte,Ipiranga,apartamento,venda,6974.4,5272.2,9071.9,128,5.78,dezembro/2026
+Belo Horizonte,Ipiranga,apartamento,aluguel,33.6,25.7,38.6,22,5.78,dezembro/2026
+Belo Horizonte,Itapoã,apartamento,venda,8182.5,6178.3,10057.7,324,5.7,dezembro/2026
+Belo Horizonte,Itapoã,apartamento,aluguel,38.9,29.6,45.3,58,5.7,dezembro/2026
+Belo Horizonte,Itatiaia,apartamento,venda,5379.9,4683.7,6931.1,10,,dezembro/2026
+Belo Horizonte,Jaqueline,apartamento,venda,3762.5,3224.7,4702.8,60,7.05,dezembro/2026
+Belo Horizonte,Jaqueline,apartamento,aluguel,22.1,21.4,24.4,7,7.05,dezembro/2026
+Belo Horizonte,Jaraguá,apartamento,venda,8876.4,6966.8,10225.0,167,5.72,dezembro/2026
+Belo Horizonte,Jaraguá,apartamento,aluguel,42.3,35.7,50.7,29,5.72,dezembro/2026
+Belo Horizonte,Jardim Alvorada,apartamento,venda,6108.5,5291.0,6589.3,8,,dezembro/2026
+Belo Horizonte,Jardim América,apartamento,venda,5797.1,4625.0,7333.3,121,6.56,dezembro/2026
+Belo Horizonte,Jardim América,apartamento,aluguel,31.7,22.0,38.9,14,6.56,dezembro/2026
+Belo Horizonte,Jardim Atlântico,apartamento,venda,7432.8,5152.2,10090.6,70,7.41,dezembro/2026
+Belo Horizonte,Jardim Atlântico,apartamento,aluguel,45.9,41.1,55.3,12,7.41,dezembro/2026
+Belo Horizonte,Jardim dos Comerciários (Venda Nova),apartamento,venda,5272.7,5062.6,6284.0,7,6.62,dezembro/2026
+Belo Horizonte,Jardim dos Comerciários (Venda Nova),apartamento,aluguel,29.1,25.0,36.8,8,6.62,dezembro/2026
+Belo Horizonte,Jardim Guanabara,apartamento,venda,6190.2,4980.0,7246.2,40,5.87,dezembro/2026
+Belo Horizonte,Jardim Guanabara,apartamento,aluguel,30.3,27.5,33.3,9,5.87,dezembro/2026
+Belo Horizonte,Jardim Leblon,apartamento,venda,4641.2,3682.9,5752.5,78,7.5,dezembro/2026
+Belo Horizonte,Jardim Leblon,apartamento,aluguel,29.0,25.1,30.3,8,7.5,dezembro/2026
+Belo Horizonte,Jardim Montanhês,apartamento,venda,7857.6,6181.8,9686.4,29,,dezembro/2026
+Belo Horizonte,Jardim Vitória,apartamento,venda,3563.5,3177.2,4189.4,42,8.99,dezembro/2026
+Belo Horizonte,Jardim Vitória,apartamento,aluguel,26.7,23.8,28.6,9,8.99,dezembro/2026
+Belo Horizonte,Jatobá,apartamento,venda,3255.8,3087.8,3994.5,7,,dezembro/2026
+Belo Horizonte,João Paulo II,apartamento,venda,4668.2,4332.6,4875.0,6,,dezembro/2026
+Belo Horizonte,João Pinheiro,apartamento,venda,6128.3,4605.0,7695.7,68,,dezembro/2026
+Belo Horizonte,Juliana,apartamento,venda,4979.2,3909.1,6250.0,69,8.15,dezembro/2026
+Belo Horizonte,Juliana,apartamento,aluguel,33.8,31.3,35.9,14,8.15,dezembro/2026
+Belo Horizonte,Lagoinha,apartamento,venda,4166.7,3383.2,5329.9,43,10.37,dezembro/2026
+Belo Horizonte,Lagoinha,apartamento,aluguel,36.0,35.6,38.5,5,10.37,dezembro/2026
+Belo Horizonte,Letícia,apartamento,venda,5384.6,4700.0,6555.6,57,,dezembro/2026
+Belo Horizonte,Liberdade,apartamento,venda,8446.4,6755.6,10580.2,289,5.82,dezembro/2026
+Belo Horizonte,Liberdade,apartamento,aluguel,41.0,35.2,51.1,42,5.82,dezembro/2026
+Belo Horizonte,Liberdade/Jaraguá,apartamento,venda,8888.9,7966.9,10468.4,25,,dezembro/2026
+Belo Horizonte,Lindéia,apartamento,venda,5960.5,5640.8,6267.6,7,,dezembro/2026
+Belo Horizonte,Lourdes,apartamento,venda,15406.6,10681.8,20178.6,589,5.73,dezembro/2026
+Belo Horizonte,Lourdes,apartamento,aluguel,73.6,50.0,91.1,256,5.73,dezembro/2026
+Belo Horizonte,Luxemburgo,apartamento,venda,10484.4,6516.3,14213.3,212,5.25,dezembro/2026
+Belo Horizonte,Luxemburgo,apartamento,aluguel,45.9,32.3,63.0,57,5.25,dezembro/2026
+Belo Horizonte,Madre Gertrudes,apartamento,venda,4000.0,3394.6,4439.9,15,,dezembro/2026
+Belo Horizonte,Manacás,apartamento,venda,6408.2,5189.3,7749.7,150,6.87,dezembro/2026
+Belo Horizonte,Manacás,apartamento,aluguel,36.7,32.2,43.5,34,6.87,dezembro/2026
+Belo Horizonte,Mangabeiras,apartamento,venda,18304.8,10217.6,21183.3,11,3.18,dezembro/2026
+Belo Horizonte,Mangabeiras,apartamento,aluguel,48.5,36.1,66.2,11,3.18,dezembro/2026
+Belo Horizonte,Mangueiras,apartamento,venda,5420.2,4503.4,6362.5,26,,dezembro/2026
+Belo Horizonte,Mantiqueira,apartamento,venda,5291.1,4316.6,6550.9,76,6.85,dezembro/2026
+Belo Horizonte,Mantiqueira,apartamento,aluguel,30.2,27.7,34.0,21,6.85,dezembro/2026
+Belo Horizonte,Marajó,apartamento,venda,5733.3,4925.4,6250.0,5,,dezembro/2026
+Belo Horizonte,Maria Helena,apartamento,venda,4646.2,4015.9,5905.6,31,,dezembro/2026
+Belo Horizonte,Maria Teresa,apartamento,venda,4225.0,3662.3,4940.5,11,,dezembro/2026
+Belo Horizonte,Maria Tereza,apartamento,venda,4940.5,4538.7,5027.8,8,,dezembro/2026
+Belo Horizonte,Maria Virgínia,apartamento,venda,5632.3,4971.4,7708.3,32,,dezembro/2026
+Belo Horizonte,Marilândia,apartamento,venda,6666.7,5541.9,7083.3,5,,dezembro/2026
+Belo Horizonte,Milionários,apartamento,venda,5897.1,4605.9,7431.8,71,5.35,dezembro/2026
+Belo Horizonte,Milionários,apartamento,aluguel,26.3,22.7,35.0,12,5.35,dezembro/2026
+Belo Horizonte,Minas Brasil,apartamento,venda,7133.7,5862.4,8249.0,38,9.61,dezembro/2026
+Belo Horizonte,Minas Brasil,apartamento,aluguel,57.1,41.2,65.0,10,9.61,dezembro/2026
+Belo Horizonte,Minascaixa,apartamento,venda,5082.0,4588.1,5512.5,7,,dezembro/2026
+Belo Horizonte,Minaslândia,apartamento,venda,5600.7,4446.5,6523.8,20,,dezembro/2026
+Belo Horizonte,Minaslândia (P Maio),apartamento,venda,5714.9,4620.8,6207.2,11,,dezembro/2026
+Belo Horizonte,Miramar,apartamento,venda,6779.3,5409.1,7914.9,44,,dezembro/2026
+Belo Horizonte,Monsenhor Messias,apartamento,venda,6232.6,5370.3,6857.7,46,5.83,dezembro/2026
+Belo Horizonte,Monsenhor Messias,apartamento,aluguel,30.3,28.1,35.3,5,5.83,dezembro/2026
+Belo Horizonte,Nazaré,apartamento,venda,3488.4,3014.6,3738.6,7,,dezembro/2026
+Belo Horizonte,Nova Cachoeirinha,apartamento,venda,4736.4,3957.7,5312.0,16,,dezembro/2026
+Belo Horizonte,Nova Esperança,apartamento,venda,6533.3,5714.3,7656.2,13,,dezembro/2026
+Belo Horizonte,Nova Floresta,apartamento,venda,6438.4,5127.1,7414.8,82,6.77,dezembro/2026
+Belo Horizonte,Nova Floresta,apartamento,aluguel,36.3,25.9,41.3,12,6.77,dezembro/2026
+Belo Horizonte,Nova Gameleira,apartamento,venda,4705.9,4048.5,4968.1,15,,dezembro/2026
+Belo Horizonte,Nova Granada,apartamento,venda,8926.2,6566.8,14381.2,90,5.34,dezembro/2026
+Belo Horizonte,Nova Granada,apartamento,aluguel,39.7,32.9,44.9,16,5.34,dezembro/2026
+Belo Horizonte,Nova Suíça,apartamento,venda,10375.0,8331.4,12410.7,39,3.85,dezembro/2026
+Belo Horizonte,Nova Suíça,apartamento,aluguel,33.3,32.9,46.0,5,3.85,dezembro/2026
+Belo Horizonte,Nova Suíssa,apartamento,venda,8687.5,5976.1,10977.5,227,7.43,dezembro/2026
+Belo Horizonte,Nova Suíssa,apartamento,aluguel,53.8,38.3,67.0,36,7.43,dezembro/2026
+Belo Horizonte,Nova Vista,apartamento,venda,6754.1,5223.0,8356.5,84,,dezembro/2026
+Belo Horizonte,Ouro Preto,apartamento,venda,7722.2,5772.1,10188.9,347,6.88,dezembro/2026
+Belo Horizonte,Ouro Preto,apartamento,aluguel,44.3,31.4,63.0,105,6.88,dezembro/2026
+Belo Horizonte,Padre Eustáquio,apartamento,venda,7236.8,5389.6,9675.9,269,5.22,dezembro/2026
+Belo Horizonte,Padre Eustáquio,apartamento,aluguel,31.5,24.7,40.6,49,5.22,dezembro/2026
+Belo Horizonte,Palmares,apartamento,venda,6516.1,5105.8,9127.1,226,6.39,dezembro/2026
+Belo Horizonte,Palmares,apartamento,aluguel,34.7,30.0,41.4,34,6.39,dezembro/2026
+Belo Horizonte,Palmeiras,apartamento,venda,7377.0,5721.6,9052.2,83,8.13,dezembro/2026
+Belo Horizonte,Palmeiras,apartamento,aluguel,50.0,40.5,62.5,74,8.13,dezembro/2026
+Belo Horizonte,Pampulha,apartamento,venda,9587.5,7425.7,11709.7,109,5.88,dezembro/2026
+Belo Horizonte,Pampulha,apartamento,aluguel,47.0,40.5,61.1,15,5.88,dezembro/2026
+Belo Horizonte,Paquetá,apartamento,venda,7099.2,5508.9,9021.7,192,7.67,dezembro/2026
+Belo Horizonte,Paquetá,apartamento,aluguel,45.4,30.0,56.7,58,7.67,dezembro/2026
+Belo Horizonte,Paraíso,apartamento,venda,7563.9,6061.4,9048.1,6,,dezembro/2026
+Belo Horizonte,Paraúna,apartamento,venda,5316.7,4837.4,5564.9,5,,dezembro/2026
+Belo Horizonte,Paraúna (Venda Nova),apartamento,venda,5191.5,4762.9,7645.3,8,,dezembro/2026
+Belo Horizonte,Parque Copacabana,apartamento,venda,5440.0,4564.6,6914.5,26,,dezembro/2026
+Belo Horizonte,Parque São Pedro,apartamento,venda,4727.3,3991.4,5176.8,23,6.55,dezembro/2026
+Belo Horizonte,Parque São Pedro,apartamento,aluguel,25.8,25.0,41.5,5,6.55,dezembro/2026
+Belo Horizonte,Parque Turistas,apartamento,venda,3612.1,3434.3,3862.3,6,,dezembro/2026
+Belo Horizonte,Paulo VI,apartamento,venda,4643.9,4127.0,5108.5,10,,dezembro/2026
+Belo Horizonte,Petrópolis,apartamento,venda,5111.1,4844.4,5593.8,11,,dezembro/2026
+Belo Horizonte,Pindorama,apartamento,venda,5581.4,4204.1,8007.8,8,,dezembro/2026
+Belo Horizonte,Pirajá,apartamento,venda,4935.3,4215.8,6882.0,18,,dezembro/2026
+Belo Horizonte,Piratininga,apartamento,venda,4666.7,4087.0,5859.6,115,9.54,dezembro/2026
+Belo Horizonte,Piratininga,apartamento,aluguel,37.1,29.0,39.7,6,9.54,dezembro/2026
+Belo Horizonte,Planalto,apartamento,venda,6290.3,5160.0,8014.8,237,6.94,dezembro/2026
+Belo Horizonte,Planalto,apartamento,aluguel,36.4,30.2,44.8,33,6.94,dezembro/2026
+Belo Horizonte,Pompéia,apartamento,venda,6838.5,5657.1,8017.9,35,,dezembro/2026
+Belo Horizonte,Pousada Santo Antônio,apartamento,venda,5924.2,5787.9,6250.0,10,,dezembro/2026
+Belo Horizonte,Prado,apartamento,venda,10488.1,8384.9,13906.4,282,5.64,dezembro/2026
+Belo Horizonte,Prado,apartamento,aluguel,49.3,37.1,65.8,44,5.64,dezembro/2026
+Belo Horizonte,Renascença,apartamento,venda,5847.2,4703.9,8037.0,80,,dezembro/2026
+Belo Horizonte,Rio Branco,apartamento,venda,5387.7,4344.0,7097.2,96,6.95,dezembro/2026
+Belo Horizonte,Rio Branco,apartamento,aluguel,31.2,28.8,33.7,8,6.95,dezembro/2026
+Belo Horizonte,Sagrada Família,apartamento,venda,6790.1,5108.0,8757.4,263,6.63,dezembro/2026
+Belo Horizonte,Sagrada Família,apartamento,aluguel,37.5,26.8,47.8,63,6.63,dezembro/2026
+Belo Horizonte,Salgado Filho,apartamento,venda,6764.7,5294.1,7898.6,85,6.79,dezembro/2026
+Belo Horizonte,Salgado Filho,apartamento,aluguel,38.3,33.2,45.7,14,6.79,dezembro/2026
+Belo Horizonte,Santa Amélia,apartamento,venda,6175.4,4737.6,7955.3,292,6.02,dezembro/2026
+Belo Horizonte,Santa Amélia,apartamento,aluguel,31.0,25.1,38.3,51,6.02,dezembro/2026
+Belo Horizonte,Santa Branca,apartamento,venda,6605.0,5312.9,8684.7,216,5.8,dezembro/2026
+Belo Horizonte,Santa Branca,apartamento,aluguel,31.9,26.1,39.3,20,5.8,dezembro/2026
+Belo Horizonte,Santa Cruz,apartamento,venda,6027.2,4723.9,7278.1,68,5.61,dezembro/2026
+Belo Horizonte,Santa Cruz,apartamento,aluguel,28.2,22.6,37.5,17,5.61,dezembro/2026
+Belo Horizonte,Santa Efigênia,apartamento,venda,10947.0,7182.8,16536.7,240,5.01,dezembro/2026
+Belo Horizonte,Santa Efigênia,apartamento,aluguel,45.7,36.9,69.3,73,5.01,dezembro/2026
+Belo Horizonte,Santa Helena,apartamento,venda,7368.9,6562.5,8180.7,39,5.49,dezembro/2026
+Belo Horizonte,Santa Helena,apartamento,aluguel,33.7,30.8,44.4,7,5.49,dezembro/2026
+Belo Horizonte,Santa Inês,apartamento,venda,7019.7,5425.6,8750.0,120,7.33,dezembro/2026
+Belo Horizonte,Santa Inês,apartamento,aluguel,42.9,37.5,79.2,10,7.33,dezembro/2026
+Belo Horizonte,Santa Lúcia,apartamento,venda,14285.7,8051.4,17509.4,271,2.52,dezembro/2026
+Belo Horizonte,Santa Lúcia,apartamento,aluguel,30.0,24.3,60.8,35,2.52,dezembro/2026
+Belo Horizonte,Santa Maria,apartamento,venda,5201.3,4483.6,8063.6,34,,dezembro/2026
+Belo Horizonte,Santa Mônica,apartamento,venda,5833.3,4615.4,7657.1,373,7.43,dezembro/2026
+Belo Horizonte,Santa Mônica,apartamento,aluguel,36.1,31.8,45.9,32,7.43,dezembro/2026
+Belo Horizonte,Santa Rosa,apartamento,venda,7359.0,5303.9,9337.0,162,4.88,dezembro/2026
+Belo Horizonte,Santa Rosa,apartamento,aluguel,29.9,23.5,44.6,20,4.88,dezembro/2026
+Belo Horizonte,Santa Tereza,apartamento,venda,7300.0,5525.4,8409.6,104,7.38,dezembro/2026
+Belo Horizonte,Santa Tereza,apartamento,aluguel,44.9,27.5,88.4,19,7.38,dezembro/2026
+Belo Horizonte,Santa Terezinha,apartamento,venda,5684.9,4574.4,8526.8,82,7.98,dezembro/2026
+Belo Horizonte,Santa Terezinha,apartamento,aluguel,37.8,30.7,46.7,9,7.98,dezembro/2026
+Belo Horizonte,Santo Agostinho,apartamento,venda,16180.6,10000.0,20279.2,318,5.07,dezembro/2026
+Belo Horizonte,Santo Agostinho,apartamento,aluguel,68.4,46.6,92.4,88,5.07,dezembro/2026
+Belo Horizonte,Santo André,apartamento,venda,5066.7,4638.6,7105.8,15,,dezembro/2026
+Belo Horizonte,Santo Antônio,apartamento,venda,11119.6,6880.4,16934.3,542,4.25,dezembro/2026
+Belo Horizonte,Santo Antônio,apartamento,aluguel,39.4,30.3,49.3,104,4.25,dezembro/2026
+Belo Horizonte,São Bento,apartamento,venda,14120.0,7552.3,14854.1,26,,dezembro/2026
+Belo Horizonte,São Bernardo,apartamento,venda,7308.5,5435.9,7743.6,11,,dezembro/2026
+Belo Horizonte,São Cristóvão,apartamento,venda,6087.3,4551.1,10909.1,44,,dezembro/2026
+Belo Horizonte,São Francisco,apartamento,venda,6517.9,4774.8,7273.8,32,5.97,dezembro/2026
+Belo Horizonte,São Francisco,apartamento,aluguel,32.4,24.9,35.4,6,5.97,dezembro/2026
+Belo Horizonte,São Gabriel,apartamento,venda,5038.1,4302.8,5882.4,33,8.98,dezembro/2026
+Belo Horizonte,São Gabriel,apartamento,aluguel,37.7,33.0,45.3,6,8.98,dezembro/2026
+Belo Horizonte,São Geraldo,apartamento,venda,6032.7,5196.2,8657.1,30,,dezembro/2026
+Belo Horizonte,São João Batista,apartamento,venda,5285.7,4218.0,6470.6,153,6.9,dezembro/2026
+Belo Horizonte,São João Batista,apartamento,aluguel,30.4,24.2,33.9,20,6.9,dezembro/2026
+Belo Horizonte,São José,apartamento,venda,7444.1,5478.5,9389.9,48,6.13,dezembro/2026
+Belo Horizonte,São José,apartamento,aluguel,38.0,29.4,60.6,10,6.13,dezembro/2026
+Belo Horizonte,São José (Pampulha),apartamento,venda,6629.8,6372.8,8376.8,6,,dezembro/2026
+Belo Horizonte,São Lucas,apartamento,venda,7893.7,5380.8,12379.3,162,4.1,dezembro/2026
+Belo Horizonte,São Lucas,apartamento,aluguel,27.0,19.2,36.8,20,4.1,dezembro/2026
+Belo Horizonte,São Luiz,apartamento,venda,8446.8,6363.6,10247.3,110,4.16,dezembro/2026
+Belo Horizonte,São Luiz,apartamento,aluguel,29.3,25.9,34.3,20,4.16,dezembro/2026
+Belo Horizonte,São Luiz/Pampulha,apartamento,venda,10630.9,8750.7,11560.3,6,,dezembro/2026
+Belo Horizonte,São Paulo,apartamento,venda,5716.8,4795.0,6662.1,12,,dezembro/2026
+Belo Horizonte,São Pedro,apartamento,venda,12097.7,8068.2,17536.5,246,4.76,dezembro/2026
+Belo Horizonte,São Pedro,apartamento,aluguel,48.0,35.5,76.4,74,4.76,dezembro/2026
+Belo Horizonte,São Salvador,apartamento,venda,6016.7,5007.8,7194.4,8,,dezembro/2026
+Belo Horizonte,Savassi,apartamento,venda,16684.5,11294.9,20498.6,384,4.81,dezembro/2026
+Belo Horizonte,Savassi,apartamento,aluguel,66.9,44.0,91.8,142,4.81,dezembro/2026
+Belo Horizonte,Serra,apartamento,venda,10247.7,7409.0,13945.9,483,5.27,dezembro/2026
+Belo Horizonte,Serra,apartamento,aluguel,45.0,33.8,60.4,69,5.27,dezembro/2026
+Belo Horizonte,Serra Verde (Venda Nova),apartamento,venda,4250.0,3829.8,5900.0,17,,dezembro/2026
+Belo Horizonte,Serrano,apartamento,venda,6513.2,4993.8,8473.0,134,6.91,dezembro/2026
+Belo Horizonte,Serrano,apartamento,aluguel,37.5,25.8,47.7,20,6.91,dezembro/2026
+Belo Horizonte,Silveira,apartamento,venda,6920.7,5424.1,8189.7,83,7.16,dezembro/2026
+Belo Horizonte,Silveira,apartamento,aluguel,41.3,32.9,45.5,24,7.16,dezembro/2026
+Belo Horizonte,Sinimbu,apartamento,venda,6521.6,4605.9,10158.3,8,,dezembro/2026
+Belo Horizonte,Sion,apartamento,venda,11212.4,7678.6,15620.0,422,4.69,dezembro/2026
+Belo Horizonte,Sion,apartamento,aluguel,43.8,32.3,55.8,87,4.69,dezembro/2026
+Belo Horizonte,Solar do Barreiro,apartamento,venda,4133.3,3808.9,4940.5,10,,dezembro/2026
+Belo Horizonte,Solar do Barreiro (Barreiro),apartamento,venda,4256.1,3717.9,5000.0,8,8.15,dezembro/2026
+Belo Horizonte,Solar do Barreiro (Barreiro),apartamento,aluguel,28.9,24.0,30.7,5,8.15,dezembro/2026
+Belo Horizonte,Solimões,apartamento,venda,4195.8,4019.2,4423.1,5,,dezembro/2026
+Belo Horizonte,Teixeira Dias,apartamento,venda,5882.2,5137.5,7809.9,38,9.34,dezembro/2026
+Belo Horizonte,Teixeira Dias,apartamento,aluguel,45.8,42.3,48.1,9,9.34,dezembro/2026
+Belo Horizonte,Teixeira Dias (Barreiro),apartamento,venda,5913.5,4547.0,7457.8,20,,dezembro/2026
+Belo Horizonte,Tirol,apartamento,venda,5734.2,4654.9,6974.2,52,,dezembro/2026
+Belo Horizonte,Trevo,apartamento,venda,4655.2,4400.0,5431.8,37,11.34,dezembro/2026
+Belo Horizonte,Trevo,apartamento,aluguel,44.0,30.2,45.8,5,11.34,dezembro/2026
+Belo Horizonte,União,apartamento,venda,7006.4,5222.2,8737.1,133,4.59,dezembro/2026
+Belo Horizonte,União,apartamento,aluguel,26.8,23.3,41.1,13,4.59,dezembro/2026
+Belo Horizonte,Vale do Jatobá,apartamento,venda,5726.8,4537.9,24250.7,10,,dezembro/2026
+Belo Horizonte,Venda Nova,apartamento,venda,4574.3,3666.2,5326.6,40,,dezembro/2026
+Belo Horizonte,Vera Cruz,apartamento,venda,3429.3,3144.4,6179.7,8,,dezembro/2026
+Belo Horizonte,Vila Cloris,apartamento,venda,5470.1,4545.5,6555.6,89,,dezembro/2026
+Belo Horizonte,Vila Paris,apartamento,venda,10526.3,7300.6,14367.2,101,5.51,dezembro/2026
+Belo Horizonte,Vila Paris,apartamento,aluguel,48.3,36.7,57.9,18,5.51,dezembro/2026
+Belo Horizonte,Vitória,apartamento,venda,3800.0,3444.3,4355.6,11,,dezembro/2026
+Belo Horizonte,Alípio de Melo,terreno,venda,733.8,694.4,3000.0,5,,dezembro/2026
+Belo Horizonte,Alto Caiçaras,terreno,venda,1005.7,708.1,1375.0,8,,dezembro/2026
+Belo Horizonte,Alto dos Pinheiros,terreno,venda,1299.5,1276.9,1435.2,7,,dezembro/2026
+Belo Horizonte,Álvaro Camargos,terreno,venda,1351.4,1194.4,1361.1,5,,dezembro/2026
+Belo Horizonte,Aparecida,terreno,venda,1070.2,997.5,1479.3,5,,dezembro/2026
+Belo Horizonte,Araguaia,terreno,venda,1257.9,1253.1,1388.9,5,,dezembro/2026
+Belo Horizonte,Bandeirantes,terreno,venda,1095.5,982.0,1249.8,50,,dezembro/2026
+Belo Horizonte,Barreiro,terreno,venda,3027.8,2660.3,3414.5,11,,dezembro/2026
+Belo Horizonte,Betânia,terreno,venda,1510.1,1275.6,2889.3,14,,dezembro/2026
+Belo Horizonte,Boa Vista,terreno,venda,1525.0,1246.8,4210.5,5,,dezembro/2026
+Belo Horizonte,Bonfim,terreno,venda,1428.6,1071.4,2080.4,5,,dezembro/2026
+Belo Horizonte,Brasil Industrial,terreno,venda,1215.3,1197.9,1347.2,6,,dezembro/2026
+Belo Horizonte,Braúnas,terreno,venda,852.4,727.4,1061.7,30,,dezembro/2026
+Belo Horizonte,Buritis,terreno,venda,1470.6,1126.1,2158.1,63,,dezembro/2026
+Belo Horizonte,Cachoeirinha,terreno,venda,1463.0,1244.2,2847.8,18,,dezembro/2026
+Belo Horizonte,Caiçaras,terreno,venda,1882.4,1457.3,2748.3,43,,dezembro/2026
+Belo Horizonte,Calafate,terreno,venda,2361.1,2249.9,3125.8,7,,dezembro/2026
+Belo Horizonte,Camargos,terreno,venda,1203.7,1111.0,1472.7,7,,dezembro/2026
+Belo Horizonte,Canaã,terreno,venda,916.7,833.3,972.2,5,,dezembro/2026
+Belo Horizonte,Carlos Prates,terreno,venda,1571.4,1524.0,1915.7,21,,dezembro/2026
+Belo Horizonte,Casa Branca,terreno,venda,1013.9,1000.0,1152.8,5,,dezembro/2026
+Belo Horizonte,Castelo,terreno,venda,3097.3,2500.0,3333.3,29,,dezembro/2026
+Belo Horizonte,Cenáculo,terreno,venda,884.7,757.6,1412.4,5,,dezembro/2026
+Belo Horizonte,Céu Azul,terreno,venda,1124.1,916.7,1263.7,25,,dezembro/2026
+Belo Horizonte,Cinquentenario,terreno,venda,1523.9,1300.8,1705.4,12,,dezembro/2026
+Belo Horizonte,Colégio Batista,terreno,venda,1992.6,1663.8,2738.8,8,,dezembro/2026
+Belo Horizonte,Comiteco,terreno,venda,1403.1,1153.8,1589.5,13,,dezembro/2026
+Belo Horizonte,Concórdia,terreno,venda,1234.6,1096.7,1770.8,17,,dezembro/2026
+Belo Horizonte,Copacabana,terreno,venda,880.7,627.1,1423.0,15,,dezembro/2026
+Belo Horizonte,Diamante,terreno,venda,1481.3,1200.0,1902.1,30,,dezembro/2026
+Belo Horizonte,Dom Bosco,terreno,venda,1382.7,941.7,2070.8,12,,dezembro/2026
+Belo Horizonte,Dona Clara,terreno,venda,2168.4,1946.4,2916.7,9,,dezembro/2026
+Belo Horizonte,Engenho Nogueira,terreno,venda,766.5,738.6,812.4,5,,dezembro/2026
+Belo Horizonte,Esplanada,terreno,venda,1985.7,1856.1,2719.9,7,,dezembro/2026
+Belo Horizonte,Estoril,terreno,venda,1513.9,1287.0,2024.4,44,,dezembro/2026
+Belo Horizonte,Eymard,terreno,venda,1160.4,1042.0,1396.1,7,,dezembro/2026
+Belo Horizonte,Fernão Dias,terreno,venda,1738.4,1444.1,2076.0,20,,dezembro/2026
+Belo Horizonte,Floramar,terreno,venda,1888.9,1527.8,3863.6,5,,dezembro/2026
+Belo Horizonte,Floresta,terreno,venda,2594.0,2389.7,3275.1,14,,dezembro/2026
+Belo Horizonte,Garças,terreno,venda,926.4,690.6,1074.2,44,,dezembro/2026
+Belo Horizonte,Glória,terreno,venda,1498.4,1223.4,1754.5,24,,dezembro/2026
+Belo Horizonte,Goiânia,terreno,venda,946.4,887.7,1027.1,12,,dezembro/2026
+Belo Horizonte,Graça,terreno,venda,1527.8,1279.8,1950.0,9,,dezembro/2026
+Belo Horizonte,Gutierrez,terreno,venda,3213.0,1359.4,4106.5,6,,dezembro/2026
+Belo Horizonte,Havaí,terreno,venda,1383.1,1252.9,1609.7,12,,dezembro/2026
+Belo Horizonte,Heliópolis,terreno,venda,1218.1,1135.4,1557.1,10,,dezembro/2026
+Belo Horizonte,Inconfidência,terreno,venda,2250.0,812.6,3896.9,6,,dezembro/2026
+Belo Horizonte,Indaiá,terreno,venda,2049.8,1776.5,2219.3,11,,dezembro/2026
+Belo Horizonte,Ipiranga,terreno,venda,2819.4,1935.6,3431.3,12,,dezembro/2026
+Belo Horizonte,Itapoã,terreno,venda,3099.9,2506.9,3578.6,12,,dezembro/2026
+Belo Horizonte,Jaqueline,terreno,venda,791.7,714.4,1081.3,16,,dezembro/2026
+Belo Horizonte,Jardim América,terreno,venda,1506.8,1373.9,1688.3,11,,dezembro/2026
+Belo Horizonte,Jardim Atlântico,terreno,venda,1045.8,764.6,1443.1,42,,dezembro/2026
+Belo Horizonte,Jardim Leblon,terreno,venda,1114.1,1081.9,1316.7,7,,dezembro/2026
+Belo Horizonte,Jardim Montanhês,terreno,venda,1333.3,986.0,1430.6,7,,dezembro/2026
+Belo Horizonte,Jardim Pirineus,terreno,venda,661.5,433.7,736.7,5,,dezembro/2026
+Belo Horizonte,Jardim Vitória,terreno,venda,772.5,542.7,1054.1,43,,dezembro/2026
+Belo Horizonte,João Pinheiro,terreno,venda,1194.4,1086.1,1583.3,15,,dezembro/2026
+Belo Horizonte,Juliana,terreno,venda,1101.9,937.5,1296.3,9,,dezembro/2026
+Belo Horizonte,Lagoinha,terreno,venda,1500.0,1169.2,2293.6,9,,dezembro/2026
+Belo Horizonte,Letícia,terreno,venda,1347.2,1094.2,1451.4,6,,dezembro/2026
+Belo Horizonte,Liberdade,terreno,venda,2282.4,1963.3,2601.9,10,,dezembro/2026
+Belo Horizonte,Luxemburgo,terreno,venda,2935.6,1700.0,3588.0,5,,dezembro/2026
+Belo Horizonte,Manacás,terreno,venda,1100.0,998.0,1239.1,29,,dezembro/2026
+Belo Horizonte,Mangabeiras,terreno,venda,1725.9,1140.0,2465.6,15,,dezembro/2026
+Belo Horizonte,Mantiqueira,terreno,venda,984.8,710.3,1087.9,14,,dezembro/2026
+Belo Horizonte,Maria Virgínia,terreno,venda,1533.3,1169.6,2880.7,5,,dezembro/2026
+Belo Horizonte,Milionários,terreno,venda,1527.8,1319.4,1861.1,9,,dezembro/2026
+Belo Horizonte,Nova Esperança,terreno,venda,916.7,875.0,1247.2,9,,dezembro/2026
+Belo Horizonte,Nova Floresta,terreno,venda,1666.7,1211.8,2143.2,11,,dezembro/2026
+Belo Horizonte,Nova Gameleira,terreno,venda,1053.6,888.9,1083.3,5,,dezembro/2026
+Belo Horizonte,Nova Suíssa,terreno,venda,1873.3,1696.6,2281.2,10,,dezembro/2026
+Belo Horizonte,Ouro Minas,terreno,venda,1027.8,972.2,1111.1,5,,dezembro/2026
+Belo Horizonte,Ouro Preto,terreno,venda,1153.4,886.3,1743.7,58,,dezembro/2026
+Belo Horizonte,Padre Eustáquio,terreno,venda,1617.3,1388.4,3088.0,28,,dezembro/2026
+Belo Horizonte,Palmares,terreno,venda,2469.8,1891.2,2892.9,8,,dezembro/2026
+Belo Horizonte,Palmeiras,terreno,venda,1264.8,936.7,1816.0,38,,dezembro/2026
+Belo Horizonte,Pampulha,terreno,venda,1330.7,892.9,1721.3,9,,dezembro/2026
+Belo Horizonte,Paquetá,terreno,venda,2000.0,1666.7,2917.7,21,,dezembro/2026
+Belo Horizonte,Paraíso,terreno,venda,1200.0,1064.6,1411.8,11,,dezembro/2026
+Belo Horizonte,Planalto,terreno,venda,1611.1,1250.0,2083.3,41,,dezembro/2026
+Belo Horizonte,Pompéia,terreno,venda,1308.3,1150.5,1500.0,6,,dezembro/2026
+Belo Horizonte,Pousada Santo Antônio,terreno,venda,722.7,700.0,833.3,5,,dezembro/2026
+Belo Horizonte,Prado,terreno,venda,3700.0,2537.9,4400.0,9,,dezembro/2026
+Belo Horizonte,Rio Branco,terreno,venda,2626.3,1666.7,3593.2,17,,dezembro/2026
+Belo Horizonte,Sagrada Família,terreno,venda,1941.9,1514.2,2254.2,32,,dezembro/2026
+Belo Horizonte,Salgado Filho,terreno,venda,1513.9,1325.5,1633.1,16,,dezembro/2026
+Belo Horizonte,Santa Amélia,terreno,venda,1757.6,1402.8,2316.0,34,,dezembro/2026
+Belo Horizonte,Santa Branca,terreno,venda,1671.4,1546.3,1930.6,14,,dezembro/2026
+Belo Horizonte,Santa Cruz,terreno,venda,1593.7,1417.7,2090.2,24,,dezembro/2026
+Belo Horizonte,Santa Efigênia,terreno,venda,2553.2,2142.9,3472.2,37,,dezembro/2026
+Belo Horizonte,Santa Helena,terreno,venda,2361.1,1857.4,4251.7,5,,dezembro/2026
+Belo Horizonte,Santa Lúcia,terreno,venda,1887.8,1356.0,2334.8,52,,dezembro/2026
+Belo Horizonte,Santa Mônica,terreno,venda,1563.3,1159.0,2462.9,32,,dezembro/2026
+Belo Horizonte,Santa Rosa,terreno,venda,2238.8,1703.6,2425.4,11,,dezembro/2026
+Belo Horizonte,Santa Tereza,terreno,venda,3164.6,2237.5,3518.8,11,,dezembro/2026
+Belo Horizonte,Santa Terezinha,terreno,venda,1319.4,1150.5,1430.6,6,,dezembro/2026
+Belo Horizonte,Santo André,terreno,venda,1331.1,1150.0,1437.6,7,,dezembro/2026
+Belo Horizonte,Santo Antônio,terreno,venda,3706.7,3030.3,4658.4,13,,dezembro/2026
+Belo Horizonte,São Bento,terreno,venda,2111.1,1812.1,2381.9,8,,dezembro/2026
+Belo Horizonte,São Bernardo,terreno,venda,1111.1,854.7,1470.6,13,,dezembro/2026
+Belo Horizonte,São Cristóvão,terreno,venda,1149.4,1054.1,1190.5,5,,dezembro/2026
+Belo Horizonte,São Francisco,terreno,venda,1170.0,1000.0,1563.8,18,,dezembro/2026
+Belo Horizonte,São Gabriel,terreno,venda,1410.7,1179.2,2332.9,8,,dezembro/2026
+Belo Horizonte,São Geraldo,terreno,venda,1021.6,623.4,1152.8,9,,dezembro/2026
+Belo Horizonte,São João Batista,terreno,venda,1368.4,1114.4,1740.1,27,,dezembro/2026
+Belo Horizonte,São Lucas,terreno,venda,1787.8,1460.7,1900.0,17,,dezembro/2026
+Belo Horizonte,São Luiz,terreno,venda,1440.6,1291.2,2673.4,30,,dezembro/2026
+Belo Horizonte,São Marcos,terreno,venda,916.7,888.9,1250.0,5,,dezembro/2026
+Belo Horizonte,São Pedro,terreno,venda,3157.9,1750.0,3902.0,11,,dezembro/2026
+Belo Horizonte,Serra,terreno,venda,3555.6,2801.9,4203.4,19,,dezembro/2026
+Belo Horizonte,Serrano,terreno,venda,1813.5,1650.0,1927.0,11,,dezembro/2026
+Belo Horizonte,Tirol,terreno,venda,1500.0,1200.0,2428.6,17,,dezembro/2026
+Belo Horizonte,Trevo,terreno,venda,792.1,684.2,927.7,50,,dezembro/2026
+Belo Horizonte,União,terreno,venda,1904.8,1375.0,2347.2,31,,dezembro/2026
+Belo Horizonte,Venda Nova,terreno,venda,2086.5,1419.3,2766.7,42,,dezembro/2026
+Belo Horizonte,Vera Cruz,terreno,venda,1000.0,882.4,1710.5,5,,dezembro/2026
+Belo Horizonte,Vila Cloris,terreno,venda,1500.0,1111.6,1728.2,15,,dezembro/2026
+Belo Horizonte,Xodó Marize,terreno,venda,1075.9,723.7,1160.3,7,,dezembro/2026
+Belo Horizonte,Alípio de Melo,sala,venda,5007.4,4578.7,7043.5,6,15.48,dezembro/2026
+Belo Horizonte,Alípio de Melo,sala,aluguel,64.6,49.3,78.0,10,15.48,dezembro/2026
+Belo Horizonte,Anchieta,sala,venda,11250.0,8484.3,15984.7,7,3.84,dezembro/2026
+Belo Horizonte,Anchieta,sala,aluguel,36.0,25.6,43.2,7,3.84,dezembro/2026
+Belo Horizonte,Barreiro,sala,venda,6350.9,5000.0,9692.3,21,7.61,dezembro/2026
+Belo Horizonte,Barreiro,sala,aluguel,40.3,31.5,66.6,78,7.61,dezembro/2026
+Belo Horizonte,Barro Preto,sala,venda,5714.3,3612.5,7977.3,107,7.35,dezembro/2026
+Belo Horizonte,Barro Preto,sala,aluguel,35.0,22.0,48.3,108,7.35,dezembro/2026
+Belo Horizonte,Belvedere,sala,venda,18000.0,12291.7,20300.0,48,5.91,dezembro/2026
+Belo Horizonte,Belvedere,sala,aluguel,88.7,61.1,116.0,25,5.91,dezembro/2026
+Belo Horizonte,Betânia,sala,aluguel,38.3,34.8,46.1,11,,dezembro/2026
+Belo Horizonte,Boa Viagem,sala,venda,7485.7,6321.4,9679.7,8,8.48,dezembro/2026
+Belo Horizonte,Boa Viagem,sala,aluguel,52.9,42.0,84.0,13,8.48,dezembro/2026
+Belo Horizonte,Boa Vista,sala,aluguel,31.2,22.7,36.6,6,,dezembro/2026
+Belo Horizonte,Brasil Industrial,sala,aluguel,28.0,12.5,40.0,5,,dezembro/2026
+Belo Horizonte,Buritis,sala,venda,7750.0,6285.7,9486.4,101,8.76,dezembro/2026
+Belo Horizonte,Buritis,sala,aluguel,56.6,42.9,83.6,90,8.76,dezembro/2026
+Belo Horizonte,Cachoeirinha,sala,venda,3714.3,3000.0,3750.0,5,7.17,dezembro/2026
+Belo Horizonte,Cachoeirinha,sala,aluguel,22.2,22.2,53.3,5,7.17,dezembro/2026
+Belo Horizonte,Caiçaras,sala,venda,6456.0,4783.4,8619.9,24,7.19,dezembro/2026
+Belo Horizonte,Caiçaras,sala,aluguel,38.7,35.6,50.0,17,7.19,dezembro/2026
+Belo Horizonte,Camargos,sala,aluguel,42.9,22.0,46.0,5,,dezembro/2026
+Belo Horizonte,Cardoso,sala,aluguel,32.2,29.0,36.2,6,,dezembro/2026
+Belo Horizonte,Carlos Prates,sala,venda,4879.4,3682.1,5376.6,6,6.27,dezembro/2026
+Belo Horizonte,Carlos Prates,sala,aluguel,25.5,12.4,52.0,9,6.27,dezembro/2026
+Belo Horizonte,Carmo,sala,venda,10416.7,5644.7,12391.3,13,5.48,dezembro/2026
+Belo Horizonte,Carmo,sala,aluguel,47.6,42.7,75.4,7,5.48,dezembro/2026
+Belo Horizonte,Castelo,sala,venda,22034.5,10375.0,22424.7,16,3.71,dezembro/2026
+Belo Horizonte,Castelo,sala,aluguel,68.2,51.8,91.7,51,3.71,dezembro/2026
+Belo Horizonte,Centro,sala,venda,3138.9,2371.0,5305.6,163,10.74,dezembro/2026
+Belo Horizonte,Centro,sala,aluguel,28.1,18.5,47.0,199,10.74,dezembro/2026
+Belo Horizonte,Cidade Jardim,sala,venda,6893.8,5518.8,10527.3,12,6.96,dezembro/2026
+Belo Horizonte,Cidade Jardim,sala,aluguel,40.0,31.4,66.7,9,6.96,dezembro/2026
+Belo Horizonte,Cidade Nova,sala,venda,6886.0,5919.4,7678.1,14,19.19,dezembro/2026
+Belo Horizonte,Cidade Nova,sala,aluguel,110.1,57.0,124.0,11,19.19,dezembro/2026
+Belo Horizonte,Coração Eucarístico,sala,venda,8080.7,4808.7,11019.3,6,,dezembro/2026
+Belo Horizonte,Cruzeiro,sala,venda,6200.0,5366.4,9141.3,16,,dezembro/2026
+Belo Horizonte,Diamante,sala,aluguel,30.5,23.8,47.5,7,,dezembro/2026
+Belo Horizonte,Dom Cabral,sala,venda,9982.4,9910.4,10914.1,7,,dezembro/2026
+Belo Horizonte,Dona Clara,sala,venda,10169.9,6101.5,13544.9,10,7.47,dezembro/2026
+Belo Horizonte,Dona Clara,sala,aluguel,63.3,51.4,67.8,6,7.47,dezembro/2026
+Belo Horizonte,Estoril,sala,venda,6899.4,5009.2,9465.1,90,8.14,dezembro/2026
+Belo Horizonte,Estoril,sala,aluguel,46.8,37.4,66.2,76,8.14,dezembro/2026
+Belo Horizonte,Fernão Dias,sala,venda,11428.6,8846.6,12198.8,11,,dezembro/2026
+Belo Horizonte,Floresta,sala,venda,4800.0,2444.4,8673.5,17,14.05,dezembro/2026
+Belo Horizonte,Floresta,sala,aluguel,56.2,42.7,80.0,33,14.05,dezembro/2026
+Belo Horizonte,Funcionários,sala,venda,8111.1,6094.3,10923.7,138,7.22,dezembro/2026
+Belo Horizonte,Funcionários,sala,aluguel,48.8,37.0,66.1,86,7.22,dezembro/2026
+Belo Horizonte,Glória,sala,aluguel,32.1,30.4,41.9,6,,dezembro/2026
+Belo Horizonte,Graça,sala,venda,4555.6,4305.6,5156.2,5,,dezembro/2026
+Belo Horizonte,Guarani,sala,aluguel,36.2,30.5,55.0,8,,dezembro/2026
+Belo Horizonte,Gutierrez,sala,venda,6678.7,4648.8,9717.7,22,7.91,dezembro/2026
+Belo Horizonte,Gutierrez,sala,aluguel,44.0,32.0,53.3,13,7.91,dezembro/2026
+Belo Horizonte,Havaí,sala,aluguel,29.0,25.0,35.3,18,,dezembro/2026
+Belo Horizonte,Inconfidência,sala,aluguel,26.6,13.3,37.5,5,,dezembro/2026
+Belo Horizonte,Independência,sala,aluguel,28.6,18.0,31.6,5,,dezembro/2026
+Belo Horizonte,Ipiranga,sala,aluguel,46.9,38.8,61.6,7,,dezembro/2026
+Belo Horizonte,Itapoã,sala,venda,6916.7,3673.5,7291.7,5,,dezembro/2026
+Belo Horizonte,Jaraguá,sala,aluguel,74.0,54.6,82.0,8,,dezembro/2026
+Belo Horizonte,Jatobá,sala,aluguel,20.6,15.5,27.7,5,,dezembro/2026
+Belo Horizonte,Liberdade,sala,venda,11946.9,9444.4,14925.0,21,4.27,dezembro/2026
+Belo Horizonte,Liberdade,sala,aluguel,42.5,32.3,57.3,10,4.27,dezembro/2026
+Belo Horizonte,Liberdade/Jaraguá,sala,venda,9096.2,8898.8,10416.7,10,,dezembro/2026
+Belo Horizonte,Lindéia,sala,aluguel,23.8,22.0,32.1,7,,dezembro/2026
+Belo Horizonte,Lourdes,sala,venda,6728.9,4413.8,10293.3,86,8.13,dezembro/2026
+Belo Horizonte,Lourdes,sala,aluguel,45.6,32.9,72.5,91,8.13,dezembro/2026
+Belo Horizonte,Luxemburgo,sala,venda,5500.0,4304.8,6619.6,8,9.19,dezembro/2026
+Belo Horizonte,Luxemburgo,sala,aluguel,42.1,28.4,58.8,16,9.19,dezembro/2026
+Belo Horizonte,Milionários,sala,venda,9312.9,6500.0,9596.0,5,4.87,dezembro/2026
+Belo Horizonte,Milionários,sala,aluguel,37.8,35.6,43.9,11,4.87,dezembro/2026
+Belo Horizonte,Miramar,sala,aluguel,37.5,35.0,37.5,5,,dezembro/2026
+Belo Horizonte,Nova Granada,sala,venda,19221.8,10665.9,24668.5,6,2.5,dezembro/2026
+Belo Horizonte,Nova Granada,sala,aluguel,40.0,26.6,49.7,11,2.5,dezembro/2026
+Belo Horizonte,Nova Suíssa,sala,venda,14800.0,12000.0,20527.9,38,4.44,dezembro/2026
+Belo Horizonte,Nova Suíssa,sala,aluguel,54.8,46.2,64.0,8,4.44,dezembro/2026
+Belo Horizonte,Ouro Preto,sala,venda,8948.9,6414.6,14001.2,42,8.05,dezembro/2026
+Belo Horizonte,Ouro Preto,sala,aluguel,60.0,44.5,80.4,52,8.05,dezembro/2026
+Belo Horizonte,Padre Eustáquio,sala,venda,7477.2,6004.4,8400.0,5,4.38,dezembro/2026
+Belo Horizonte,Padre Eustáquio,sala,aluguel,27.3,21.8,80.0,13,4.38,dezembro/2026
+Belo Horizonte,Palmares,sala,aluguel,40.7,32.1,43.3,6,,dezembro/2026
+Belo Horizonte,Paquetá,sala,aluguel,110.0,102.8,110.0,5,,dezembro/2026
+Belo Horizonte,Planalto,sala,venda,7000.0,6333.3,8888.9,9,10.37,dezembro/2026
+Belo Horizonte,Planalto,sala,aluguel,60.5,50.9,77.1,15,10.37,dezembro/2026
+Belo Horizonte,Prado,sala,venda,6153.2,3912.7,8502.7,20,6.24,dezembro/2026
+Belo Horizonte,Prado,sala,aluguel,32.0,23.8,44.8,18,6.24,dezembro/2026
+Belo Horizonte,Sagrada Família,sala,venda,5104.2,3802.8,6985.6,12,9.4,dezembro/2026
+Belo Horizonte,Sagrada Família,sala,aluguel,40.0,34.4,61.6,10,9.4,dezembro/2026
+Belo Horizonte,Salgado Filho,sala,aluguel,36.8,35.0,42.5,9,,dezembro/2026
+Belo Horizonte,Santa Amélia,sala,venda,18181.8,11338.1,19166.7,7,3.96,dezembro/2026
+Belo Horizonte,Santa Amélia,sala,aluguel,60.0,50.9,76.5,11,3.96,dezembro/2026
+Belo Horizonte,Santa Branca,sala,venda,11180.6,10759.1,12125.0,8,,dezembro/2026
+Belo Horizonte,Santa Cruz,sala,venda,4180.0,2857.1,7000.0,5,,dezembro/2026
+Belo Horizonte,Santa Efigênia,sala,venda,6258.3,4506.1,8421.0,132,6.69,dezembro/2026
+Belo Horizonte,Santa Efigênia,sala,aluguel,34.9,24.0,46.9,96,6.69,dezembro/2026
+Belo Horizonte,Santa Helena,sala,aluguel,30.2,26.4,36.2,6,,dezembro/2026
+Belo Horizonte,Santa Inês,sala,aluguel,40.0,34.4,42.9,5,,dezembro/2026
+Belo Horizonte,Santa Lúcia,sala,venda,7815.7,5570.9,9611.5,50,10.44,dezembro/2026
+Belo Horizonte,Santa Lúcia,sala,aluguel,68.0,33.8,105.7,30,10.44,dezembro/2026
+Belo Horizonte,Santa Mônica,sala,venda,5744.7,5252.9,6939.9,7,6.54,dezembro/2026
+Belo Horizonte,Santa Mônica,sala,aluguel,31.3,24.5,56.1,10,6.54,dezembro/2026
+Belo Horizonte,Santa Rosa,sala,aluguel,51.3,45.5,62.0,10,,dezembro/2026
+Belo Horizonte,Santa Tereza,sala,venda,6400.0,4189.9,9250.0,13,9.19,dezembro/2026
+Belo Horizonte,Santa Tereza,sala,aluguel,49.0,42.9,60.0,5,9.19,dezembro/2026
+Belo Horizonte,Santa Terezinha,sala,venda,8680.6,8340.3,9062.5,6,4.82,dezembro/2026
+Belo Horizonte,Santa Terezinha,sala,aluguel,34.9,29.6,37.5,6,4.82,dezembro/2026
+Belo Horizonte,Santo Agostinho,sala,venda,8172.6,5585.2,9642.9,52,7.42,dezembro/2026
+Belo Horizonte,Santo Agostinho,sala,aluguel,50.5,32.3,66.8,51,7.42,dezembro/2026
+Belo Horizonte,Santo Antônio,sala,venda,7903.2,6089.0,9811.5,20,6.71,dezembro/2026
+Belo Horizonte,Santo Antônio,sala,aluguel,44.2,34.6,58.0,22,6.71,dezembro/2026
+Belo Horizonte,São João Batista,sala,aluguel,25.0,25.0,34.1,5,,dezembro/2026
+Belo Horizonte,São José,sala,venda,10324.7,9327.6,13151.5,15,5.23,dezembro/2026
+Belo Horizonte,São José,sala,aluguel,45.0,40.6,58.3,10,5.23,dezembro/2026
+Belo Horizonte,São Lucas,sala,aluguel,26.4,22.4,42.7,14,,dezembro/2026
+Belo Horizonte,São Luiz,sala,venda,8947.4,8123.6,9256.4,11,13.41,dezembro/2026
+Belo Horizonte,São Luiz,sala,aluguel,100.0,69.4,112.8,11,13.41,dezembro/2026
+Belo Horizonte,São Pedro,sala,venda,6800.0,5137.0,7608.7,9,5.61,dezembro/2026
+Belo Horizonte,São Pedro,sala,aluguel,31.8,27.5,46.0,12,5.61,dezembro/2026
+Belo Horizonte,Savassi,sala,venda,7516.7,5760.5,11012.1,106,8.89,dezembro/2026
+Belo Horizonte,Savassi,sala,aluguel,55.7,38.9,71.9,84,8.89,dezembro/2026
+Belo Horizonte,Serra,sala,venda,11875.0,8929.6,13879.2,23,3.79,dezembro/2026
+Belo Horizonte,Serra,sala,aluguel,37.5,26.0,53.3,25,3.79,dezembro/2026
+Belo Horizonte,Sion,sala,venda,6319.8,5385.6,7291.7,12,7.23,dezembro/2026
+Belo Horizonte,Sion,sala,aluguel,38.1,31.0,48.1,13,7.23,dezembro/2026
+Belo Horizonte,Teixeira Dias,sala,venda,8116.3,8000.3,8750.7,14,,dezembro/2026
+Belo Horizonte,Tirol,sala,aluguel,30.7,25.9,44.6,12,,dezembro/2026
+Belo Horizonte,União,sala,venda,8250.0,8000.0,8783.7,24,,dezembro/2026
+Belo Horizonte,Vale do Jatobá,sala,aluguel,43.3,33.3,44.5,5,,dezembro/2026
+Belo Horizonte,Venda Nova,sala,venda,5700.0,3535.7,7475.0,9,7.77,dezembro/2026
+Belo Horizonte,Venda Nova,sala,aluguel,36.9,33.8,40.0,5,7.77,dezembro/2026
+Belo Horizonte,Barreiro,galpao,aluguel,27.6,19.3,28.0,11,,dezembro/2026
+Belo Horizonte,Barro Preto,galpao,venda,5500.9,4445.9,7196.9,6,,dezembro/2026
+Belo Horizonte,Betânia,galpao,aluguel,19.3,18.2,21.2,8,,dezembro/2026
+Belo Horizonte,Bonfim,galpao,venda,2750.0,2546.5,3333.3,9,,dezembro/2026
+Belo Horizonte,Cachoeirinha,galpao,venda,2222.2,2035.8,2668.9,7,,dezembro/2026
+Belo Horizonte,Caiçaras,galpao,venda,2716.4,2370.8,3448.6,12,8.22,dezembro/2026
+Belo Horizonte,Caiçaras,galpao,aluguel,18.6,16.5,22.5,8,8.22,dezembro/2026
+Belo Horizonte,Carlos Prates,galpao,venda,2421.3,1991.7,2715.0,11,7.14,dezembro/2026
+Belo Horizonte,Carlos Prates,galpao,aluguel,14.4,11.9,22.7,13,7.14,dezembro/2026
+Belo Horizonte,Castelo,galpao,aluguel,39.7,30.4,52.5,6,,dezembro/2026
+Belo Horizonte,Céu Azul,galpao,venda,3671.3,3524.0,3860.6,11,,dezembro/2026
+Belo Horizonte,Copacabana,galpao,aluguel,22.2,20.8,26.7,5,,dezembro/2026
+Belo Horizonte,Distrito Industrial do Jatobá,galpao,venda,1177.2,1170.2,3909.1,5,14.17,dezembro/2026
+Belo Horizonte,Distrito Industrial do Jatobá,galpao,aluguel,13.9,10.7,18.6,6,14.17,dezembro/2026
+Belo Horizonte,Gameleira,galpao,aluguel,18.8,16.4,21.4,5,,dezembro/2026
+Belo Horizonte,Ipê,galpao,venda,2752.3,2329.9,2983.1,5,,dezembro/2026
+Belo Horizonte,Itapoã,galpao,aluguel,35.0,31.8,40.5,5,,dezembro/2026
+Belo Horizonte,Jardim Alvorada,galpao,venda,2919.7,2702.7,3611.1,5,,dezembro/2026
+Belo Horizonte,Jardim Leblon,galpao,aluguel,29.5,29.0,29.6,5,,dezembro/2026
+Belo Horizonte,Juliana,galpao,aluguel,17.4,13.1,20.9,6,,dezembro/2026
+Belo Horizonte,Olhos Dágua,galpao,aluguel,18.8,7.3,31.4,5,,dezembro/2026
+Belo Horizonte,Padre Eustáquio,galpao,aluguel,22.0,12.4,22.7,9,,dezembro/2026
+Belo Horizonte,Palmeiras,galpao,venda,3062.5,2072.5,4400.0,5,,dezembro/2026
+Belo Horizonte,Pampulha,galpao,venda,4751.8,4212.9,6480.7,7,,dezembro/2026
+Belo Horizonte,Pilar,galpao,aluguel,20.2,17.8,25.6,6,,dezembro/2026
+Belo Horizonte,Planalto,galpao,venda,3809.5,3466.7,4417.1,5,,dezembro/2026
+Belo Horizonte,Prado,galpao,venda,5000.0,4894.4,5011.1,5,,dezembro/2026
+Belo Horizonte,Salgado Filho,galpao,aluguel,23.1,16.7,24.0,5,,dezembro/2026
+Belo Horizonte,Santa Branca,galpao,venda,5600.0,4027.8,6944.4,5,5.66,dezembro/2026
+Belo Horizonte,Santa Branca,galpao,aluguel,26.4,21.9,35.5,8,5.66,dezembro/2026
+Belo Horizonte,Santa Cruz,galpao,venda,3248.7,2479.3,4118.1,6,,dezembro/2026
+Belo Horizonte,Santa Efigênia,galpao,venda,5105.7,3545.1,7396.9,6,7.71,dezembro/2026
+Belo Horizonte,Santa Efigênia,galpao,aluguel,32.8,25.2,36.9,8,7.71,dezembro/2026
+Belo Horizonte,Santa Mônica,galpao,venda,3744.1,2992.6,4500.0,9,11.95,dezembro/2026
+Belo Horizonte,Santa Mônica,galpao,aluguel,37.3,34.2,40.4,20,11.95,dezembro/2026
+Belo Horizonte,São Francisco,galpao,venda,3809.1,2854.6,4100.0,12,7.56,dezembro/2026
+Belo Horizonte,São Francisco,galpao,aluguel,24.0,20.5,27.4,14,7.56,dezembro/2026
+Belo Horizonte,Tirol,galpao,aluguel,28.6,13.5,30.8,9,,dezembro/2026
+Belo Horizonte,Universitário,galpao,aluguel,35.0,35.0,35.0,7,,dezembro/2026
+Belo Horizonte,Venda Nova,galpao,venda,5555.6,3333.3,5981.8,9,8.92,dezembro/2026
+Belo Horizonte,Venda Nova,galpao,aluguel,41.3,28.3,58.0,10,8.92,dezembro/2026

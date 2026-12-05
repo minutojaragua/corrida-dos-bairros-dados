@@ -1,0 +1,80 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Vitória,Barro Vermelho,apartamento,venda,16665.0,13809.5,22083.3,149,5.16,dezembro/2026
+Vitória,Barro Vermelho,apartamento,aluguel,71.6,65.1,92.9,28,5.16,dezembro/2026
+Vitória,Bento Ferreira,apartamento,venda,11426.8,8346.2,14035.2,178,4.49,dezembro/2026
+Vitória,Bento Ferreira,apartamento,aluguel,42.8,33.2,55.5,16,4.49,dezembro/2026
+Vitória,Centro,apartamento,venda,4487.5,3506.6,6016.0,42,5.35,dezembro/2026
+Vitória,Centro,apartamento,aluguel,20.0,18.2,26.3,8,5.35,dezembro/2026
+Vitória,De Lourdes,apartamento,venda,4530.2,3785.0,5730.8,11,,dezembro/2026
+Vitória,Enseada do Suá,apartamento,venda,19000.0,14943.8,23565.1,225,4.0,dezembro/2026
+Vitória,Enseada do Suá,apartamento,aluguel,63.3,56.0,72.1,26,4.0,dezembro/2026
+Vitória,Ilha de Santa Maria,apartamento,venda,21525.8,19826.5,23697.3,10,,dezembro/2026
+Vitória,Ilha do Boi,apartamento,venda,11750.0,9828.8,15812.5,8,,dezembro/2026
+Vitória,Jardim Camburi,apartamento,venda,12374.5,9445.0,15497.5,610,4.55,dezembro/2026
+Vitória,Jardim Camburi,apartamento,aluguel,46.9,40.3,56.1,83,4.55,dezembro/2026
+Vitória,Jardim da Penha,apartamento,venda,11188.7,8696.7,14332.0,358,4.9,dezembro/2026
+Vitória,Jardim da Penha,apartamento,aluguel,45.7,38.4,57.2,54,4.9,dezembro/2026
+Vitória,Maruípe,apartamento,venda,6111.1,4342.1,8750.0,17,,dezembro/2026
+Vitória,Mata da Praia,apartamento,venda,16595.7,13311.0,20562.0,155,4.42,dezembro/2026
+Vitória,Mata da Praia,apartamento,aluguel,61.1,50.8,71.1,28,4.42,dezembro/2026
+Vitória,Monte Belo,apartamento,venda,19990.6,8351.0,21957.2,13,,dezembro/2026
+Vitória,Morada de Camburi,apartamento,venda,10937.5,9878.6,12965.5,15,,dezembro/2026
+Vitória,Parque Moscoso,apartamento,venda,2512.8,1749.9,3679.8,15,,dezembro/2026
+Vitória,Praia de Santa Helena,apartamento,venda,11898.3,10442.2,19296.3,19,,dezembro/2026
+Vitória,Praia do Canto,apartamento,venda,17585.8,13166.7,24033.3,390,3.75,dezembro/2026
+Vitória,Praia do Canto,apartamento,aluguel,55.0,45.2,63.6,45,3.75,dezembro/2026
+Vitória,Praia do Suá,apartamento,venda,13944.1,11303.6,16634.2,58,,dezembro/2026
+Vitória,Santa Clara,apartamento,venda,2028.3,1750.8,2630.9,6,,dezembro/2026
+Vitória,Santa Helena,apartamento,venda,15298.6,11305.2,19236.1,86,4.78,dezembro/2026
+Vitória,Santa Helena,apartamento,aluguel,61.0,49.8,80.0,8,4.78,dezembro/2026
+Vitória,Santa Lúcia,apartamento,venda,12274.8,8666.7,15384.6,97,4.57,dezembro/2026
+Vitória,Santa Lúcia,apartamento,aluguel,46.7,39.3,57.0,19,4.57,dezembro/2026
+Vitória,Santa Luíza,apartamento,venda,18171.3,12492.0,24354.6,31,,dezembro/2026
+Vitória,Barro Vermelho,casa,venda,10802.5,8372.1,20418.8,5,,dezembro/2026
+Vitória,Bento Ferreira,casa,venda,6377.0,4527.8,9357.1,14,,dezembro/2026
+Vitória,Centro,casa,venda,3354.2,2618.8,4234.6,24,,dezembro/2026
+Vitória,Consolação,casa,venda,3735.6,2806.1,4444.4,5,,dezembro/2026
+Vitória,De Lourdes,casa,venda,6002.5,4632.0,7306.8,18,,dezembro/2026
+Vitória,Fradinhos,casa,venda,6856.2,4658.1,8022.4,36,,dezembro/2026
+Vitória,Ilha do Boi,casa,venda,11749.7,10194.1,13534.7,26,,dezembro/2026
+Vitória,Ilha do Frade,casa,venda,17800.0,12880.8,21260.9,6,,dezembro/2026
+Vitória,Itararé,casa,venda,4210.5,2727.3,4337.9,5,,dezembro/2026
+Vitória,Jabour,casa,venda,5887.4,4553.6,6872.3,6,,dezembro/2026
+Vitória,Jardim Camburi,casa,venda,9838.2,8264.6,11146.2,82,4.06,dezembro/2026
+Vitória,Jardim Camburi,casa,aluguel,33.3,29.6,60.4,12,4.06,dezembro/2026
+Vitória,Jardim da Penha,casa,venda,8285.0,7420.0,11955.1,12,,dezembro/2026
+Vitória,Jucutuquara,casa,venda,4245.0,3000.0,6946.6,17,,dezembro/2026
+Vitória,Maria Ortiz,casa,venda,4146.3,2995.5,7362.3,7,,dezembro/2026
+Vitória,Maruípe,casa,venda,5230.1,4102.5,5666.7,21,,dezembro/2026
+Vitória,Mata da Praia,casa,venda,10434.8,8144.8,13777.8,69,,dezembro/2026
+Vitória,Morada de Camburi,casa,venda,7692.3,7624.1,8265.3,7,,dezembro/2026
+Vitória,Pontal de Camburi,casa,venda,6034.5,5217.4,6543.1,5,,dezembro/2026
+Vitória,Praia do Suá,casa,venda,5817.3,4262.9,6473.2,8,,dezembro/2026
+Vitória,República,casa,venda,7037.6,5751.9,8080.8,20,,dezembro/2026
+Vitória,Santa Cecília,casa,venda,5250.0,3333.3,6722.7,13,,dezembro/2026
+Vitória,Santa Lúcia,casa,aluguel,48.9,21.3,56.3,5,,dezembro/2026
+Vitória,Santo Antônio,casa,venda,3584.8,2880.2,4344.6,8,,dezembro/2026
+Vitória,Fradinhos,terreno,venda,833.3,807.3,1564.5,5,,dezembro/2026
+Vitória,Goiabeiras,terreno,venda,1500.0,1500.0,2500.0,5,,dezembro/2026
+Vitória,Ilha do Frade,terreno,venda,9943.0,7689.4,11268.6,8,,dezembro/2026
+Vitória,Jardim Camburi,terreno,venda,5926.7,4363.9,6545.3,11,,dezembro/2026
+Vitória,Mata da Praia,terreno,venda,6349.2,5854.8,6779.7,9,,dezembro/2026
+Vitória,Bento Ferreira,sala,venda,3428.6,2756.7,4712.2,7,17.78,dezembro/2026
+Vitória,Bento Ferreira,sala,aluguel,50.8,37.0,88.1,7,17.78,dezembro/2026
+Vitória,Centro,sala,venda,2323.2,2085.3,3062.5,8,11.26,dezembro/2026
+Vitória,Centro,sala,aluguel,21.8,17.8,32.8,27,11.26,dezembro/2026
+Vitória,Enseada do Suá,sala,venda,12500.0,9364.0,17239.8,23,7.85,dezembro/2026
+Vitória,Enseada do Suá,sala,aluguel,81.8,55.6,111.2,40,7.85,dezembro/2026
+Vitória,Jardim Camburi,sala,venda,12173.2,10571.4,17082.2,28,7.97,dezembro/2026
+Vitória,Jardim Camburi,sala,aluguel,80.8,51.4,111.1,41,7.97,dezembro/2026
+Vitória,Jardim da Penha,sala,venda,9428.6,6825.7,15306.1,17,9.33,dezembro/2026
+Vitória,Jardim da Penha,sala,aluguel,73.3,44.1,92.7,6,9.33,dezembro/2026
+Vitória,Mata da Praia,sala,venda,9492.8,7235.3,10976.2,15,7.74,dezembro/2026
+Vitória,Mata da Praia,sala,aluguel,61.2,50.0,83.3,12,7.74,dezembro/2026
+Vitória,Pontal de Camburi,sala,aluguel,28.5,15.3,41.3,5,,dezembro/2026
+Vitória,Praia do Canto,sala,venda,7096.8,6000.0,9500.0,25,8.45,dezembro/2026
+Vitória,Praia do Canto,sala,aluguel,50.0,39.4,83.9,19,8.45,dezembro/2026
+Vitória,Praia do Suá,sala,venda,8484.8,7037.0,10575.8,29,5.86,dezembro/2026
+Vitória,Praia do Suá,sala,aluguel,41.4,32.4,51.2,14,5.86,dezembro/2026
+Vitória,Santa Lúcia,sala,venda,7375.0,5477.3,9582.7,39,8.64,dezembro/2026
+Vitória,Santa Lúcia,sala,aluguel,53.1,40.0,66.0,23,8.64,dezembro/2026

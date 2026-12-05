@@ -1,0 +1,60 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Eusébio,Alphaville,casa,venda,9871.8,6878.9,13048.2,15,,dezembro/2026
+Eusébio,Alphaville Ceará 1,casa,venda,8867.3,7539.7,9790.8,6,,dezembro/2026
+Eusébio,Alphaville Fortaleza,casa,venda,10250.0,9352.0,12737.3,7,,dezembro/2026
+Eusébio,Amador,casa,venda,6296.4,5299.0,6656.6,13,,dezembro/2026
+Eusébio,Autódromo,casa,venda,4544.5,4410.8,5072.1,5,,dezembro/2026
+Eusébio,Bairro Cidade Alpha,casa,venda,8327.5,7853.4,9146.6,16,,dezembro/2026
+Eusébio,Cararu,casa,venda,9578.9,6898.7,11422.7,14,,dezembro/2026
+Eusébio,Centro,casa,venda,5266.8,4352.4,7294.9,130,,dezembro/2026
+Eusébio,Cidade Alpha,casa,venda,8169.4,7002.8,9709.3,227,10.4,dezembro/2026
+Eusébio,Cidade Alpha,casa,aluguel,70.8,67.4,75.0,5,10.4,dezembro/2026
+Eusébio,Cidade Apha,casa,venda,6661.0,6326.7,8291.5,6,,dezembro/2026
+Eusébio,Coaçu,casa,venda,6865.3,4848.5,8497.1,47,7.41,dezembro/2026
+Eusébio,Coaçu,casa,aluguel,42.4,32.0,49.1,6,7.41,dezembro/2026
+Eusébio,Coité,casa,venda,5737.5,5041.6,6437.5,102,,dezembro/2026
+Eusébio,Encantada,casa,venda,4296.4,3850.9,4967.2,29,,dezembro/2026
+Eusébio,Eusébio,casa,venda,6501.3,5346.6,8586.8,106,,dezembro/2026
+Eusébio,Guaribas,casa,venda,4971.7,4509.6,5640.5,42,,dezembro/2026
+Eusébio,Jacundá,casa,venda,5945.4,4967.1,7388.3,10,,dezembro/2026
+Eusébio,Jardins do Lago,casa,venda,8666.7,7941.2,10181.2,5,,dezembro/2026
+Eusébio,Lagoinha,casa,venda,5648.9,4838.2,6532.2,19,,dezembro/2026
+Eusébio,Mangabeira,casa,venda,4732.9,4299.3,5542.9,46,,dezembro/2026
+Eusébio,Olho d'Água,casa,venda,5408.9,4485.8,5608.7,10,,dezembro/2026
+Eusébio,Parque Havaí,casa,venda,4940.6,4536.4,5916.6,13,,dezembro/2026
+Eusébio,Pedra,casa,venda,5858.7,5175.2,6564.3,18,,dezembro/2026
+Eusébio,Pires Façanha,casa,venda,6093.8,4961.8,8120.6,57,,dezembro/2026
+Eusébio,Precabura,casa,venda,3539.8,2779.6,3956.4,18,,dezembro/2026
+Eusébio,Santo Antonio,casa,venda,5639.3,5192.1,6447.9,11,,dezembro/2026
+Eusébio,Tamatanduba,casa,venda,5405.9,4445.5,5965.9,49,,dezembro/2026
+Eusébio,Timbu,casa,venda,4550.0,4151.6,5319.7,35,,dezembro/2026
+Eusébio,Urucunema,casa,venda,5067.3,4169.0,6537.9,72,,dezembro/2026
+Eusébio,Vereda Tropical,casa,venda,4011.0,3724.6,4342.9,14,,dezembro/2026
+Eusébio,Centro,apartamento,venda,6056.2,4981.4,7962.1,28,6.46,dezembro/2026
+Eusébio,Centro,apartamento,aluguel,32.6,27.3,43.0,10,6.46,dezembro/2026
+Eusébio,Coaçu,apartamento,venda,5208.3,4634.1,5555.6,13,5.62,dezembro/2026
+Eusébio,Coaçu,apartamento,aluguel,24.4,23.8,26.8,5,5.62,dezembro/2026
+Eusébio,Coité,apartamento,venda,6740.8,5737.6,7324.3,24,,dezembro/2026
+Eusébio,Eusébio,apartamento,venda,7182.3,5828.8,9752.0,19,,dezembro/2026
+Eusébio,Guaribas,apartamento,venda,4819.9,4269.7,4958.1,6,,dezembro/2026
+Eusébio,Mangabeira,apartamento,venda,4267.6,4062.3,5244.8,5,,dezembro/2026
+Eusébio,Pedra,apartamento,venda,7916.7,7054.6,9786.1,7,,dezembro/2026
+Eusébio,Tamatanduba,apartamento,venda,6983.6,5827.6,8606.1,22,,dezembro/2026
+Eusébio,Urucunema,apartamento,venda,4820.0,4436.5,5314.0,5,,dezembro/2026
+Eusébio,Centro,terreno,venda,825.1,684.7,1000.0,35,,dezembro/2026
+Eusébio,Cidade Alpha,terreno,venda,970.9,909.8,1058.2,62,,dezembro/2026
+Eusébio,Coaçu,terreno,venda,1223.3,750.0,1291.3,13,,dezembro/2026
+Eusébio,Coité,terreno,venda,915.2,860.7,1056.5,28,,dezembro/2026
+Eusébio,Encantada,terreno,venda,1350.0,899.2,1400.0,6,,dezembro/2026
+Eusébio,Eusébio,terreno,venda,793.3,633.3,1082.0,25,,dezembro/2026
+Eusébio,Guaribas,terreno,venda,1128.4,980.0,1184.4,14,,dezembro/2026
+Eusébio,Jacundá,terreno,venda,829.3,666.7,892.6,5,,dezembro/2026
+Eusébio,Mangabeira,terreno,venda,1346.6,378.0,1860.0,61,,dezembro/2026
+Eusébio,Olho d'Água,terreno,venda,1330.0,1322.5,1330.0,8,,dezembro/2026
+Eusébio,Parque Havaí,terreno,venda,1100.0,1000.0,1150.0,9,,dezembro/2026
+Eusébio,Pires Façanha,terreno,venda,1313.2,496.4,2093.6,14,,dezembro/2026
+Eusébio,Precabura,terreno,venda,312.3,266.3,374.1,18,,dezembro/2026
+Eusébio,Tamatanduba,terreno,venda,746.2,516.1,895.3,10,,dezembro/2026
+Eusébio,Urucunema,terreno,venda,768.6,516.7,799.8,23,,dezembro/2026
+Eusébio,Guaribas,galpao,aluguel,21.4,21.4,22.7,5,,dezembro/2026
+Eusébio,Jaboti,galpao,aluguel,13.8,3.6,15.0,10,,dezembro/2026

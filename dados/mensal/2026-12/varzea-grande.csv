@@ -1,0 +1,38 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Várzea Grande,23 de Setembro,casa,venda,6063.8,5254.3,6988.8,27,,dezembro/2026
+Várzea Grande,Canelas,casa,venda,3492.1,3068.5,4108.5,19,,dezembro/2026
+Várzea Grande,Centro-Norte,casa,venda,2500.0,2042.7,3214.3,9,,dezembro/2026
+Várzea Grande,Centro-Sul,casa,venda,3421.6,2516.4,4779.8,42,,dezembro/2026
+Várzea Grande,Chapéu do Sol,casa,venda,7669.4,3040.8,10888.5,16,,dezembro/2026
+Várzea Grande,Costa Verde,casa,venda,2449.6,1750.0,3441.6,17,,dezembro/2026
+Várzea Grande,Cristo Rei,casa,venda,2727.3,2058.8,3750.0,37,,dezembro/2026
+Várzea Grande,Florais da Mata,casa,venda,11737.6,10628.5,12241.7,16,,dezembro/2026
+Várzea Grande,Ikaray,casa,venda,1852.0,1637.5,3200.0,10,,dezembro/2026
+Várzea Grande,Jardim Aeroporto,casa,venda,5200.0,2987.5,5528.8,6,,dezembro/2026
+Várzea Grande,Jardim Costa Verde,casa,venda,3925.6,3392.7,4180.0,8,,dezembro/2026
+Várzea Grande,Jardim dos Estados,casa,venda,3214.3,2086.8,5333.3,9,,dezembro/2026
+Várzea Grande,Jardim Paula II,casa,venda,3375.0,1944.4,3571.4,5,,dezembro/2026
+Várzea Grande,Mapim,casa,venda,1764.1,1708.3,1866.2,6,,dezembro/2026
+Várzea Grande,Marajoara,casa,venda,2666.7,1722.2,3000.0,13,,dezembro/2026
+Várzea Grande,Nova Várzea Grande,casa,venda,4190.0,3271.9,4970.0,6,,dezembro/2026
+Várzea Grande,Novo Mundo,casa,venda,3327.5,2873.2,5003.8,16,,dezembro/2026
+Várzea Grande,Paiaguás,casa,venda,3932.6,2757.6,4317.3,7,,dezembro/2026
+Várzea Grande,Parque do Lago,casa,venda,2226.2,1791.7,2418.4,6,,dezembro/2026
+Várzea Grande,Petrópolis,casa,venda,5526.3,3888.9,6666.7,45,,dezembro/2026
+Várzea Grande,Ponte Nova,casa,venda,2221.3,1692.7,4282.6,10,,dezembro/2026
+Várzea Grande,Santa Isabel,casa,venda,2077.9,1495.4,2514.5,10,,dezembro/2026
+Várzea Grande,23 de Setembro,apartamento,venda,4250.0,3947.4,4750.0,5,,dezembro/2026
+Várzea Grande,Centro-Norte,apartamento,venda,5555.6,5310.9,5927.9,7,,dezembro/2026
+Várzea Grande,Centro-Sul,apartamento,venda,5011.4,4411.9,5793.8,18,,dezembro/2026
+Várzea Grande,Glória,apartamento,venda,5115.1,4080.1,5553.6,8,,dezembro/2026
+Várzea Grande,Ponte Nova,apartamento,venda,4500.0,3875.0,5250.0,29,10.0,dezembro/2026
+Várzea Grande,Ponte Nova,apartamento,aluguel,37.5,27.6,44.2,5,10.0,dezembro/2026
+Várzea Grande,Centro-Norte,terreno,venda,1014.9,628.5,1404.1,8,,dezembro/2026
+Várzea Grande,Centro-Sul,terreno,venda,1012.7,720.8,1122.8,12,,dezembro/2026
+Várzea Grande,Chapéu do Sol,terreno,venda,1069.6,998.3,1153.8,29,,dezembro/2026
+Várzea Grande,Florais da Mata,terreno,venda,1201.5,1115.3,1393.9,39,,dezembro/2026
+Várzea Grande,Jardim dos Estados,terreno,venda,915.8,658.2,1326.0,8,,dezembro/2026
+Várzea Grande,Parque das Águas,terreno,venda,368.0,299.0,395.0,6,,dezembro/2026
+Várzea Grande,Passagem da Conceição,terreno,venda,464.0,380.0,1141.7,11,,dezembro/2026
+Várzea Grande,Petrópolis,terreno,venda,990.6,416.7,1105.3,17,,dezembro/2026
+Várzea Grande,Ponte Nova,terreno,venda,470.6,282.8,649.6,10,,dezembro/2026

@@ -1,0 +1,79 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Itapoá,Balneário Cambiju,casa,venda,5774.2,4287.1,6770.4,51,,dezembro/2026
+Itapoá,Bamerindus,casa,venda,5076.5,4452.1,6521.7,17,,dezembro/2026
+Itapoá,Barra do Sai,casa,venda,5309.8,3924.2,6666.1,194,,dezembro/2026
+Itapoá,Brandalize,casa,venda,4549.7,3276.3,5649.1,14,,dezembro/2026
+Itapoá,Brasília,casa,venda,5452.8,3888.9,6206.9,37,,dezembro/2026
+Itapoá,Cambijú,casa,venda,5040.3,4200.0,6451.4,57,,dezembro/2026
+Itapoá,Centro,casa,venda,5548.6,4095.3,6506.4,66,,dezembro/2026
+Itapoá,Continental,casa,venda,5981.4,4876.5,6819.6,52,,dezembro/2026
+Itapoá,Itapema do Norte,casa,venda,5520.8,3960.5,6923.1,101,4.17,dezembro/2026
+Itapoá,Itapema do Norte,casa,aluguel,19.2,18.7,21.4,5,4.17,dezembro/2026
+Itapoá,Itapema do Sai,casa,venda,4103.3,3277.8,5347.2,9,,dezembro/2026
+Itapoá,Itapema do Sai I,casa,venda,5284.3,4900.0,5454.9,5,,dezembro/2026
+Itapoá,Jardim,casa,venda,4775.0,2956.3,5200.0,5,,dezembro/2026
+Itapoá,Jardim da Barra,casa,venda,4737.0,3444.4,6111.6,6,,dezembro/2026
+Itapoá,Jardim Pérola do Atlântico,casa,venda,5719.9,4068.3,6657.0,15,,dezembro/2026
+Itapoá,Mariluz,casa,venda,4817.6,3607.5,5623.5,20,,dezembro/2026
+Itapoá,Paese,casa,venda,5580.4,4445.8,6536.4,19,,dezembro/2026
+Itapoá,Pontal,casa,venda,5510.2,4838.7,6621.6,5,,dezembro/2026
+Itapoá,Pontal do Norte,casa,venda,4516.1,3372.5,5707.5,63,,dezembro/2026
+Itapoá,Praia das Palmeiras,casa,venda,4750.0,4285.1,5826.0,6,,dezembro/2026
+Itapoá,Princesa do Mar,casa,venda,5583.3,4020.6,6707.9,37,,dezembro/2026
+Itapoá,Rainha,casa,venda,5871.1,4361.5,7793.9,15,,dezembro/2026
+Itapoá,Rainha do Mar,casa,venda,6018.5,4436.5,7284.8,33,,dezembro/2026
+Itapoá,Rio Gracioso,casa,venda,4796.3,3047.1,6481.5,5,,dezembro/2026
+Itapoá,Rosa dos Ventos,casa,venda,4133.3,3333.3,5037.0,5,,dezembro/2026
+Itapoá,Sai Mirim,casa,venda,6259.2,4319.4,6864.1,20,,dezembro/2026
+Itapoá,Samambaial,casa,venda,4703.0,3389.4,5228.2,12,,dezembro/2026
+Itapoá,São José,casa,venda,5367.8,3922.7,6161.4,44,,dezembro/2026
+Itapoá,Uirapuru,casa,venda,6000.0,5718.8,6282.5,5,,dezembro/2026
+Itapoá,Volta Ao Mundo,casa,venda,4750.0,4154.8,5995.7,15,,dezembro/2026
+Itapoá,Volta Ao Mundo I,casa,venda,5894.0,5066.1,7470.8,15,,dezembro/2026
+Itapoá,Balneário Cambiju,apartamento,venda,6406.2,4621.8,8250.6,9,,dezembro/2026
+Itapoá,Barra do Sai,apartamento,venda,9697.7,8011.9,11479.4,60,,dezembro/2026
+Itapoá,Brasília,apartamento,venda,8592.2,7353.1,9477.9,10,,dezembro/2026
+Itapoá,Cambijú,apartamento,venda,6815.5,5411.2,8205.9,16,,dezembro/2026
+Itapoá,Centro,apartamento,venda,7398.7,5725.7,9759.3,68,,dezembro/2026
+Itapoá,Continental,apartamento,venda,8496.8,7334.8,11479.6,30,,dezembro/2026
+Itapoá,Itapema do Norte,apartamento,venda,9530.6,7313.3,12529.0,168,4.18,dezembro/2026
+Itapoá,Itapema do Norte,apartamento,aluguel,33.2,30.0,41.5,8,4.18,dezembro/2026
+Itapoá,Itapoá,apartamento,venda,11308.5,8340.6,11420.8,5,,dezembro/2026
+Itapoá,Jardim da Barra,apartamento,venda,6928.4,5298.3,9649.0,11,,dezembro/2026
+Itapoá,Jardim Pérola do Atlântico,apartamento,venda,9385.9,7053.6,12822.5,45,,dezembro/2026
+Itapoá,Maresia,apartamento,venda,8978.5,6736.9,10699.7,18,,dezembro/2026
+Itapoá,Mariluz,apartamento,venda,7712.6,6891.9,8829.9,13,,dezembro/2026
+Itapoá,Paese,apartamento,venda,8116.6,7050.6,10438.9,46,,dezembro/2026
+Itapoá,Pontal do Norte,apartamento,venda,9043.2,7986.7,10578.6,17,,dezembro/2026
+Itapoá,Princesa do Mar,apartamento,venda,8730.2,7683.2,12617.5,11,,dezembro/2026
+Itapoá,Rainha,apartamento,venda,9990.6,7926.5,12036.6,32,,dezembro/2026
+Itapoá,Rainha do Mar,apartamento,venda,9610.4,7966.7,12092.7,65,,dezembro/2026
+Itapoá,Santa Clara,apartamento,venda,6077.5,5947.3,10196.1,5,,dezembro/2026
+Itapoá,São José,apartamento,venda,7478.0,5410.4,8925.3,5,,dezembro/2026
+Itapoá,Volta Ao Mundo I,apartamento,venda,8937.2,7466.1,10855.6,6,,dezembro/2026
+Itapoá,Balneário Cambiju,terreno,venda,736.1,513.9,1064.8,11,,dezembro/2026
+Itapoá,Bamerindus,terreno,venda,547.1,475.3,663.7,18,,dezembro/2026
+Itapoá,Barra do Sai,terreno,venda,878.0,537.5,1153.8,41,,dezembro/2026
+Itapoá,Brandalize,terreno,venda,480.9,426.8,509.2,11,,dezembro/2026
+Itapoá,Cambijú,terreno,venda,887.5,520.8,1164.4,14,,dezembro/2026
+Itapoá,Centro,terreno,venda,820.3,563.2,1056.9,28,,dezembro/2026
+Itapoá,Continental,terreno,venda,525.6,481.8,761.7,24,,dezembro/2026
+Itapoá,Figueira do Pontal,terreno,venda,414.6,311.1,700.5,8,,dezembro/2026
+Itapoá,Itamar,terreno,venda,513.9,480.0,666.7,5,,dezembro/2026
+Itapoá,Itapema do Norte,terreno,venda,1043.1,850.3,1411.2,30,,dezembro/2026
+Itapoá,Itapema do Sai,terreno,venda,327.4,277.8,357.1,9,,dezembro/2026
+Itapoá,Itapoá,terreno,venda,1115.1,1013.9,1130.5,13,,dezembro/2026
+Itapoá,Maresia,terreno,venda,409.1,305.6,471.2,10,,dezembro/2026
+Itapoá,Mariluz,terreno,venda,510.8,468.8,627.2,10,,dezembro/2026
+Itapoá,Paese,terreno,venda,1346.2,1013.3,1733.3,9,,dezembro/2026
+Itapoá,Pontal,terreno,venda,666.2,611.1,666.7,5,,dezembro/2026
+Itapoá,Pontal do Norte,terreno,venda,518.9,389.4,687.3,50,,dezembro/2026
+Itapoá,Praia das Palmeiras,terreno,venda,421.2,351.6,475.3,7,,dezembro/2026
+Itapoá,Princesa do Mar,terreno,venda,781.2,625.0,911.5,5,,dezembro/2026
+Itapoá,Rainha do Mar,terreno,venda,1065.6,1029.9,1290.5,10,,dezembro/2026
+Itapoá,Rosa dos Ventos,terreno,venda,850.8,700.0,953.3,10,,dezembro/2026
+Itapoá,Sai Mirim,terreno,venda,444.4,307.4,738.1,7,,dezembro/2026
+Itapoá,Santa Terezinha,terreno,venda,366.4,274.5,592.6,6,,dezembro/2026
+Itapoá,São José,terreno,venda,888.9,486.1,1130.8,11,,dezembro/2026
+Itapoá,Volta Ao Mundo,terreno,venda,929.6,719.1,1205.8,6,,dezembro/2026
+Itapoá,Itapema do Norte,sala,aluguel,58.1,51.7,77.8,8,,dezembro/2026

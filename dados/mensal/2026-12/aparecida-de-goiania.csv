@@ -1,0 +1,70 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Aparecida de Goiânia,Cardoso,casa,venda,5277.8,4576.9,5840.8,22,,dezembro/2026
+Aparecida de Goiânia,Cardoso Continuação,casa,venda,4791.7,4365.4,5568.7,23,,dezembro/2026
+Aparecida de Goiânia,Chácara São Pedro,casa,venda,4096.4,3830.3,4503.2,9,,dezembro/2026
+Aparecida de Goiânia,Cidade Satélite São Luiz,casa,venda,4465.0,2563.1,5601.6,16,,dezembro/2026
+Aparecida de Goiânia,Cidade Vera Cruz,casa,venda,4088.9,3396.0,5743.5,28,,dezembro/2026
+Aparecida de Goiânia,Conjunto Residencial Storil,casa,venda,7267.4,6198.0,7949.4,7,,dezembro/2026
+Aparecida de Goiânia,Garavelo Residencial Park,casa,venda,4541.2,3026.5,5005.0,16,,dezembro/2026
+Aparecida de Goiânia,Goiânia Park Sul,casa,venda,3800.0,3000.0,8763.4,5,,dezembro/2026
+Aparecida de Goiânia,Independência,casa,venda,3831.0,3536.5,4135.6,14,,dezembro/2026
+Aparecida de Goiânia,Independência - 3º Complemento,casa,venda,4053.0,3866.3,4278.0,6,,dezembro/2026
+Aparecida de Goiânia,Itapoã,casa,venda,4001.0,2320.7,4318.6,8,,dezembro/2026
+Aparecida de Goiânia,Itapuã,casa,venda,3943.4,3479.8,4042.4,6,,dezembro/2026
+Aparecida de Goiânia,Jardim Boa Esperança,casa,venda,3618.2,3334.7,4006.1,28,,dezembro/2026
+Aparecida de Goiânia,Jardim Buriti Sereno,casa,venda,3761.6,2910.7,4394.6,46,,dezembro/2026
+Aparecida de Goiânia,Jardim Cristal,casa,venda,8910.3,7862.9,9292.0,5,,dezembro/2026
+Aparecida de Goiânia,Jardim Dom Bosco 2ª Etapa,casa,venda,3750.0,2966.1,3750.0,5,,dezembro/2026
+Aparecida de Goiânia,Jardim Helvécia,casa,venda,4880.9,4395.0,7128.5,24,,dezembro/2026
+Aparecida de Goiânia,Jardim Imperial,casa,venda,5495.3,3363.8,6534.3,11,,dezembro/2026
+Aparecida de Goiânia,Jardim Ipiranga,casa,venda,3840.0,3675.2,4791.7,5,,dezembro/2026
+Aparecida de Goiânia,Jardim Luz,casa,venda,5177.8,5142.9,5869.6,5,,dezembro/2026
+Aparecida de Goiânia,Jardim Nova Era,casa,venda,4356.3,2626.1,4849.5,6,,dezembro/2026
+Aparecida de Goiânia,Jardim Tropical,casa,venda,4641.0,3998.6,5218.3,6,,dezembro/2026
+Aparecida de Goiânia,Jardim Veneza,casa,venda,4304.3,3868.6,4805.6,11,,dezembro/2026
+Aparecida de Goiânia,Jardins Marselha,casa,venda,7486.2,5561.0,8881.2,6,,dezembro/2026
+Aparecida de Goiânia,Mansões Paraíso,casa,venda,4137.9,3000.0,5072.5,9,,dezembro/2026
+Aparecida de Goiânia,Papillon Park,casa,venda,4285.7,3893.1,5937.5,11,,dezembro/2026
+Aparecida de Goiânia,Parque das Nações,casa,venda,3867.2,3643.9,4244.3,10,,dezembro/2026
+Aparecida de Goiânia,Parque Ibirapuera,casa,venda,4173.1,3714.3,5043.5,8,,dezembro/2026
+Aparecida de Goiânia,Parque Itatiaia,casa,venda,3840.0,3726.0,4285.7,5,,dezembro/2026
+Aparecida de Goiânia,Parque Trindade,casa,venda,3227.9,3086.5,4374.6,8,,dezembro/2026
+Aparecida de Goiânia,Parque Veiga Jardim,casa,venda,3548.4,2821.2,3870.0,11,,dezembro/2026
+Aparecida de Goiânia,Parqville Pinheiros,casa,venda,8064.5,7424.8,9539.5,13,,dezembro/2026
+Aparecida de Goiânia,Pontal Sul - Acréscimo,casa,venda,3687.7,3354.9,4041.0,12,,dezembro/2026
+Aparecida de Goiânia,Residencial Parqville Jacarandá,casa,venda,7601.6,7500.0,8181.8,5,,dezembro/2026
+Aparecida de Goiânia,Setor Aeroporto Sul,casa,venda,3242.5,2480.4,3659.6,10,,dezembro/2026
+Aparecida de Goiânia,Setor Garavelo,casa,venda,2451.4,1627.5,4829.8,11,,dezembro/2026
+Aparecida de Goiânia,Setor Pontal Sul,casa,venda,3818.2,3448.3,4030.6,9,,dezembro/2026
+Aparecida de Goiânia,Sítios Santa Luzia,casa,venda,4714.0,4337.3,5894.0,18,,dezembro/2026
+Aparecida de Goiânia,Sítios Santa Luzia Residencial,casa,venda,4292.4,4139.6,4372.2,6,,dezembro/2026
+Aparecida de Goiânia,Vila Brasília,casa,venda,3785.3,2277.4,4465.3,6,,dezembro/2026
+Aparecida de Goiânia,Vila Maria,casa,venda,4209.5,3902.8,4882.6,11,,dezembro/2026
+Aparecida de Goiânia,Vila Mariana,casa,venda,5042.0,3660.7,6170.2,13,,dezembro/2026
+Aparecida de Goiânia,Vila Oliveira,casa,venda,4420.3,4081.0,4957.3,25,,dezembro/2026
+Aparecida de Goiânia,Vila São Jorge,casa,venda,5393.3,4537.0,5445.5,5,,dezembro/2026
+Aparecida de Goiânia,Chácara São Pedro,apartamento,venda,5094.3,4787.0,5593.5,7,,dezembro/2026
+Aparecida de Goiânia,Jardim Bela Vista,apartamento,venda,5107.1,4733.3,5878.7,8,,dezembro/2026
+Aparecida de Goiânia,Jardim Luz,apartamento,venda,5576.3,5050.5,6722.2,7,,dezembro/2026
+Aparecida de Goiânia,Jardim Maria Inês,apartamento,venda,5135.1,3964.3,5351.2,7,,dezembro/2026
+Aparecida de Goiânia,Jardim Santa Cecília,apartamento,venda,5919.5,5373.9,6396.5,6,,dezembro/2026
+Aparecida de Goiânia,Parque das Nações,apartamento,venda,3902.0,3725.5,4063.5,5,,dezembro/2026
+Aparecida de Goiânia,Parque Santa Cecília,apartamento,venda,6057.7,5520.5,6823.8,5,,dezembro/2026
+Aparecida de Goiânia,Residencial Recanto do Cerrado,apartamento,venda,5892.9,5468.8,6307.7,5,,dezembro/2026
+Aparecida de Goiânia,Setor dos Afonsos,apartamento,venda,5253.9,3973.7,6036.9,14,6.58,dezembro/2026
+Aparecida de Goiânia,Setor dos Afonsos,apartamento,aluguel,28.8,28.4,32.0,5,6.58,dezembro/2026
+Aparecida de Goiânia,Vila Brasília,apartamento,venda,5939.1,5510.4,6306.3,11,6.26,dezembro/2026
+Aparecida de Goiânia,Vila Brasília,apartamento,aluguel,31.0,23.6,31.6,7,6.26,dezembro/2026
+Aparecida de Goiânia,Cardoso,terreno,venda,548.1,547.6,551.5,6,,dezembro/2026
+Aparecida de Goiânia,Cardoso Continuação,terreno,venda,595.2,518.0,690.5,13,,dezembro/2026
+Aparecida de Goiânia,Chácara São Pedro,terreno,venda,250.0,222.2,439.8,15,,dezembro/2026
+Aparecida de Goiânia,Expansul,terreno,venda,271.4,231.2,322.9,6,,dezembro/2026
+Aparecida de Goiânia,Jardim Boa Esperança,terreno,venda,502.5,448.1,1020.6,6,,dezembro/2026
+Aparecida de Goiânia,Jardim Buriti Sereno,terreno,venda,428.1,361.4,503.0,12,,dezembro/2026
+Aparecida de Goiânia,Jardim Helvécia,terreno,venda,680.4,597.8,766.3,9,,dezembro/2026
+Aparecida de Goiânia,Jardins Versalhes,terreno,venda,1184.8,1058.9,1221.7,5,,dezembro/2026
+Aparecida de Goiânia,Parque das Nações,terreno,venda,397.1,350.1,400.0,5,,dezembro/2026
+Aparecida de Goiânia,Parque Veiga Jardim,terreno,venda,1010.9,523.9,1050.6,6,,dezembro/2026
+Aparecida de Goiânia,Rosa dos Ventos,terreno,venda,222.2,180.6,322.6,5,,dezembro/2026
+Aparecida de Goiânia,Vila Oliveira,terreno,venda,599.0,598.1,599.5,13,,dezembro/2026
+Aparecida de Goiânia,Jardim Buriti Sereno,galpao,venda,2672.5,2306.8,2867.2,6,,dezembro/2026

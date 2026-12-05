@@ -1,0 +1,13 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Corupá,Ano Bom,casa,venda,4143.8,3274.2,5454.5,16,,dezembro/2026
+Corupá,Bomplandt,casa,venda,4223.9,3296.2,5687.4,16,,dezembro/2026
+Corupá,Centro,casa,venda,3653.8,2482.8,5649.7,33,,dezembro/2026
+Corupá,João Tozini,casa,venda,3827.3,3132.7,4918.0,18,,dezembro/2026
+Corupá,Seminário,casa,venda,4178.6,3527.5,5804.7,38,,dezembro/2026
+Corupá,XV de Novembro,casa,venda,3584.5,3292.0,4169.6,6,,dezembro/2026
+Corupá,Ano Bom,terreno,venda,380.0,149.2,645.1,10,,dezembro/2026
+Corupá,Bomplandt,terreno,venda,305.1,197.8,412.8,11,,dezembro/2026
+Corupá,Centro,terreno,venda,748.4,282.0,814.1,12,,dezembro/2026
+Corupá,Izabel,terreno,venda,383.3,341.5,437.4,6,,dezembro/2026
+Corupá,João Tozini,terreno,venda,533.3,409.8,544.7,5,,dezembro/2026
+Corupá,Seminário,terreno,venda,509.2,403.5,586.4,17,,dezembro/2026

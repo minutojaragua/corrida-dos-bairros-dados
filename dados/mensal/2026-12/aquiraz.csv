@@ -1,0 +1,39 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Aquiraz,Aquiraz,casa,venda,3562.5,2737.1,5914.5,17,,dezembro/2026
+Aquiraz,Barro Preto,casa,venda,1560.0,1363.6,2296.7,5,,dezembro/2026
+Aquiraz,Camará,casa,venda,3264.9,2750.0,3898.4,10,,dezembro/2026
+Aquiraz,Centro,casa,venda,3750.0,2990.8,4329.7,15,,dezembro/2026
+Aquiraz,Chácara da Prainha,casa,venda,3457.3,3090.7,3897.7,12,,dezembro/2026
+Aquiraz,Divineia,casa,venda,4262.1,3001.1,4637.0,8,,dezembro/2026
+Aquiraz,Jacunda,casa,venda,5950.7,5041.4,6699.8,38,,dezembro/2026
+Aquiraz,Loteamento Sol Nascente,casa,venda,3346.6,3195.1,3465.2,7,,dezembro/2026
+Aquiraz,Lt Jd Canaa,casa,venda,3597.1,3536.0,4144.3,5,,dezembro/2026
+Aquiraz,Porto das Dunas,casa,venda,4932.5,3916.2,7392.7,68,5.52,dezembro/2026
+Aquiraz,Porto das Dunas,casa,aluguel,22.7,17.6,34.7,7,5.52,dezembro/2026
+Aquiraz,Praia do Presídio,casa,venda,1896.4,1541.0,2683.3,10,,dezembro/2026
+Aquiraz,Prainha,casa,venda,3476.7,2439.2,4905.1,8,,dezembro/2026
+Aquiraz,Tapera,casa,venda,3576.8,1997.0,9202.8,6,,dezembro/2026
+Aquiraz,Vila Terra Brasilis,casa,venda,6600.0,5914.5,7578.4,13,,dezembro/2026
+Aquiraz,Aquiraz,apartamento,venda,11526.0,9953.5,12044.1,26,,dezembro/2026
+Aquiraz,Aquiraz Riviera,apartamento,venda,11719.8,10892.8,13088.9,22,,dezembro/2026
+Aquiraz,Centro,apartamento,venda,10954.3,7664.3,13251.1,8,,dezembro/2026
+Aquiraz,Japao,apartamento,venda,12424.9,12162.2,12877.6,8,,dezembro/2026
+Aquiraz,Loteamento Parque das Fontes,apartamento,venda,11144.2,8476.2,14149.2,8,,dezembro/2026
+Aquiraz,Porta das Dunas,apartamento,venda,13861.4,11180.2,15970.8,10,,dezembro/2026
+Aquiraz,Porto das Dunas,apartamento,venda,10424.1,7634.9,14813.0,284,6.15,dezembro/2026
+Aquiraz,Porto das Dunas,apartamento,aluguel,53.4,41.7,62.1,16,6.15,dezembro/2026
+Aquiraz,Praia do Japão,apartamento,venda,11230.8,9926.5,11538.5,9,,dezembro/2026
+Aquiraz,Prainha,apartamento,venda,9980.8,5207.2,13611.8,12,,dezembro/2026
+Aquiraz,Tapera,apartamento,venda,11627.3,9096.7,12277.0,18,,dezembro/2026
+Aquiraz,Aquiraz,terreno,venda,530.0,257.2,796.9,24,,dezembro/2026
+Aquiraz,Camará,terreno,venda,354.9,204.8,450.0,23,,dezembro/2026
+Aquiraz,Centro,terreno,venda,674.2,601.2,769.9,12,,dezembro/2026
+Aquiraz,Divineia,terreno,venda,850.0,625.6,850.0,5,,dezembro/2026
+Aquiraz,Jacunda,terreno,venda,831.3,682.8,1100.0,114,,dezembro/2026
+Aquiraz,Loteamento Novo,terreno,venda,450.0,307.7,1095.4,9,,dezembro/2026
+Aquiraz,Loteamento Rio Mar,terreno,venda,950.0,900.0,1025.0,7,,dezembro/2026
+Aquiraz,Lt dos Bandeirantes,terreno,venda,750.0,750.0,750.0,7,,dezembro/2026
+Aquiraz,Lt Plan Novo,terreno,venda,1160.7,1072.7,1308.2,10,,dezembro/2026
+Aquiraz,Patacas,terreno,venda,184.8,107.5,366.7,9,,dezembro/2026
+Aquiraz,Porto das Dunas,terreno,venda,444.4,312.5,751.2,21,,dezembro/2026
+Aquiraz,Vila Terra Brasilis,terreno,venda,709.0,633.2,994.6,56,,dezembro/2026

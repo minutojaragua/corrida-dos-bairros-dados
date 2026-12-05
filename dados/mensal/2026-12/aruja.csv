@@ -1,0 +1,175 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Arujá,Aruja,casa,venda,5138.9,4962.8,8300.0,9,,dezembro/2026
+Arujá,Aruja 5,casa,venda,9424.3,7224.2,11297.6,82,5.31,dezembro/2026
+Arujá,Aruja 5,casa,aluguel,41.7,35.9,50.9,21,5.31,dezembro/2026
+Arujá,Arujá América,casa,venda,6090.9,5123.4,6952.7,7,,dezembro/2026
+Arujá,Arujá Center Ville,casa,venda,4686.3,3832.3,6412.7,24,5.2,dezembro/2026
+Arujá,Arujá Center Ville,casa,aluguel,20.3,15.2,39.0,7,5.2,dezembro/2026
+Arujá,Arujá Country Club,casa,venda,6633.9,5562.5,8021.7,43,,dezembro/2026
+Arujá,Arujá Hills I,casa,venda,7841.6,6786.7,8938.1,8,,dezembro/2026
+Arujá,Arujá Hills III,casa,venda,7785.9,6362.5,10313.5,24,,dezembro/2026
+Arujá,Arujá Hills-3,casa,venda,7780.0,6577.5,8758.5,6,,dezembro/2026
+Arujá,Arujá Lagos Residencial,casa,venda,9709.4,8412.4,10314.0,10,,dezembro/2026
+Arujá,Arujamérica,casa,venda,4750.0,3452.4,6837.5,31,6.77,dezembro/2026
+Arujá,Arujamérica,casa,aluguel,26.8,20.0,33.5,6,6.77,dezembro/2026
+Arujá,Arujazinho,casa,venda,5870.2,5186.0,6579.2,8,,dezembro/2026
+Arujá,Arujazinho I,casa,venda,6013.9,4714.4,8365.9,22,,dezembro/2026
+Arujá,"Arujázinho I, II e III",casa,venda,6515.2,4598.1,8571.4,90,5.69,dezembro/2026
+Arujá,"Arujázinho I, II e III",casa,aluguel,30.9,21.0,40.0,8,5.69,dezembro/2026
+Arujá,Arujázinho IV,casa,venda,7179.3,5515.7,10000.0,46,6.64,dezembro/2026
+Arujá,Arujázinho IV,casa,aluguel,39.7,25.7,48.5,10,6.64,dezembro/2026
+Arujá,Barbosas,casa,venda,4583.3,3240.7,5517.9,8,,dezembro/2026
+Arujá,Canjicas,casa,venda,3318.8,1599.3,4991.7,6,,dezembro/2026
+Arujá,Caputera,casa,venda,6362.1,5250.4,9104.5,70,5.58,dezembro/2026
+Arujá,Caputera,casa,aluguel,29.6,25.6,61.3,14,5.58,dezembro/2026
+Arujá,Center Ville,casa,venda,4476.4,3484.6,6732.5,20,,dezembro/2026
+Arujá,Centro,casa,venda,5583.3,4650.7,7536.7,79,6.32,dezembro/2026
+Arujá,Centro,casa,aluguel,29.4,22.8,54.8,20,6.32,dezembro/2026
+Arujá,Chácara Bananal,casa,venda,4772.7,2882.0,6387.2,9,,dezembro/2026
+Arujá,Chácara São José,casa,venda,4209.5,2997.1,4827.4,20,7.07,dezembro/2026
+Arujá,Chácara São José,casa,aluguel,24.8,18.7,27.7,6,7.07,dezembro/2026
+Arujá,Chácaras Copaco,casa,venda,7930.8,4593.8,8750.0,12,,dezembro/2026
+Arujá,Cidade Nova,casa,venda,4732.5,3272.1,5602.6,34,,dezembro/2026
+Arujá,Fontes,casa,venda,4666.7,4411.8,4857.1,5,,dezembro/2026
+Arujá,II e III,casa,venda,6461.5,4916.7,8928.6,141,5.26,dezembro/2026
+Arujá,II e III,casa,aluguel,28.3,23.0,35.9,26,5.26,dezembro/2026
+Arujá,Jardim Ângelo,casa,venda,5266.7,3871.6,5312.5,5,,dezembro/2026
+Arujá,Jardim das Cerejeiras,casa,venda,7524.6,4080.0,9107.1,29,7.72,dezembro/2026
+Arujá,Jardim das Cerejeiras,casa,aluguel,48.4,33.7,56.3,5,7.72,dezembro/2026
+Arujá,Jardim Fazenda Rincão,casa,venda,8182.7,4851.7,10159.0,66,7.1,dezembro/2026
+Arujá,Jardim Fazenda Rincão,casa,aluguel,48.4,23.8,71.9,10,7.1,dezembro/2026
+Arujá,Jardim Fazenda Rincao - Aruja V,casa,venda,9966.7,7000.0,11176.5,25,3.74,dezembro/2026
+Arujá,Jardim Fazenda Rincao - Aruja V,casa,aluguel,31.1,24.5,33.3,5,3.74,dezembro/2026
+Arujá,Jardim Imperial,casa,venda,6937.0,4444.8,8761.0,16,,dezembro/2026
+Arujá,Jardim Imperial Hills III,casa,venda,7543.4,6133.5,9350.6,46,5.7,dezembro/2026
+Arujá,Jardim Imperial Hills III,casa,aluguel,35.8,32.0,42.6,9,5.7,dezembro/2026
+Arujá,Jardim Jóia,casa,venda,3750.0,2541.1,5276.3,10,,dezembro/2026
+Arujá,Jardim Pinheiro,casa,venda,4166.7,2420.0,5045.5,7,,dezembro/2026
+Arujá,Jardim Planalto,casa,venda,5361.4,4493.2,6600.0,23,6.45,dezembro/2026
+Arujá,Jardim Planalto,casa,aluguel,28.8,19.7,36.2,8,6.45,dezembro/2026
+Arujá,Jardim Renata,casa,venda,5484.4,3599.2,6833.6,20,,dezembro/2026
+Arujá,Jardim Rincão,casa,venda,5114.5,2992.7,6498.9,27,4.69,dezembro/2026
+Arujá,Jardim Rincão,casa,aluguel,20.0,15.2,34.6,9,4.69,dezembro/2026
+Arujá,Jardim São José,casa,venda,5513.0,5070.0,5856.7,6,,dezembro/2026
+Arujá,Jordanópolis,casa,venda,4472.2,3383.3,6126.9,58,5.66,dezembro/2026
+Arujá,Jordanópolis,casa,aluguel,21.1,16.0,31.9,5,5.66,dezembro/2026
+Arujá,Mirante,casa,venda,3333.3,2241.7,4073.5,23,10.37,dezembro/2026
+Arujá,Mirante,casa,aluguel,28.8,23.6,30.0,5,10.37,dezembro/2026
+Arujá,Nossa Senhora do Carmo,casa,venda,5003.0,3051.4,5675.7,12,,dezembro/2026
+Arujá,Nova Arujá,casa,venda,4722.8,3686.2,6093.0,24,,dezembro/2026
+Arujá,Novo Horizonte Hills I e II,casa,venda,8046.0,4000.0,8989.2,13,,dezembro/2026
+Arujá,Parque Maringá,casa,venda,10230.5,9843.8,10720.9,7,,dezembro/2026
+Arujá,Parque Nossa Senhora do Carmo,casa,venda,5051.6,4453.5,6094.4,10,7.36,dezembro/2026
+Arujá,Parque Nossa Senhora do Carmo,casa,aluguel,31.0,30.0,35.6,5,7.36,dezembro/2026
+Arujá,Parque Rodrigo Barreto,casa,venda,3043.3,2321.9,4511.4,44,8.16,dezembro/2026
+Arujá,Parque Rodrigo Barreto,casa,aluguel,20.7,12.5,27.9,6,8.16,dezembro/2026
+Arujá,Pedreira,casa,venda,3200.0,2459.0,4166.7,5,,dezembro/2026
+Arujá,Perobal,casa,venda,5476.2,3966.7,9035.7,11,,dezembro/2026
+Arujá,Perová,casa,venda,9159.7,7083.3,10826.8,33,5.69,dezembro/2026
+Arujá,Perová,casa,aluguel,43.4,40.3,46.4,7,5.69,dezembro/2026
+Arujá,Pirituba,casa,venda,5625.0,4090.9,6500.0,9,,dezembro/2026
+Arujá,Portão,casa,venda,4266.7,3597.9,5652.2,13,,dezembro/2026
+Arujá,Real Park,casa,venda,10989.8,10264.0,11795.5,14,,dezembro/2026
+Arujá,Residencial Real Park,casa,venda,10434.8,8991.1,11942.0,105,6.16,dezembro/2026
+Arujá,Residencial Real Park,casa,aluguel,53.6,43.3,59.5,17,6.16,dezembro/2026
+Arujá,São Bento,casa,venda,8038.5,7157.7,10922.3,16,,dezembro/2026
+Arujá,Sunville,casa,venda,9969.0,8548.2,11878.1,6,,dezembro/2026
+Arujá,Vila Pilar,casa,venda,4816.0,3363.8,6214.7,12,,dezembro/2026
+Arujá,Vila Riman,casa,venda,3133.3,2888.9,4179.9,9,,dezembro/2026
+Arujá,Amarilis Condominium Club,apartamento,venda,10000.0,9642.9,10625.4,7,7.14,dezembro/2026
+Arujá,Amarilis Condominium Club,apartamento,aluguel,59.5,56.7,65.8,9,7.14,dezembro/2026
+Arujá,Bairro do Limoeiro,apartamento,venda,11243.6,10922.9,11539.1,8,,dezembro/2026
+Arujá,Center Ville,apartamento,venda,8775.5,7947.8,9800.3,11,8.6,dezembro/2026
+Arujá,Center Ville,apartamento,aluguel,62.9,56.8,69.3,11,8.6,dezembro/2026
+Arujá,Centro,apartamento,venda,9493.7,8960.0,12824.8,33,7.87,dezembro/2026
+Arujá,Centro,apartamento,aluguel,62.3,55.0,77.2,14,7.87,dezembro/2026
+Arujá,Chácara São José,apartamento,venda,11428.6,8179.3,12834.7,23,7.02,dezembro/2026
+Arujá,Chácara São José,apartamento,aluguel,66.9,61.0,78.3,12,7.02,dezembro/2026
+Arujá,Cidade Nova,apartamento,venda,9137.9,7403.0,10099.3,15,7.08,dezembro/2026
+Arujá,Cidade Nova,apartamento,aluguel,53.9,42.3,57.8,10,7.08,dezembro/2026
+Arujá,Edifício Sorrento,apartamento,venda,11029.4,10526.3,11521.7,5,,dezembro/2026
+Arujá,Eko Parque Varandas,apartamento,venda,9596.0,8759.6,10733.3,7,7.22,dezembro/2026
+Arujá,Eko Parque Varandas,apartamento,aluguel,57.7,55.6,67.9,5,7.22,dezembro/2026
+Arujá,Fatto,apartamento,venda,9918.5,8650.9,12329.5,8,8.29,dezembro/2026
+Arujá,Fatto,apartamento,aluguel,68.5,52.6,102.3,6,8.29,dezembro/2026
+Arujá,Horizontes Eko,apartamento,venda,9485.0,8984.1,9820.1,6,,dezembro/2026
+Arujá,Jardim Limoeiro,apartamento,venda,11538.5,10937.5,12239.6,5,7.32,dezembro/2026
+Arujá,Jardim Limoeiro,apartamento,aluguel,70.4,62.5,73.0,5,7.32,dezembro/2026
+Arujá,Jardim Renata,apartamento,venda,11085.3,10058.3,12634.8,10,5.0,dezembro/2026
+Arujá,Jardim Renata,apartamento,aluguel,46.2,36.2,62.4,11,5.0,dezembro/2026
+Arujá,Jardim Rincão,apartamento,venda,13032.7,10467.3,15462.2,8,,dezembro/2026
+Arujá,Jordanópolis,apartamento,venda,9375.0,7920.1,10409.6,60,7.12,dezembro/2026
+Arujá,Jordanópolis,apartamento,aluguel,55.6,44.0,62.9,31,7.12,dezembro/2026
+Arujá,Neo Life,apartamento,venda,13884.9,12848.5,14655.2,5,8.39,dezembro/2026
+Arujá,Neo Life,apartamento,aluguel,97.1,81.6,104.6,7,8.39,dezembro/2026
+Arujá,Nova Arujá,apartamento,venda,9094.8,8304.7,10863.0,10,,dezembro/2026
+Arujá,Parque Rodrigo Barreto,apartamento,venda,6185.6,5555.6,6250.0,5,9.7,dezembro/2026
+Arujá,Parque Rodrigo Barreto,apartamento,aluguel,50.0,25.0,55.1,5,9.7,dezembro/2026
+Arujá,Piazza Navona Residence,apartamento,venda,13131.3,11636.4,14081.6,5,,dezembro/2026
+Arujá,Portão,apartamento,venda,8724.1,5769.2,10350.0,25,,dezembro/2026
+Arujá,Residencial Viver,apartamento,venda,10764.7,10147.1,11369.0,6,,dezembro/2026
+Arujá,Splendya,apartamento,venda,11940.3,10996.5,13964.6,11,7.73,dezembro/2026
+Arujá,Splendya,apartamento,aluguel,76.9,72.4,91.8,7,7.73,dezembro/2026
+Arujá,Vila Pilar,apartamento,venda,8212.9,7351.7,11986.5,6,,dezembro/2026
+Arujá,Aruja,terreno,venda,900.0,750.0,1200.0,5,,dezembro/2026
+Arujá,Arujamérica,terreno,venda,1400.0,1230.8,1600.0,5,,dezembro/2026
+Arujá,Arujazinho I,terreno,venda,865.2,679.7,880.8,7,,dezembro/2026
+Arujá,"Arujázinho I, II e III",terreno,venda,621.5,549.3,984.0,28,,dezembro/2026
+Arujá,Arujázinho IV,terreno,venda,1646.0,966.2,3958.3,5,,dezembro/2026
+Arujá,Bairro do Limoeiro,terreno,venda,1177.6,1058.9,1402.1,6,,dezembro/2026
+Arujá,Canjicas,terreno,venda,486.7,170.4,713.4,6,,dezembro/2026
+Arujá,Caputera,terreno,venda,705.9,488.7,1108.2,19,,dezembro/2026
+Arujá,Centro,terreno,venda,1822.7,1500.0,2500.0,29,,dezembro/2026
+Arujá,Centro Industrial,terreno,venda,1300.0,1200.0,1500.0,14,,dezembro/2026
+Arujá,Chácara São José,terreno,venda,1286.0,1125.0,1450.4,5,,dezembro/2026
+Arujá,Chácaras Copaco,terreno,venda,180.8,161.0,642.2,20,,dezembro/2026
+Arujá,Cidade Nova,terreno,venda,1136.4,413.7,1408.5,9,,dezembro/2026
+Arujá,Copaco,terreno,venda,186.9,159.9,225.1,5,,dezembro/2026
+Arujá,II e III,terreno,venda,750.0,562.2,957.9,59,,dezembro/2026
+Arujá,Jardim das Cerejeiras,terreno,venda,675.0,403.8,1040.2,8,,dezembro/2026
+Arujá,Jardim Fazenda Rincão,terreno,venda,1927.4,1350.0,2446.6,12,,dezembro/2026
+Arujá,Jardim Imperial,terreno,venda,1031.5,891.4,1267.9,8,,dezembro/2026
+Arujá,Jardim Imperial Hills III,terreno,venda,1520.0,1476.4,1521.3,5,,dezembro/2026
+Arujá,Jardim Jóia,terreno,venda,988.0,974.9,1000.0,6,,dezembro/2026
+Arujá,Jardim Pinheiro,terreno,venda,1333.3,720.0,1400.0,5,,dezembro/2026
+Arujá,Jardim Planalto,terreno,venda,1719.2,1065.5,2047.6,6,,dezembro/2026
+Arujá,Jardim Rincão,terreno,venda,1811.4,1091.7,2263.1,10,,dezembro/2026
+Arujá,Jardim São Jorge,terreno,venda,490.1,327.0,710.0,8,,dezembro/2026
+Arujá,Jordanópolis,terreno,venda,1250.0,1212.2,1499.4,30,,dezembro/2026
+Arujá,Mirante,terreno,venda,930.0,640.3,1291.5,14,,dezembro/2026
+Arujá,Nova Arujá,terreno,venda,1500.0,1068.2,1791.7,11,,dezembro/2026
+Arujá,Parque dos Jacarandás,terreno,venda,784.3,408.9,1015.6,7,,dezembro/2026
+Arujá,Parque Maringá,terreno,venda,678.2,356.2,1100.0,14,,dezembro/2026
+Arujá,Parque Rodrigo Barreto,terreno,venda,649.9,280.0,1021.3,18,,dezembro/2026
+Arujá,Pedreira,terreno,venda,452.7,374.8,490.0,5,,dezembro/2026
+Arujá,Penhinha,terreno,venda,288.4,156.7,512.5,6,,dezembro/2026
+Arujá,Perobal,terreno,venda,755.0,500.0,1255.6,14,,dezembro/2026
+Arujá,Perová,terreno,venda,750.0,511.7,875.0,11,,dezembro/2026
+Arujá,Portão,terreno,venda,1385.7,1201.3,1870.6,35,,dezembro/2026
+Arujá,Residencial Real Park,terreno,venda,3166.7,2959.1,3297.7,7,,dezembro/2026
+Arujá,São Bento,terreno,venda,805.4,223.7,1571.9,20,,dezembro/2026
+Arujá,Bairro do Limoeiro,sala,aluguel,95.0,95.0,105.0,7,,dezembro/2026
+Arujá,Caputera,sala,aluguel,90.1,69.8,95.0,20,,dezembro/2026
+Arujá,Centro,sala,venda,13125.0,11299.8,15216.1,8,5.51,dezembro/2026
+Arujá,Centro,sala,aluguel,60.3,47.0,81.5,39,5.51,dezembro/2026
+Arujá,Jardim Fazenda Rincão,sala,aluguel,75.7,51.8,92.1,9,,dezembro/2026
+Arujá,Jardim Limoeiro,sala,aluguel,74.8,55.2,94.3,6,,dezembro/2026
+Arujá,Jardim Rincão,sala,aluguel,42.5,40.0,46.2,5,,dezembro/2026
+Arujá,Jm 600,sala,aluguel,93.3,78.8,101.0,10,,dezembro/2026
+Arujá,Jordanópolis,sala,aluguel,54.5,38.1,104.2,6,,dezembro/2026
+Arujá,Nova Arujá,sala,venda,8707.8,8145.0,9333.9,6,8.27,dezembro/2026
+Arujá,Nova Arujá,sala,aluguel,60.0,60.0,72.7,5,8.27,dezembro/2026
+Arujá,Perová,sala,aluguel,40.0,35.0,54.3,5,,dezembro/2026
+Arujá,Portão,sala,venda,10000.0,8437.5,10937.5,5,,dezembro/2026
+Arujá,Vila Flora Regina,sala,aluguel,66.7,31.7,90.0,12,,dezembro/2026
+Arujá,Vila Pedroso,sala,aluguel,58.6,36.8,62.9,6,,dezembro/2026
+Arujá,Bairro do Portão,galpao,aluguel,32.0,27.4,37.1,11,,dezembro/2026
+Arujá,Centro,galpao,aluguel,41.1,34.8,50.0,9,,dezembro/2026
+Arujá,Centro Industrial,galpao,venda,5144.5,3577.7,5663.5,12,7.7,dezembro/2026
+Arujá,Centro Industrial,galpao,aluguel,33.0,28.9,35.6,11,7.7,dezembro/2026
+Arujá,Jardim Jóia,galpao,aluguel,28.5,23.9,31.2,9,,dezembro/2026
+Arujá,Jordanópolis,galpao,aluguel,24.2,21.0,28.2,8,,dezembro/2026
+Arujá,Perobal,galpao,aluguel,30.4,30.0,32.3,5,,dezembro/2026
+Arujá,Perová,galpao,aluguel,25.5,23.5,34.2,10,,dezembro/2026
+Arujá,Portão,galpao,venda,4705.9,3780.4,5560.0,13,8.54,dezembro/2026
+Arujá,Portão,galpao,aluguel,33.5,24.0,37.5,22,8.54,dezembro/2026

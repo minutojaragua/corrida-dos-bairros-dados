@@ -1,0 +1,39 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Balneário Piçarras,Armação,apartamento,venda,10659.1,10650.9,11571.4,5,,dezembro/2026
+Balneário Piçarras,Avenida Nereu Ramos,apartamento,venda,24878.9,23177.4,27263.0,9,,dezembro/2026
+Balneário Piçarras,Bela Vista,apartamento,venda,8223.6,7466.7,8470.1,5,,dezembro/2026
+Balneário Piçarras,Centro,apartamento,venda,12481.1,9378.6,17044.3,898,4.04,dezembro/2026
+Balneário Piçarras,Centro,apartamento,aluguel,42.0,30.3,48.8,41,4.04,dezembro/2026
+Balneário Piçarras,Gaivotas,apartamento,venda,9095.6,8134.8,11631.8,12,,dezembro/2026
+Balneário Piçarras,Itacolomi,apartamento,venda,11694.9,8326.9,16398.7,975,4.48,dezembro/2026
+Balneário Piçarras,Itacolomi,apartamento,aluguel,43.7,35.7,54.1,72,4.48,dezembro/2026
+Balneário Piçarras,Nossa Senhora da Paz,apartamento,venda,8030.6,7398.4,9542.7,45,5.27,dezembro/2026
+Balneário Piçarras,Nossa Senhora da Paz,apartamento,aluguel,35.3,32.5,39.5,8,5.27,dezembro/2026
+Balneário Piçarras,Nossa Senhora de Fátima,apartamento,venda,7980.0,5725.4,8676.5,6,,dezembro/2026
+Balneário Piçarras,Santo Antônio,apartamento,venda,8496.8,7225.0,10106.0,52,5.37,dezembro/2026
+Balneário Piçarras,Santo Antônio,apartamento,aluguel,38.0,34.3,39.7,7,5.37,dezembro/2026
+Balneário Piçarras,Bela Vista,casa,venda,4782.6,3176.5,6885.2,5,,dezembro/2026
+Balneário Piçarras,Centro,casa,venda,7778.6,5884.4,10673.1,299,5.35,dezembro/2026
+Balneário Piçarras,Centro,casa,aluguel,34.7,28.5,44.7,24,5.35,dezembro/2026
+Balneário Piçarras,Gaivotas,casa,venda,7382.1,6423.9,10578.2,6,,dezembro/2026
+Balneário Piçarras,Itacolomi,casa,venda,6391.0,4958.3,8316.7,445,6.72,dezembro/2026
+Balneário Piçarras,Itacolomi,casa,aluguel,35.8,30.2,43.2,28,6.72,dezembro/2026
+Balneário Piçarras,Nossa Senhora da Conceição,casa,venda,4274.8,1858.8,5730.2,22,,dezembro/2026
+Balneário Piçarras,Nossa Senhora da Paz,casa,venda,6250.0,5272.7,7500.0,101,6.47,dezembro/2026
+Balneário Piçarras,Nossa Senhora da Paz,casa,aluguel,33.7,32.8,35.5,8,6.47,dezembro/2026
+Balneário Piçarras,Santo Antônio,casa,venda,5209.5,3786.6,6395.1,56,,dezembro/2026
+Balneário Piçarras,Bela Vista,terreno,venda,919.5,601.6,1011.1,9,,dezembro/2026
+Balneário Piçarras,Centro,terreno,venda,1666.7,1152.8,2214.2,48,,dezembro/2026
+Balneário Piçarras,Gaivotas,terreno,venda,1068.2,1058.1,1199.8,7,,dezembro/2026
+Balneário Piçarras,Itacolomi,terreno,venda,1273.0,916.7,1712.3,189,,dezembro/2026
+Balneário Piçarras,Lagoa,terreno,venda,507.3,445.3,615.3,6,,dezembro/2026
+Balneário Piçarras,Medeiros,terreno,venda,210.0,183.3,348.9,6,,dezembro/2026
+Balneário Piçarras,Morro Alto,terreno,venda,522.2,251.7,724.6,6,,dezembro/2026
+Balneário Piçarras,Nossa Senhora da Conceição,terreno,venda,855.8,683.3,952.0,51,,dezembro/2026
+Balneário Piçarras,Nossa Senhora da Paz,terreno,venda,1146.7,993.4,1333.3,57,,dezembro/2026
+Balneário Piçarras,Ponta do Jacques,terreno,venda,592.5,527.5,632.0,5,,dezembro/2026
+Balneário Piçarras,Santo Antônio,terreno,venda,1128.3,888.9,1428.6,29,,dezembro/2026
+Balneário Piçarras,Centro,sala,venda,15735.3,10543.7,23078.6,15,5.21,dezembro/2026
+Balneário Piçarras,Centro,sala,aluguel,68.3,52.3,83.2,26,5.21,dezembro/2026
+Balneário Piçarras,Itacolomi,sala,venda,14338.5,13097.6,19306.5,26,,dezembro/2026
+Balneário Piçarras,Itacolomi,galpao,venda,4526.5,4184.8,4577.5,5,,dezembro/2026

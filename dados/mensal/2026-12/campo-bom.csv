@@ -1,0 +1,77 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Campo Bom,25 de Julho,casa,venda,3467.7,2833.3,4570.8,29,,dezembro/2026
+Campo Bom,Alto Paulista,casa,venda,4703.5,3831.4,5470.0,14,,dezembro/2026
+Campo Bom,Bela Vista,casa,venda,4661.1,3146.6,5230.6,38,,dezembro/2026
+Campo Bom,Benevento,casa,venda,6533.9,5759.6,7338.2,17,,dezembro/2026
+Campo Bom,Blumenburg,casa,venda,4387.6,3409.9,5397.5,12,,dezembro/2026
+Campo Bom,Catléia,casa,venda,4309.6,3617.0,6818.2,13,,dezembro/2026
+Campo Bom,Celeste,casa,venda,3861.1,2913.5,4638.8,26,,dezembro/2026
+Campo Bom,Centro,casa,venda,5440.7,4139.3,6975.5,183,,dezembro/2026
+Campo Bom,Cohab Leste,casa,venda,3129.5,2444.3,4278.8,8,,dezembro/2026
+Campo Bom,Cohab Sul,casa,venda,4372.3,4041.7,4803.4,6,,dezembro/2026
+Campo Bom,Colina Deuner,casa,venda,5126.9,3413.7,7661.5,29,,dezembro/2026
+Campo Bom,Colina do Sol,casa,venda,7237.4,7052.2,7963.2,19,,dezembro/2026
+Campo Bom,Dona Augusta,casa,venda,4103.2,3750.0,5208.9,9,,dezembro/2026
+Campo Bom,Firenze,casa,venda,5429.1,4085.8,7100.5,68,,dezembro/2026
+Campo Bom,Genuíno Sampaio,casa,venda,4672.9,3686.0,6364.3,30,,dezembro/2026
+Campo Bom,Gringos,casa,venda,4524.1,3452.6,5256.4,23,,dezembro/2026
+Campo Bom,Imigrante,casa,venda,3724.7,3127.0,5022.5,66,,dezembro/2026
+Campo Bom,Imigrante Norte,casa,venda,4388.6,3177.9,5253.3,31,,dezembro/2026
+Campo Bom,Imigrante Sul,casa,venda,4364.1,3419.5,5575.0,26,,dezembro/2026
+Campo Bom,Ipiranga,casa,venda,4642.9,3976.8,5359.9,15,,dezembro/2026
+Campo Bom,Jardim do Sol,casa,venda,4593.8,3934.7,5967.0,56,,dezembro/2026
+Campo Bom,Loteamento Fauth,casa,venda,5238.7,3601.8,5663.5,8,,dezembro/2026
+Campo Bom,Metzler,casa,venda,5543.9,3600.0,6793.5,77,,dezembro/2026
+Campo Bom,Metzler - Lot Benevento,casa,venda,3426.5,2820.0,3636.4,5,,dezembro/2026
+Campo Bom,Morada da Colina,casa,venda,5398.6,3513.9,6658.8,11,,dezembro/2026
+Campo Bom,Morada do Sol,casa,venda,2899.7,2092.9,3531.2,6,,dezembro/2026
+Campo Bom,Operária,casa,venda,3028.6,2484.7,3544.7,15,,dezembro/2026
+Campo Bom,Paulista,casa,venda,3953.2,2677.2,5047.5,50,,dezembro/2026
+Campo Bom,Porto Blos,casa,venda,3882.4,2974.8,6000.0,13,,dezembro/2026
+Campo Bom,Quatro Colônias,casa,venda,2598.0,2137.4,6117.7,13,,dezembro/2026
+Campo Bom,Rio Branco,casa,venda,4047.9,3212.0,5879.2,25,,dezembro/2026
+Campo Bom,Santa Lucia,casa,venda,3786.2,3254.5,5031.1,52,,dezembro/2026
+Campo Bom,Santo Antonio,casa,venda,3515.6,2478.1,4962.9,27,,dezembro/2026
+Campo Bom,Solar do Campo,casa,venda,5588.2,4697.0,7012.4,73,,dezembro/2026
+Campo Bom,Vila Rica,casa,venda,3259.8,2507.2,5233.0,6,,dezembro/2026
+Campo Bom,Vila Velha,casa,venda,6275.5,3148.8,7244.8,23,,dezembro/2026
+Campo Bom,Vista Alegre,casa,venda,5851.9,5673.1,6267.6,5,,dezembro/2026
+Campo Bom,25 de Julho,apartamento,venda,5652.2,5210.3,6077.0,32,,dezembro/2026
+Campo Bom,Alto Paulista,apartamento,venda,5096.2,4574.1,5428.8,11,,dezembro/2026
+Campo Bom,Bela Vista,apartamento,venda,4787.0,4318.2,5254.9,13,,dezembro/2026
+Campo Bom,Celeste,apartamento,venda,5859.0,5149.4,6171.8,10,,dezembro/2026
+Campo Bom,Centro,apartamento,venda,6696.4,5248.4,8086.6,190,4.73,dezembro/2026
+Campo Bom,Centro,apartamento,aluguel,26.4,19.9,32.1,34,4.73,dezembro/2026
+Campo Bom,Metzler,apartamento,venda,6400.3,5720.4,7338.4,8,,dezembro/2026
+Campo Bom,Paulista,apartamento,venda,5297.5,4653.6,5725.9,10,,dezembro/2026
+Campo Bom,25 de Julho,terreno,venda,736.1,634.8,955.8,11,,dezembro/2026
+Campo Bom,Alto Paulista,terreno,venda,540.2,493.2,593.3,13,,dezembro/2026
+Campo Bom,Bela Vista,terreno,venda,724.7,603.5,859.1,18,,dezembro/2026
+Campo Bom,Blumenburg,terreno,venda,585.7,478.1,629.9,10,,dezembro/2026
+Campo Bom,Celeste,terreno,venda,863.3,641.7,1226.6,14,,dezembro/2026
+Campo Bom,Centro,terreno,venda,988.3,731.8,1363.9,122,,dezembro/2026
+Campo Bom,Colina Deuner,terreno,venda,454.5,353.7,562.5,11,,dezembro/2026
+Campo Bom,Colina do Sol,terreno,venda,770.3,647.7,847.7,10,,dezembro/2026
+Campo Bom,Dona Augusta,terreno,venda,700.6,569.7,1037.8,10,,dezembro/2026
+Campo Bom,Firenze,terreno,venda,710.0,650.8,766.7,11,,dezembro/2026
+Campo Bom,Genuíno Sampaio,terreno,venda,905.6,743.5,973.1,10,,dezembro/2026
+Campo Bom,Gringos,terreno,venda,662.4,493.1,778.5,8,,dezembro/2026
+Campo Bom,Imigrante,terreno,venda,614.3,514.6,726.5,40,,dezembro/2026
+Campo Bom,Imigrante Norte,terreno,venda,582.4,470.4,641.2,23,,dezembro/2026
+Campo Bom,Imigrante Sul,terreno,venda,501.3,479.4,528.3,5,,dezembro/2026
+Campo Bom,Ipiranga,terreno,venda,544.9,341.2,563.7,8,,dezembro/2026
+Campo Bom,Jardim do Sol,terreno,venda,608.7,474.5,712.5,11,,dezembro/2026
+Campo Bom,Metzler,terreno,venda,737.1,636.3,841.2,24,,dezembro/2026
+Campo Bom,Morada da Colina,terreno,venda,780.8,633.6,878.0,7,,dezembro/2026
+Campo Bom,Paulista,terreno,venda,584.7,540.2,672.9,25,,dezembro/2026
+Campo Bom,Porto Blos,terreno,venda,769.2,666.7,1556.5,5,,dezembro/2026
+Campo Bom,Quatro Colônias,terreno,venda,706.7,622.5,821.2,43,,dezembro/2026
+Campo Bom,Rio Branco,terreno,venda,672.3,620.1,757.6,13,,dezembro/2026
+Campo Bom,Santa Lucia,terreno,venda,512.7,417.2,584.6,28,,dezembro/2026
+Campo Bom,Santo Antonio,terreno,venda,516.5,394.8,630.9,7,,dezembro/2026
+Campo Bom,Solar do Campo,terreno,venda,742.4,666.7,833.3,17,,dezembro/2026
+Campo Bom,Vale dos Sinos,terreno,venda,653.3,631.0,799.2,5,,dezembro/2026
+Campo Bom,Vila Rica,terreno,venda,439.0,414.3,544.5,6,,dezembro/2026
+Campo Bom,Vila Velha,terreno,venda,756.6,738.6,757.3,5,,dezembro/2026
+Campo Bom,Centro,sala,venda,6909.1,5393.6,8142.9,13,4.83,dezembro/2026
+Campo Bom,Centro,sala,aluguel,27.8,21.1,37.5,32,4.83,dezembro/2026

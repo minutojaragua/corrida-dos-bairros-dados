@@ -1,0 +1,128 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+São Luís,Alto do Calhau,apartamento,venda,8163.3,7546.1,9936.2,19,8.94,dezembro/2026
+São Luís,Alto do Calhau,apartamento,aluguel,60.8,56.0,70.4,7,8.94,dezembro/2026
+São Luís,Angelim,apartamento,venda,6249.8,5210.9,7402.6,15,7.89,dezembro/2026
+São Luís,Angelim,apartamento,aluguel,41.1,40.5,43.4,7,7.89,dezembro/2026
+São Luís,Araçagi,apartamento,venda,7329.0,5861.1,8636.3,22,,dezembro/2026
+São Luís,Bequimão,apartamento,venda,5813.7,3333.3,6488.7,5,6.87,dezembro/2026
+São Luís,Bequimão,apartamento,aluguel,33.3,25.8,40.0,5,6.87,dezembro/2026
+São Luís,Calhau,apartamento,venda,10000.0,8101.0,12796.8,139,7.63,dezembro/2026
+São Luís,Calhau,apartamento,aluguel,63.6,52.7,77.9,63,7.63,dezembro/2026
+São Luís,Centro,apartamento,venda,10615.4,7258.1,11194.0,5,5.97,dezembro/2026
+São Luís,Centro,apartamento,aluguel,52.8,20.9,78.9,6,5.97,dezembro/2026
+São Luís,Chácara Brasil,apartamento,venda,4354.8,3781.4,6132.5,10,,dezembro/2026
+São Luís,Cohab Anil IV,apartamento,venda,5234.0,2315.5,6430.6,8,,dezembro/2026
+São Luís,Cohafuma,apartamento,venda,5614.0,4545.5,10000.0,17,,dezembro/2026
+São Luís,Cohajap,apartamento,venda,5097.7,4249.2,8273.1,14,,dezembro/2026
+São Luís,Cohama,apartamento,venda,7983.9,6741.6,9076.9,61,7.86,dezembro/2026
+São Luís,Cohama,apartamento,aluguel,52.3,44.1,58.8,22,7.86,dezembro/2026
+São Luís,Cohaserma,apartamento,venda,8329.7,7586.8,9208.6,8,,dezembro/2026
+São Luís,Cutim Anil,apartamento,venda,3714.2,3164.4,4191.6,10,,dezembro/2026
+São Luís,Forquilha,apartamento,venda,3568.1,2961.7,4558.4,10,,dezembro/2026
+São Luís,Jaracaty,apartamento,venda,8615.4,7684.2,9444.4,13,8.38,dezembro/2026
+São Luís,Jaracaty,apartamento,aluguel,60.2,51.5,64.8,10,8.38,dezembro/2026
+São Luís,Jardim Coelho Neto,apartamento,venda,5909.1,5454.5,6000.0,5,,dezembro/2026
+São Luís,Jardim Eldorado,apartamento,venda,7597.4,5322.6,8831.2,29,6.6,dezembro/2026
+São Luís,Jardim Eldorado,apartamento,aluguel,41.8,36.7,44.9,13,6.6,dezembro/2026
+São Luís,Jardim Renascença,apartamento,venda,9426.9,7391.7,11671.2,178,7.57,dezembro/2026
+São Luís,Jardim Renascença,apartamento,aluguel,59.5,46.9,72.6,117,7.57,dezembro/2026
+São Luís,Jardim São Cristóvão,apartamento,venda,10297.6,8300.9,13873.3,8,,dezembro/2026
+São Luís,Jardim São Francisco,apartamento,venda,7024.8,4324.0,8720.7,14,10.92,dezembro/2026
+São Luís,Jardim São Francisco,apartamento,aluguel,63.9,57.9,77.0,5,10.92,dezembro/2026
+São Luís,Maranhão Novo,apartamento,venda,9512.2,8673.6,16083.3,7,,dezembro/2026
+São Luís,Olho Dágua,apartamento,venda,8683.6,6808.9,11574.1,46,8.98,dezembro/2026
+São Luís,Olho Dágua,apartamento,aluguel,65.0,36.0,72.9,13,8.98,dezembro/2026
+São Luís,Parque Athenas,apartamento,venda,5517.9,5454.5,5841.6,5,8.92,dezembro/2026
+São Luís,Parque Athenas,apartamento,aluguel,41.0,38.5,46.0,6,8.92,dezembro/2026
+São Luís,Parque Atlântico,apartamento,venda,9779.1,7497.2,11413.1,8,,dezembro/2026
+São Luís,Parque Shalon,apartamento,venda,8593.0,7500.0,9750.0,13,,dezembro/2026
+São Luís,Planalto Turu III,apartamento,venda,6727.3,5967.7,7142.9,5,,dezembro/2026
+São Luís,Ponta Dareia,apartamento,venda,13845.6,11134.9,16354.4,168,6.52,dezembro/2026
+São Luís,Ponta Dareia,apartamento,aluguel,75.2,59.0,95.3,94,6.52,dezembro/2026
+São Luís,Ponta do Farol,apartamento,venda,11764.7,10500.0,13865.5,81,7.28,dezembro/2026
+São Luís,Ponta do Farol,apartamento,aluguel,71.4,60.9,89.6,43,7.28,dezembro/2026
+São Luís,Pontal da Ilha,apartamento,venda,11272.7,11026.6,11842.1,5,,dezembro/2026
+São Luís,Quintas do Calhau,apartamento,venda,8250.0,6215.3,10822.1,11,,dezembro/2026
+São Luís,Quitandinha,apartamento,venda,8333.3,7585.7,9236.1,11,8.09,dezembro/2026
+São Luís,Quitandinha,apartamento,aluguel,56.2,47.4,60.3,13,8.09,dezembro/2026
+São Luís,Recanto dos Vinhais,apartamento,venda,6400.0,4858.3,8479.6,15,8.66,dezembro/2026
+São Luís,Recanto dos Vinhais,apartamento,aluguel,46.2,40.0,54.0,9,8.66,dezembro/2026
+São Luís,Renascença,apartamento,venda,9375.0,7763.2,11168.8,61,7.18,dezembro/2026
+São Luís,Renascença,apartamento,aluguel,56.1,47.3,79.8,20,7.18,dezembro/2026
+São Luís,Santa Rosa,apartamento,venda,5888.9,5818.2,5967.7,5,,dezembro/2026
+São Luís,São Francisco,apartamento,venda,4422.3,3342.4,5438.6,20,16.66,dezembro/2026
+São Luís,São Francisco,apartamento,aluguel,61.4,48.0,81.9,7,16.66,dezembro/2026
+São Luís,São Marcos,apartamento,venda,13208.6,12176.6,14617.9,24,6.54,dezembro/2026
+São Luís,São Marcos,apartamento,aluguel,72.0,51.7,83.8,9,6.54,dezembro/2026
+São Luís,Turu,apartamento,venda,6745.3,4901.5,9083.9,120,7.7,dezembro/2026
+São Luís,Turu,apartamento,aluguel,43.3,30.8,56.4,53,7.7,dezembro/2026
+São Luís,Vila Vicente Fialho,apartamento,venda,7230.8,6454.9,8528.0,12,8.07,dezembro/2026
+São Luís,Vila Vicente Fialho,apartamento,aluguel,48.6,44.9,52.2,5,8.07,dezembro/2026
+São Luís,Vinhais,apartamento,venda,8427.0,7166.7,10636.4,17,8.54,dezembro/2026
+São Luís,Vinhais,apartamento,aluguel,60.0,46.2,76.9,9,8.54,dezembro/2026
+São Luís,Alto do Calhau,casa,venda,9658.4,4900.0,11250.0,17,,dezembro/2026
+São Luís,Angelim,casa,venda,3000.0,2291.7,6706.9,7,,dezembro/2026
+São Luís,Araçagi,casa,venda,4450.0,3226.0,6261.2,34,14.83,dezembro/2026
+São Luís,Araçagi,casa,aluguel,55.0,46.9,63.0,8,14.83,dezembro/2026
+São Luís,Calhau,casa,venda,5333.3,4109.6,7812.5,53,7.49,dezembro/2026
+São Luís,Calhau,casa,aluguel,33.3,18.1,42.9,11,7.49,dezembro/2026
+São Luís,Centro,casa,venda,1580.6,1137.0,2922.1,15,,dezembro/2026
+São Luís,Chácara Brasil,casa,venda,3333.3,2585.4,3875.0,11,,dezembro/2026
+São Luís,Cidade Operária,casa,venda,2080.0,1329.9,2980.5,11,,dezembro/2026
+São Luís,Cohafuma,casa,venda,3927.6,3270.8,5324.1,10,,dezembro/2026
+São Luís,Cohajap,casa,venda,4444.4,1800.0,6298.2,9,,dezembro/2026
+São Luís,Cohama,casa,venda,5833.3,4000.0,7900.0,37,6.17,dezembro/2026
+São Luís,Cohama,casa,aluguel,30.0,23.4,51.7,7,6.17,dezembro/2026
+São Luís,Cohaserma,casa,venda,4846.2,3000.0,8918.6,9,,dezembro/2026
+São Luís,Cohatrac,casa,venda,2625.0,2437.5,4827.3,8,,dezembro/2026
+São Luís,Cohatrac IV,casa,venda,2000.0,1900.0,2055.6,5,,dezembro/2026
+São Luís,Forquilha,casa,venda,2812.5,1920.0,3133.3,5,,dezembro/2026
+São Luís,Jardim Eldorado,casa,venda,6000.0,3297.1,7772.3,39,,dezembro/2026
+São Luís,Jardim Renascença,casa,venda,4798.1,2754.2,5448.5,26,9.58,dezembro/2026
+São Luís,Jardim Renascença,casa,aluguel,38.3,17.2,57.2,10,9.58,dezembro/2026
+São Luís,Jardim São Cristóvão,casa,venda,1872.3,1629.3,2874.5,8,,dezembro/2026
+São Luís,Jardim São Francisco,casa,venda,2688.9,2182.2,3077.5,8,,dezembro/2026
+São Luís,Maranhão Novo,casa,venda,2150.0,1750.0,2250.0,5,,dezembro/2026
+São Luís,Olho Dágua,casa,venda,5555.6,3500.0,8000.0,73,11.84,dezembro/2026
+São Luís,Olho Dágua,casa,aluguel,54.8,25.7,58.1,6,11.84,dezembro/2026
+São Luís,Parque Athenas,casa,aluguel,21.1,15.6,38.0,5,,dezembro/2026
+São Luís,Planalto Vinhais II,casa,venda,4250.0,3375.0,4457.5,7,,dezembro/2026
+São Luís,Ponta Dareia,casa,venda,7142.9,5345.7,8618.8,19,,dezembro/2026
+São Luís,Ponta do Farol,casa,venda,4200.0,2518.6,6800.0,13,,dezembro/2026
+São Luís,Quintas do Calhau,casa,venda,4581.0,3387.1,6529.9,25,,dezembro/2026
+São Luís,Recanto dos Vinhais,casa,venda,3611.1,2466.7,6004.2,11,16.72,dezembro/2026
+São Luís,Recanto dos Vinhais,casa,aluguel,50.3,41.8,62.5,5,16.72,dezembro/2026
+São Luís,Renascença,casa,venda,3750.0,2222.2,4166.7,9,,dezembro/2026
+São Luís,Residencial Pinheiros,casa,venda,3000.0,2142.9,7388.1,5,,dezembro/2026
+São Luís,São Francisco,casa,venda,2232.1,1250.0,2500.0,9,,dezembro/2026
+São Luís,Turu,casa,venda,4612.3,3005.6,7166.7,92,8.07,dezembro/2026
+São Luís,Turu,casa,aluguel,31.0,26.8,53.3,21,8.07,dezembro/2026
+São Luís,Vinhais,casa,venda,3055.6,2400.0,5000.0,13,,dezembro/2026
+São Luís,Calhau,terreno,venda,1000.0,550.0,1433.4,11,,dezembro/2026
+São Luís,Jardim Renascença,terreno,venda,644.4,497.1,800.0,7,,dezembro/2026
+São Luís,Jardim São Cristóvão,terreno,venda,800.0,789.2,2525.3,5,,dezembro/2026
+São Luís,Olho Dágua,terreno,venda,626.1,476.2,850.7,20,,dezembro/2026
+São Luís,Ponta Dareia,terreno,venda,936.2,903.7,1199.9,5,,dezembro/2026
+São Luís,Quintas do Calhau,terreno,venda,1245.8,1106.2,1395.8,12,,dezembro/2026
+São Luís,São Bernardo,terreno,venda,322.2,279.6,477.0,5,,dezembro/2026
+São Luís,Turu,terreno,venda,547.6,237.8,1038.8,20,,dezembro/2026
+São Luís,Calhau,sala,venda,11016.9,6988.9,12001.2,10,9.8,dezembro/2026
+São Luís,Calhau,sala,aluguel,90.0,78.1,105.0,25,9.8,dezembro/2026
+São Luís,Cohafuma,sala,aluguel,95.5,64.7,102.2,6,,dezembro/2026
+São Luís,Cohama,sala,venda,10810.8,10454.5,11714.3,13,9.97,dezembro/2026
+São Luís,Cohama,sala,aluguel,89.8,75.3,103.3,10,9.97,dezembro/2026
+São Luís,Jardim Renascença,sala,venda,7878.8,6500.0,9687.5,15,12.18,dezembro/2026
+São Luís,Jardim Renascença,sala,aluguel,80.0,69.9,94.7,20,12.18,dezembro/2026
+São Luís,Ponta Dareia,sala,venda,16237.3,10492.4,20467.5,6,7.39,dezembro/2026
+São Luís,Ponta Dareia,sala,aluguel,100.0,90.2,122.8,10,7.39,dezembro/2026
+São Luís,Renascença,sala,aluguel,79.5,61.8,86.7,7,,dezembro/2026
+São Luís,São Francisco,sala,aluguel,58.8,52.9,92.2,7,,dezembro/2026
+São Luís,Vinhais,sala,aluguel,66.7,52.4,80.0,5,,dezembro/2026
+São Luís,Calhau,galpao,aluguel,22.6,19.7,49.2,10,,dezembro/2026
+São Luís,Centro,galpao,aluguel,9.4,7.0,9.4,5,,dezembro/2026
+São Luís,Jardim Renascença,galpao,aluguel,9.4,5.8,17.2,10,,dezembro/2026
+São Luís,Jardim São Cristóvão,galpao,aluguel,20.8,17.0,23.1,13,,dezembro/2026
+São Luís,Maracanã,galpao,aluguel,18.1,7.7,21.2,10,,dezembro/2026
+São Luís,Ponta do Farol,galpao,aluguel,14.6,4.9,17.1,8,,dezembro/2026
+São Luís,Tirirical,galpao,aluguel,22.2,10.1,24.0,5,,dezembro/2026
+São Luís,Turu,galpao,aluguel,22.5,15.5,28.8,6,,dezembro/2026

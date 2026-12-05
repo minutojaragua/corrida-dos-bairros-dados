@@ -1,0 +1,18 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Marechal Deodoro,Barra Nova,casa,venda,6875.0,4777.0,8352.4,43,,dezembro/2026
+Marechal Deodoro,Barro Vermelho,casa,venda,5562.2,5000.0,5600.0,5,,dezembro/2026
+Marechal Deodoro,Centro,casa,venda,5487.1,5363.8,6023.0,10,,dezembro/2026
+Marechal Deodoro,Francês,casa,venda,5307.0,5137.7,5647.8,14,,dezembro/2026
+Marechal Deodoro,José Dias,casa,venda,5400.0,5012.5,6125.0,6,,dezembro/2026
+Marechal Deodoro,Laguna,casa,venda,9482.8,9155.3,12046.5,7,,dezembro/2026
+Marechal Deodoro,Marechal Deodoro,casa,venda,5357.1,3888.9,5970.1,21,,dezembro/2026
+Marechal Deodoro,Massagueira,casa,venda,5347.7,4800.3,5984.2,10,,dezembro/2026
+Marechal Deodoro,Massagueira de Baixo,casa,venda,4925.7,4598.5,5477.9,5,,dezembro/2026
+Marechal Deodoro,Praia do Francês,casa,venda,5360.0,4726.0,6190.5,17,,dezembro/2026
+Marechal Deodoro,Taperaguá,casa,venda,4245.3,3641.0,5270.3,7,,dezembro/2026
+Marechal Deodoro,Praia do Francês,apartamento,venda,13489.4,9588.0,18539.8,17,,dezembro/2026
+Marechal Deodoro,Barra Nova,terreno,venda,1081.3,992.6,1257.5,30,,dezembro/2026
+Marechal Deodoro,Centro,terreno,venda,920.0,888.9,931.7,5,,dezembro/2026
+Marechal Deodoro,Marechal Deodoro,terreno,venda,638.9,513.9,1250.0,9,,dezembro/2026
+Marechal Deodoro,Massagueira,terreno,venda,795.6,490.2,1305.6,9,,dezembro/2026
+Marechal Deodoro,Praia do Francês,terreno,venda,1104.2,1041.7,1361.7,5,,dezembro/2026

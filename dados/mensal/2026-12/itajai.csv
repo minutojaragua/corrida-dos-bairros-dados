@@ -1,0 +1,158 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Itajaí,Balneário Santa Clara,apartamento,venda,19975.1,15131.6,26319.5,129,5.2,dezembro/2026
+Itajaí,Balneário Santa Clara,apartamento,aluguel,86.6,67.9,112.4,59,5.2,dezembro/2026
+Itajaí,Barra do Rio,apartamento,venda,8111.1,6793.7,9916.6,15,7.15,dezembro/2026
+Itajaí,Barra do Rio,apartamento,aluguel,48.3,40.3,53.0,15,7.15,dezembro/2026
+Itajaí,Cabeçudas,apartamento,venda,20558.3,16132.1,28561.4,173,4.34,dezembro/2026
+Itajaí,Cabeçudas,apartamento,aluguel,74.3,57.7,99.8,39,4.34,dezembro/2026
+Itajaí,Canhanduba,apartamento,venda,7093.5,6616.4,7242.7,8,,dezembro/2026
+Itajaí,Carvalho,apartamento,venda,8200.0,7018.5,9685.8,31,6.44,dezembro/2026
+Itajaí,Carvalho,apartamento,aluguel,44.0,40.8,47.8,8,6.44,dezembro/2026
+Itajaí,Centro,apartamento,venda,11743.3,8733.4,15441.2,649,5.48,dezembro/2026
+Itajaí,Centro,apartamento,aluguel,53.6,40.7,66.6,166,5.48,dezembro/2026
+Itajaí,Cidade Nova,apartamento,venda,7358.5,6470.6,8275.9,53,7.71,dezembro/2026
+Itajaí,Cidade Nova,apartamento,aluguel,47.3,40.4,51.0,22,7.71,dezembro/2026
+Itajaí,Cordeiros,apartamento,venda,7520.5,6400.0,9000.0,169,7.4,dezembro/2026
+Itajaí,Cordeiros,apartamento,aluguel,46.4,40.7,53.2,49,7.4,dezembro/2026
+Itajaí,Costa Cavalcante,apartamento,venda,6753.2,6315.8,9166.7,5,,dezembro/2026
+Itajaí,Costa Cavalcanti,apartamento,venda,7062.1,6328.1,7520.5,9,,dezembro/2026
+Itajaí,Dom Bosco,apartamento,venda,9820.9,7830.6,11560.6,138,5.6,dezembro/2026
+Itajaí,Dom Bosco,apartamento,aluguel,45.8,40.8,57.5,35,5.6,dezembro/2026
+Itajaí,Espinheiros,apartamento,venda,6661.1,5429.4,7587.9,54,7.33,dezembro/2026
+Itajaí,Espinheiros,apartamento,aluguel,40.7,34.3,47.5,34,7.33,dezembro/2026
+Itajaí,Fazenda,apartamento,venda,13990.6,10716.6,17659.1,781,5.21,dezembro/2026
+Itajaí,Fazenda,apartamento,aluguel,60.8,47.4,74.1,141,5.21,dezembro/2026
+Itajaí,Fazendinha,apartamento,venda,12234.0,10195.8,15878.6,176,8.27,dezembro/2026
+Itajaí,Fazendinha,apartamento,aluguel,84.3,57.5,98.6,39,8.27,dezembro/2026
+Itajaí,Fiúza Lima,apartamento,venda,10038.1,8281.8,13013.7,17,,dezembro/2026
+Itajaí,Itaipava,apartamento,venda,6615.4,5711.1,7492.4,50,7.13,dezembro/2026
+Itajaí,Itaipava,apartamento,aluguel,39.3,34.8,49.2,26,7.13,dezembro/2026
+Itajaí,Murta,apartamento,venda,6875.0,5892.9,8016.2,61,7.87,dezembro/2026
+Itajaí,Murta,apartamento,aluguel,45.1,38.3,45.7,13,7.87,dezembro/2026
+Itajaí,Nossa Senhora de Guadalupe,apartamento,venda,10792.9,8320.5,11858.3,5,,dezembro/2026
+Itajaí,Praia Brava,apartamento,venda,21829.0,15878.1,28994.4,890,4.57,dezembro/2026
+Itajaí,Praia Brava,apartamento,aluguel,83.2,67.0,110.0,260,4.57,dezembro/2026
+Itajaí,Ressacada,apartamento,venda,9924.8,7964.3,12010.2,144,6.36,dezembro/2026
+Itajaí,Ressacada,apartamento,aluguel,52.6,46.0,58.2,44,6.36,dezembro/2026
+Itajaí,Rio do Meio,apartamento,venda,7181.3,6094.9,9238.4,11,,dezembro/2026
+Itajaí,Santa Clara,apartamento,venda,20040.4,14107.1,24889.0,32,,dezembro/2026
+Itajaí,Santa Regina,apartamento,venda,5583.3,4790.9,6648.7,23,9.22,dezembro/2026
+Itajaí,Santa Regina,apartamento,aluguel,42.9,38.8,47.5,13,9.22,dezembro/2026
+Itajaí,São João,apartamento,venda,9043.9,7362.4,11199.1,182,6.32,dezembro/2026
+Itajaí,São João,apartamento,aluguel,47.6,37.9,57.5,70,6.32,dezembro/2026
+Itajaí,São Judas,apartamento,venda,9647.7,7289.7,11536.4,185,6.63,dezembro/2026
+Itajaí,São Judas,apartamento,aluguel,53.3,45.5,62.2,44,6.63,dezembro/2026
+Itajaí,São Vicente,apartamento,venda,8013.7,6554.1,9600.0,153,7.04,dezembro/2026
+Itajaí,São Vicente,apartamento,aluguel,47.0,40.0,56.5,61,7.04,dezembro/2026
+Itajaí,Vila Operária,apartamento,venda,10637.4,8703.8,12428.7,187,5.52,dezembro/2026
+Itajaí,Vila Operária,apartamento,aluguel,48.9,41.2,58.0,40,5.52,dezembro/2026
+Itajaí,Balneário Santa Clara,casa,venda,16447.4,15000.0,18232.0,5,,dezembro/2026
+Itajaí,Barra do Rio,casa,venda,6074.8,3947.4,8133.3,53,8.3,dezembro/2026
+Itajaí,Barra do Rio,casa,aluguel,42.0,29.8,47.5,7,8.3,dezembro/2026
+Itajaí,Brilhante I,casa,venda,5578.4,4500.0,5714.3,5,,dezembro/2026
+Itajaí,Cabeçudas,casa,venda,14659.4,12343.2,17282.8,48,4.91,dezembro/2026
+Itajaí,Cabeçudas,casa,aluguel,60.0,54.4,73.2,10,4.91,dezembro/2026
+Itajaí,Carvalho,casa,venda,5191.5,4166.7,7522.8,6,,dezembro/2026
+Itajaí,Centro,casa,venda,8333.3,6517.4,11666.7,145,7.2,dezembro/2026
+Itajaí,Centro,casa,aluguel,50.0,36.8,65.7,35,7.2,dezembro/2026
+Itajaí,Cidade Nova,casa,venda,5300.4,3410.4,7020.8,96,8.58,dezembro/2026
+Itajaí,Cidade Nova,casa,aluguel,37.9,32.9,40.7,7,8.58,dezembro/2026
+Itajaí,Cordeiros,casa,venda,5848.1,3753.7,7905.9,220,8.33,dezembro/2026
+Itajaí,Cordeiros,casa,aluguel,40.6,33.2,50.0,23,8.33,dezembro/2026
+Itajaí,Dom Bosco,casa,venda,7835.8,5967.7,9671.0,189,6.25,dezembro/2026
+Itajaí,Dom Bosco,casa,aluguel,40.8,28.6,52.4,25,6.25,dezembro/2026
+Itajaí,Espinheiros,casa,venda,4970.9,3636.9,6755.5,142,8.04,dezembro/2026
+Itajaí,Espinheiros,casa,aluguel,33.3,26.5,46.1,18,8.04,dezembro/2026
+Itajaí,Fazenda,casa,venda,8841.4,5970.6,11087.7,160,5.17,dezembro/2026
+Itajaí,Fazenda,casa,aluguel,38.1,33.3,43.1,23,5.17,dezembro/2026
+Itajaí,Fazendinha,casa,venda,8642.6,5904.1,10994.3,52,,dezembro/2026
+Itajaí,Itaipava,casa,venda,6923.1,4550.6,8496.8,47,,dezembro/2026
+Itajaí,Limoeiro,casa,venda,4138.3,2549.6,5380.1,10,,dezembro/2026
+Itajaí,Murta,casa,venda,5614.0,3990.0,6919.4,89,,dezembro/2026
+Itajaí,Paciência,casa,venda,4120.6,2125.0,5290.2,8,10.19,dezembro/2026
+Itajaí,Paciência,casa,aluguel,35.0,31.9,35.4,5,10.19,dezembro/2026
+Itajaí,Portal 2,casa,venda,4615.4,4250.0,5694.4,5,,dezembro/2026
+Itajaí,Praia Brava,casa,venda,17605.6,10952.4,22388.1,49,4.55,dezembro/2026
+Itajaí,Praia Brava,casa,aluguel,66.7,53.8,102.9,9,4.55,dezembro/2026
+Itajaí,Quilometro 12,casa,venda,11478.9,6675.0,12760.4,8,,dezembro/2026
+Itajaí,Ressacada,casa,venda,9285.7,7571.4,10600.0,129,5.12,dezembro/2026
+Itajaí,Ressacada,casa,aluguel,39.6,34.5,57.0,8,5.12,dezembro/2026
+Itajaí,Rio do Meio,casa,venda,6961.5,4885.0,13820.4,34,,dezembro/2026
+Itajaí,Santa Regina,casa,venda,5200.0,3725.3,7168.4,103,7.92,dezembro/2026
+Itajaí,Santa Regina,casa,aluguel,34.3,27.6,41.5,11,7.92,dezembro/2026
+Itajaí,São João,casa,venda,7479.7,5091.6,8817.0,218,6.19,dezembro/2026
+Itajaí,São João,casa,aluguel,38.6,26.9,47.8,30,6.19,dezembro/2026
+Itajaí,São Judas,casa,venda,7338.4,5346.2,9483.5,134,8.0,dezembro/2026
+Itajaí,São Judas,casa,aluguel,48.9,40.8,61.0,16,8.0,dezembro/2026
+Itajaí,São Vicente,casa,venda,5450.0,3716.2,7916.2,285,7.79,dezembro/2026
+Itajaí,São Vicente,casa,aluguel,35.4,25.8,49.1,27,7.79,dezembro/2026
+Itajaí,Vila Operária,casa,venda,7812.5,6076.4,10758.0,39,5.87,dezembro/2026
+Itajaí,Vila Operária,casa,aluguel,38.2,28.0,44.4,5,5.87,dezembro/2026
+Itajaí,Arraial dos Cunhas,terreno,venda,793.7,250.0,1330.9,5,,dezembro/2026
+Itajaí,Baia,terreno,venda,883.3,497.1,1000.0,7,,dezembro/2026
+Itajaí,Balneário Santa Clara,terreno,venda,3606.4,3605.4,3606.4,5,,dezembro/2026
+Itajaí,Barra do Rio,terreno,venda,2100.0,1750.0,2579.4,13,,dezembro/2026
+Itajaí,Cabeçudas,terreno,venda,2731.1,1698.6,4034.7,20,,dezembro/2026
+Itajaí,Canhanduba,terreno,venda,1633.3,1600.0,1765.9,8,,dezembro/2026
+Itajaí,Carvalho,terreno,venda,1992.8,1662.9,2245.8,11,,dezembro/2026
+Itajaí,Centro,terreno,venda,4166.7,3111.2,5930.2,31,,dezembro/2026
+Itajaí,Cidade Nova,terreno,venda,1982.2,1399.2,2249.1,32,,dezembro/2026
+Itajaí,Cordeiros,terreno,venda,1870.8,1547.6,2191.2,37,,dezembro/2026
+Itajaí,Dom Bosco,terreno,venda,2529.6,2257.4,3078.3,19,,dezembro/2026
+Itajaí,Espinheiros,terreno,venda,1343.7,973.4,1500.9,76,,dezembro/2026
+Itajaí,Fazenda,terreno,venda,1858.6,880.8,4175.2,34,,dezembro/2026
+Itajaí,Fazendinha,terreno,venda,2522.3,1625.8,3463.2,21,,dezembro/2026
+Itajaí,Itaipava,terreno,venda,1183.3,535.5,1561.2,64,,dezembro/2026
+Itajaí,Limoeiro,terreno,venda,620.2,530.6,955.2,14,,dezembro/2026
+Itajaí,Murta,terreno,venda,1484.8,1233.4,1634.5,11,,dezembro/2026
+Itajaí,Paciência,terreno,venda,500.0,459.5,715.5,10,,dezembro/2026
+Itajaí,Praia Brava,terreno,venda,4199.0,3605.3,5741.1,16,,dezembro/2026
+Itajaí,Quilometro 12,terreno,venda,1583.3,1264.4,1767.2,7,,dezembro/2026
+Itajaí,Ressacada,terreno,venda,2063.0,418.3,2807.7,20,,dezembro/2026
+Itajaí,Rio do Meio,terreno,venda,1718.0,1458.5,2870.8,119,,dezembro/2026
+Itajaí,Salseiros,terreno,venda,1632.8,1084.6,1974.4,22,,dezembro/2026
+Itajaí,Santa Regina,terreno,venda,1559.8,1200.1,1855.4,15,,dezembro/2026
+Itajaí,São João,terreno,venda,2674.8,2401.0,3416.0,54,,dezembro/2026
+Itajaí,São Judas,terreno,venda,2784.2,2311.9,3271.6,18,,dezembro/2026
+Itajaí,São Roque,terreno,venda,1201.9,833.3,1814.8,5,,dezembro/2026
+Itajaí,São Vicente,terreno,venda,2400.0,2050.5,2941.2,57,,dezembro/2026
+Itajaí,Vila Operária,terreno,venda,3226.4,2874.2,3952.7,14,,dezembro/2026
+Itajaí,Balneário Santa Clara,sala,aluguel,132.6,109.2,158.0,6,,dezembro/2026
+Itajaí,Centro,sala,venda,10862.5,7958.3,13888.9,89,8.29,dezembro/2026
+Itajaí,Centro,sala,aluguel,75.0,56.9,96.6,135,8.29,dezembro/2026
+Itajaí,Cordeiros,sala,aluguel,56.7,34.7,89.8,28,,dezembro/2026
+Itajaí,Dom Bosco,sala,aluguel,48.0,38.4,58.4,11,,dezembro/2026
+Itajaí,Fazenda,sala,venda,11703.6,8421.7,17389.3,15,8.45,dezembro/2026
+Itajaí,Fazenda,sala,aluguel,82.4,62.6,90.5,14,8.45,dezembro/2026
+Itajaí,Fazendinha,sala,aluguel,129.4,86.3,165.4,12,,dezembro/2026
+Itajaí,Praia Brava,sala,venda,20103.4,18260.9,36000.0,9,8.29,dezembro/2026
+Itajaí,Praia Brava,sala,aluguel,138.8,119.1,166.7,21,8.29,dezembro/2026
+Itajaí,Sala Comercial Para Locação,sala,aluguel,55.0,48.3,57.7,5,,dezembro/2026
+Itajaí,São João,sala,aluguel,63.3,48.3,76.0,21,,dezembro/2026
+Itajaí,São Judas,sala,venda,12076.4,10500.0,12113.1,5,6.96,dezembro/2026
+Itajaí,São Judas,sala,aluguel,70.0,56.9,78.9,20,6.96,dezembro/2026
+Itajaí,São Vicente,sala,aluguel,51.3,42.7,86.8,33,,dezembro/2026
+Itajaí,Vila Operária,sala,aluguel,51.9,44.6,75.3,12,,dezembro/2026
+Itajaí,Barra do Rio,galpao,aluguel,32.1,18.1,35.0,10,,dezembro/2026
+Itajaí,Brilhante I,galpao,aluguel,25.0,20.9,28.0,8,,dezembro/2026
+Itajaí,Canhanduba,galpao,venda,6001.2,5367.8,6259.3,7,4.8,dezembro/2026
+Itajaí,Canhanduba,galpao,aluguel,24.0,22.6,28.0,7,4.8,dezembro/2026
+Itajaí,Cidade Nova,galpao,aluguel,25.7,20.8,27.5,6,,dezembro/2026
+Itajaí,Cordeiros,galpao,venda,5491.9,4004.9,6004.4,6,6.4,dezembro/2026
+Itajaí,Cordeiros,galpao,aluguel,29.3,26.5,36.8,24,6.4,dezembro/2026
+Itajaí,Dom Bosco,galpao,aluguel,37.5,33.7,46.5,7,,dezembro/2026
+Itajaí,Espinheiros,galpao,venda,5329.6,4166.7,5645.2,5,5.74,dezembro/2026
+Itajaí,Espinheiros,galpao,aluguel,25.5,19.6,28.0,20,5.74,dezembro/2026
+Itajaí,Itaipava,galpao,venda,4300.0,3478.3,5172.4,13,7.45,dezembro/2026
+Itajaí,Itaipava,galpao,aluguel,26.7,24.4,30.0,36,7.45,dezembro/2026
+Itajaí,Quilometro 12,galpao,aluguel,29.0,26.5,30.0,19,,dezembro/2026
+Itajaí,Ressacada,galpao,aluguel,35.6,29.4,46.3,9,,dezembro/2026
+Itajaí,Rio do Meio,galpao,aluguel,24.7,22.4,25.6,6,,dezembro/2026
+Itajaí,Salseiros,galpao,venda,5999.9,5982.2,6200.0,8,5.64,dezembro/2026
+Itajaí,Salseiros,galpao,aluguel,28.2,23.3,32.0,29,5.64,dezembro/2026
+Itajaí,São João,galpao,venda,4798.0,3376.6,5084.5,15,5.83,dezembro/2026
+Itajaí,São João,galpao,aluguel,23.3,20.4,27.6,16,5.83,dezembro/2026
+Itajaí,São Judas,galpao,venda,6020.9,4280.5,6972.9,7,,dezembro/2026
+Itajaí,São Roque,galpao,aluguel,27.0,25.5,30.4,12,,dezembro/2026
+Itajaí,São Vicente,galpao,venda,4769.7,2768.6,5481.4,7,7.87,dezembro/2026
+Itajaí,São Vicente,galpao,aluguel,31.3,26.4,34.5,21,7.87,dezembro/2026

@@ -1,0 +1,34 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Porto Belo,Alto Perequê,apartamento,venda,13802.7,11528.8,18755.8,78,4.35,dezembro/2026
+Porto Belo,Alto Perequê,apartamento,aluguel,50.0,48.9,53.5,5,4.35,dezembro/2026
+Porto Belo,Av. João Ricardo Rebelo,apartamento,venda,12550.3,12069.9,12741.4,17,,dezembro/2026
+Porto Belo,Balneário Perequê,apartamento,venda,15629.4,12023.3,21347.5,940,4.15,dezembro/2026
+Porto Belo,Balneário Perequê,apartamento,aluguel,54.1,47.2,57.7,39,4.15,dezembro/2026
+Porto Belo,Centro,apartamento,venda,15050.2,12049.2,18790.2,189,,dezembro/2026
+Porto Belo,Jardim Dourado,apartamento,venda,16045.2,13472.2,18880.0,159,,dezembro/2026
+Porto Belo,Porto Belo,apartamento,venda,13743.9,11241.4,16158.2,22,,dezembro/2026
+Porto Belo,Santa Luzia,apartamento,venda,6983.8,6525.9,29254.1,10,,dezembro/2026
+Porto Belo,Sertão de Santa Luzia,apartamento,venda,45909.1,45284.1,50203.1,7,,dezembro/2026
+Porto Belo,Vila Nova,apartamento,venda,14177.2,11053.7,17491.7,71,,dezembro/2026
+Porto Belo,Vivapark,apartamento,venda,17925.9,15618.7,19871.4,49,,dezembro/2026
+Porto Belo,Alto Perequê,casa,venda,7792.5,5173.1,9607.6,20,,dezembro/2026
+Porto Belo,Araçá,casa,venda,16601.4,11703.9,20922.6,6,,dezembro/2026
+Porto Belo,Balneário Perequê,casa,venda,8725.2,6570.5,14186.7,78,6.37,dezembro/2026
+Porto Belo,Balneário Perequê,casa,aluguel,46.3,43.8,65.2,9,6.37,dezembro/2026
+Porto Belo,Centro,casa,venda,13206.5,6943.2,18276.1,46,,dezembro/2026
+Porto Belo,Jardim Dourado,casa,venda,17420.9,12619.0,21200.7,54,,dezembro/2026
+Porto Belo,Vila Nova,casa,venda,7748.0,5961.8,9459.8,34,,dezembro/2026
+Porto Belo,Vivapark,casa,venda,17518.2,16315.2,18481.6,13,,dezembro/2026
+Porto Belo,Alto Perequê,terreno,venda,1692.9,1543.2,1941.3,25,,dezembro/2026
+Porto Belo,Araçá,terreno,venda,1462.9,996.4,1639.8,5,,dezembro/2026
+Porto Belo,Balneário Perequê,terreno,venda,5663.7,3452.9,8008.3,27,,dezembro/2026
+Porto Belo,Centro,terreno,venda,4381.5,2600.0,10243.1,45,,dezembro/2026
+Porto Belo,Jardim Dourado,terreno,venda,3611.1,3028.0,3985.0,23,,dezembro/2026
+Porto Belo,Santa Luzia,terreno,venda,9925.6,6240.2,10244.0,41,,dezembro/2026
+Porto Belo,Sertão de Santa Luzia,terreno,venda,9302.4,7474.2,10091.6,23,,dezembro/2026
+Porto Belo,Vila Nova,terreno,venda,2064.6,461.6,5380.2,8,,dezembro/2026
+Porto Belo,Balneário Perequê,sala,venda,15542.3,13310.0,19300.0,25,6.37,dezembro/2026
+Porto Belo,Balneário Perequê,sala,aluguel,82.5,67.8,90.0,9,6.37,dezembro/2026
+Porto Belo,Jardim Dourado,sala,venda,21441.2,19279.9,24137.2,5,,dezembro/2026
+Porto Belo,Alto Perequê,galpao,venda,4862.9,4316.1,5287.5,6,,dezembro/2026
+Porto Belo,Balneário Perequê,galpao,venda,5104.2,3845.9,7333.3,7,,dezembro/2026

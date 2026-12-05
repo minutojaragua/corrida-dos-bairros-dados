@@ -1,0 +1,22 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Boa Vista,Asa Branca,casa,venda,3935.0,2396.4,4155.6,6,,dezembro/2026
+Boa Vista,Caçari,casa,venda,6818.2,5537.7,8311.1,31,,dezembro/2026
+Boa Vista,Caimbé,casa,venda,2557.2,1960.4,3584.6,8,,dezembro/2026
+Boa Vista,Canarinho,casa,venda,9574.5,7818.2,10170.2,5,,dezembro/2026
+Boa Vista,Caranã,casa,venda,6125.0,4416.7,6400.0,7,,dezembro/2026
+Boa Vista,Centenário,casa,venda,4240.9,3570.1,5101.5,6,,dezembro/2026
+Boa Vista,Centro,casa,venda,6000.0,3720.8,7205.9,9,,dezembro/2026
+Boa Vista,Cidade Satélite,casa,venda,3553.7,1917.9,5225.7,14,,dezembro/2026
+Boa Vista,Cinturão Verde,casa,venda,4154.0,2431.5,4917.1,8,,dezembro/2026
+Boa Vista,Jardim Floresta,casa,venda,4192.8,2783.4,5793.7,8,,dezembro/2026
+Boa Vista,Mecejana,casa,venda,4357.8,3061.1,5284.9,12,,dezembro/2026
+Boa Vista,Nossa Senhora Aparecida,casa,venda,6372.5,5952.4,7017.5,5,,dezembro/2026
+Boa Vista,Paraviana,casa,venda,6782.3,5512.7,8566.2,36,,dezembro/2026
+Boa Vista,Pricumã,casa,venda,3994.0,2789.3,5028.8,6,,dezembro/2026
+Boa Vista,Said Salomão,casa,venda,2909.1,2000.0,5072.5,5,,dezembro/2026
+Boa Vista,São Francisco,casa,venda,6250.0,4123.7,6277.1,5,,dezembro/2026
+Boa Vista,São Vicente,casa,venda,4251.3,3990.4,5128.7,7,,dezembro/2026
+Boa Vista,Caçari,apartamento,venda,8717.8,7856.1,9880.0,8,,dezembro/2026
+Boa Vista,Caçari,terreno,venda,1040.6,579.8,1203.4,24,,dezembro/2026
+Boa Vista,Mecejana,terreno,venda,806.9,690.7,956.8,5,,dezembro/2026
+Boa Vista,Paraviana,terreno,venda,924.7,800.0,1064.5,13,,dezembro/2026

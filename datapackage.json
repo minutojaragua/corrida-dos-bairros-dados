@@ -3,8 +3,8 @@
   "name": "corrida-dos-bairros-dados",
   "title": "A Corrida dos Bairros: mediana do preço pedido por m² por bairro",
   "description": "Mediana do preço pedido por m² em cada bairro de 109 cidades brasileiras, calculada todo mês a partir de anúncios públicos de portais e sites de imobiliárias. Traz também o percentil 25, o percentil 75, o número de anúncios válidos e o rendimento bruto do aluguel por bairro, tipo de imóvel e modo (venda ou aluguel). São preços pedidos em anúncios, não preços de transação; não é avaliação de imóvel nem recomendação de investimento. Um projeto do Minuto Jaraguá.",
-  "version": "2026.11",
-  "created": "2026-11-01T00:00:00Z",
+  "version": "2026.12",
+  "created": "2026-12-01T00:00:00Z",
   "homepage": "https://acorridadosbairros.com.br",
   "licenses": [
     {
@@ -41,7 +41,7 @@
   "resources": [
     {
       "name": "dados-atual-brasil",
-      "title": "Edição corrente — Brasil, todas as cidades (novembro/2026)",
+      "title": "Edição corrente — Brasil, todas as cidades (dezembro/2026)",
       "description": "A edição corrente (todas as 109 cidades num arquivo só), a mesma publicada no site.",
       "path": "dados/atual/dados-brasil.csv",
       "profile": "tabular-data-resource",
@@ -6157,6 +6157,1968 @@
       "title": "Vitória — edição novembro/2026",
       "description": "Medianas de preço pedido por m² por bairro em Vitória, edição novembro/2026.",
       "path": "dados/mensal/2026-11/vitoria.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-ananindeua",
+      "title": "Ananindeua — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Ananindeua, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/ananindeua.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-aparecida-de-goiania",
+      "title": "Aparecida de Goiânia — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Aparecida de Goiânia, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/aparecida-de-goiania.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-aquiraz",
+      "title": "Aquiraz — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Aquiraz, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/aquiraz.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-aracaju",
+      "title": "Aracaju — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Aracaju, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/aracaju.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-araquari",
+      "title": "Araquari — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Araquari, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/araquari.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-aruja",
+      "title": "Arujá — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Arujá, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/aruja.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-atibaia",
+      "title": "Atibaia — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Atibaia, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/atibaia.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-balneario-camboriu",
+      "title": "Balneário Camboriú — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Balneário Camboriú, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/balneario-camboriu.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-balneario-picarras",
+      "title": "Balneário Piçarras — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Balneário Piçarras, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/balneario-picarras.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-barra-dos-coqueiros",
+      "title": "Barra dos Coqueiros — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Barra dos Coqueiros, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/barra-dos-coqueiros.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-barra-velha",
+      "title": "Barra Velha — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Barra Velha, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/barra-velha.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-belem",
+      "title": "Belém — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Belém, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/belem.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-belford-roxo",
+      "title": "Belford Roxo — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Belford Roxo, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/belford-roxo.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-belo-horizonte",
+      "title": "Belo Horizonte — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Belo Horizonte, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/belo-horizonte.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-biguacu",
+      "title": "Biguaçu — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Biguaçu, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/biguacu.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-blumenau",
+      "title": "Blumenau — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Blumenau, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/blumenau.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-boa-vista",
+      "title": "Boa Vista — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Boa Vista, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/boa-vista.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-brasilia",
+      "title": "Brasília — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Brasília, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/brasilia.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-brusque",
+      "title": "Brusque — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Brusque, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/brusque.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-cabedelo",
+      "title": "Cabedelo — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Cabedelo, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/cabedelo.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-cacapava",
+      "title": "Caçapava — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Caçapava, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/cacapava.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-cachoeirinha",
+      "title": "Cachoeirinha — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Cachoeirinha, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/cachoeirinha.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-camacari",
+      "title": "Camaçari — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Camaçari, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/camacari.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-campinas",
+      "title": "Campinas — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Campinas, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/campinas.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-campo-bom",
+      "title": "Campo Bom — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Campo Bom, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/campo-bom.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-campo-grande",
+      "title": "Campo Grande — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Campo Grande, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/campo-grande.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-canoas",
+      "title": "Canoas — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Canoas, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/canoas.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-cascavel",
+      "title": "Cascavel — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Cascavel, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/cascavel.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-caucaia",
+      "title": "Caucaia — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Caucaia, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/caucaia.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-chapada-dos-guimaraes",
+      "title": "Chapada dos Guimarães — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Chapada dos Guimarães, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/chapada-dos-guimaraes.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-chapeco",
+      "title": "Chapecó — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Chapecó, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/chapeco.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-corupa",
+      "title": "Corupá — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Corupá, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/corupa.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-criciuma",
+      "title": "Criciúma — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Criciúma, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/criciuma.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-cuiaba",
+      "title": "Cuiabá — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Cuiabá, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/cuiaba.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-curitiba",
+      "title": "Curitiba — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Curitiba, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/curitiba.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-duque-de-caxias",
+      "title": "Duque de Caxias — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Duque de Caxias, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/duque-de-caxias.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-estancia-velha",
+      "title": "Estância Velha — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Estância Velha, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/estancia-velha.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-eusebio",
+      "title": "Eusébio — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Eusébio, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/eusebio.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-florianopolis",
+      "title": "Florianópolis — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Florianópolis, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/florianopolis.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-fortaleza",
+      "title": "Fortaleza — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Fortaleza, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/fortaleza.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-goiania",
+      "title": "Goiânia — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Goiânia, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/goiania.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-gravatai",
+      "title": "Gravataí — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Gravataí, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/gravatai.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-guabiruba",
+      "title": "Guabiruba — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Guabiruba, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/guabiruba.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-guaramirim",
+      "title": "Guaramirim — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Guaramirim, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/guaramirim.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-guarulhos",
+      "title": "Guarulhos — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Guarulhos, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/guarulhos.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-ipojuca",
+      "title": "Ipojuca — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Ipojuca, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/ipojuca.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-itajai",
+      "title": "Itajaí — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Itajaí, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/itajai.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-itapema",
+      "title": "Itapema — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Itapema, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/itapema.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-itapoa",
+      "title": "Itapoá — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Itapoá, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/itapoa.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-jaboatao-dos-guararapes",
+      "title": "Jaboatão dos Guararapes — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Jaboatão dos Guararapes, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/jaboatao-dos-guararapes.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-jacarei",
+      "title": "Jacareí — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Jacareí, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/jacarei.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-jaragua-do-sul",
+      "title": "Jaraguá do Sul — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Jaraguá do Sul, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/jaragua-do-sul.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-joao-pessoa",
+      "title": "João Pessoa — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em João Pessoa, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/joao-pessoa.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-joinville",
+      "title": "Joinville — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Joinville, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/joinville.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-jundiai",
+      "title": "Jundiaí — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Jundiaí, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/jundiai.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-lages",
+      "title": "Lages — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Lages, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/lages.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-lauro-de-freitas",
+      "title": "Lauro de Freitas — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Lauro de Freitas, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/lauro-de-freitas.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-limeira",
+      "title": "Limeira — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Limeira, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/limeira.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-macapa",
+      "title": "Macapá — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Macapá, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/macapa.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-maceio",
+      "title": "Maceió — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Maceió, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/maceio.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-manaus",
+      "title": "Manaus — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Manaus, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/manaus.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-marechal-deodoro",
+      "title": "Marechal Deodoro — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Marechal Deodoro, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/marechal-deodoro.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-marica",
+      "title": "Maricá — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Maricá, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/marica.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-massaranduba",
+      "title": "Massaranduba — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Massaranduba, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/massaranduba.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-mesquita",
+      "title": "Mesquita — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Mesquita, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/mesquita.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-mirassol",
+      "title": "Mirassol — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Mirassol, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/mirassol.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-natal",
+      "title": "Natal — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Natal, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/natal.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-navegantes",
+      "title": "Navegantes — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Navegantes, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/navegantes.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-niteroi",
+      "title": "Niterói — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Niterói, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/niteroi.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-nova-iguacu",
+      "title": "Nova Iguaçu — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Nova Iguaçu, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/nova-iguacu.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-nova-santa-rita",
+      "title": "Nova Santa Rita — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Nova Santa Rita, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/nova-santa-rita.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-novo-hamburgo",
+      "title": "Novo Hamburgo — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Novo Hamburgo, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/novo-hamburgo.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-palhoca",
+      "title": "Palhoça — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Palhoça, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/palhoca.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-palmas",
+      "title": "Palmas — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Palmas, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/palmas.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-parnamirim",
+      "title": "Parnamirim — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Parnamirim, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/parnamirim.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-penha",
+      "title": "Penha — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Penha, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/penha.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-piracicaba",
+      "title": "Piracicaba — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Piracicaba, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/piracicaba.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-pomerode",
+      "title": "Pomerode — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Pomerode, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/pomerode.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-ponta-grossa",
+      "title": "Ponta Grossa — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Ponta Grossa, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/ponta-grossa.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-porto-alegre",
+      "title": "Porto Alegre — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Porto Alegre, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/porto-alegre.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-porto-belo",
+      "title": "Porto Belo — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Porto Belo, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/porto-belo.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-porto-velho",
+      "title": "Porto Velho — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Porto Velho, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/porto-velho.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-recife",
+      "title": "Recife — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Recife, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/recife.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-rio-branco",
+      "title": "Rio Branco — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Rio Branco, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/rio-branco.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-rio-de-janeiro",
+      "title": "Rio de Janeiro — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Rio de Janeiro, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/rio-de-janeiro.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-salvador",
+      "title": "Salvador — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Salvador, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/salvador.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-santo-andre",
+      "title": "Santo André — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Santo André, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/santo-andre.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-santos",
+      "title": "Santos — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Santos, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/santos.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-sao-bento-do-sul",
+      "title": "São Bento do Sul — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em São Bento do Sul, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/sao-bento-do-sul.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-sao-bernardo-do-campo",
+      "title": "São Bernardo do Campo — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em São Bernardo do Campo, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/sao-bernardo-do-campo.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-sao-caetano-do-sul",
+      "title": "São Caetano do Sul — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em São Caetano do Sul, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/sao-caetano-do-sul.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-sao-francisco-do-sul",
+      "title": "São Francisco do Sul — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em São Francisco do Sul, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/sao-francisco-do-sul.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-sao-goncalo",
+      "title": "São Gonçalo — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em São Gonçalo, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/sao-goncalo.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-sao-jose-do-rio-preto",
+      "title": "São José do Rio Preto — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em São José do Rio Preto, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/sao-jose-do-rio-preto.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-sao-jose-dos-campos",
+      "title": "São José dos Campos — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em São José dos Campos, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/sao-jose-dos-campos.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-sao-jose",
+      "title": "São José — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em São José, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/sao-jose.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-sao-luis",
+      "title": "São Luís — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em São Luís, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/sao-luis.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-sao-paulo",
+      "title": "São Paulo — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em São Paulo, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/sao-paulo.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-schroeder",
+      "title": "Schroeder — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Schroeder, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/schroeder.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-senador-canedo",
+      "title": "Senador Canedo — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Senador Canedo, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/senador-canedo.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-serra",
+      "title": "Serra — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Serra, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/serra.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-teresina",
+      "title": "Teresina — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Teresina, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/teresina.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-timon",
+      "title": "Timon — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Timon, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/timon.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-ubatuba",
+      "title": "Ubatuba — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Ubatuba, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/ubatuba.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-uberaba",
+      "title": "Uberaba — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Uberaba, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/uberaba.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-varzea-grande",
+      "title": "Várzea Grande — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Várzea Grande, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/varzea-grande.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-viamao",
+      "title": "Viamão — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Viamão, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/viamao.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-vila-velha",
+      "title": "Vila Velha — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Vila Velha, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/vila-velha.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediaType": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": "ferramentas/schemas/esquema-mensal.json"
+    },
+    {
+      "name": "mensal-2026-12-vitoria",
+      "title": "Vitória — edição dezembro/2026",
+      "description": "Medianas de preço pedido por m² por bairro em Vitória, edição dezembro/2026.",
+      "path": "dados/mensal/2026-12/vitoria.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediaType": "text/csv",

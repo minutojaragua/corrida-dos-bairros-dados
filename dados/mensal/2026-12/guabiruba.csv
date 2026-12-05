@@ -1,0 +1,23 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Guabiruba,Aimoré,casa,venda,5588.7,4992.9,6066.1,28,,dezembro/2026
+Guabiruba,Aymoré,casa,venda,5500.0,4827.6,5625.0,9,,dezembro/2026
+Guabiruba,Centro,casa,venda,6097.9,4881.9,7023.9,92,,dezembro/2026
+Guabiruba,Guabiruba,casa,venda,6844.0,6319.2,7354.5,6,,dezembro/2026
+Guabiruba,Guabiruba Sul,casa,venda,6031.0,5397.7,6871.9,76,,dezembro/2026
+Guabiruba,Imigrantes,casa,venda,5830.8,3750.0,6909.1,17,,dezembro/2026
+Guabiruba,Lageado Baixo,casa,venda,5349.0,4537.0,6014.8,38,,dezembro/2026
+Guabiruba,Pomerânia,casa,venda,5782.7,4729.1,6679.4,13,,dezembro/2026
+Guabiruba,São Pedro,casa,venda,5882.4,4191.1,7035.3,27,,dezembro/2026
+Guabiruba,Centro,apartamento,venda,6842.1,5792.8,7813.9,21,,dezembro/2026
+Guabiruba,Aimoré,terreno,venda,535.0,471.9,690.8,29,,dezembro/2026
+Guabiruba,Aymoré,terreno,venda,550.1,427.1,636.0,23,,dezembro/2026
+Guabiruba,Centro,terreno,venda,736.3,536.4,888.3,93,,dezembro/2026
+Guabiruba,Guabiruba Sul,terreno,venda,787.8,486.1,913.2,41,,dezembro/2026
+Guabiruba,Imigrantes,terreno,venda,537.6,420.5,695.3,22,,dezembro/2026
+Guabiruba,Lageado Alto,terreno,venda,100.0,99.9,166.7,5,,dezembro/2026
+Guabiruba,Lageado Baixo,terreno,venda,449.2,373.5,563.6,13,,dezembro/2026
+Guabiruba,Planície Alta,terreno,venda,98.0,72.7,304.1,13,,dezembro/2026
+Guabiruba,Pomerânia,terreno,venda,513.9,288.7,582.8,9,,dezembro/2026
+Guabiruba,São Pedro,terreno,venda,623.4,358.3,804.8,35,,dezembro/2026
+Guabiruba,Centro,sala,aluguel,37.8,24.9,38.6,7,,dezembro/2026
+Guabiruba,Guabiruba Sul,galpao,aluguel,14.5,11.1,16.5,6,,dezembro/2026

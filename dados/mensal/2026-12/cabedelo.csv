@@ -1,0 +1,44 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Cabedelo,Amazônia Park,apartamento,venda,8326.2,7659.6,10810.8,5,,dezembro/2026
+Cabedelo,Areia Dourada,apartamento,venda,13591.7,11091.4,16692.7,54,,dezembro/2026
+Cabedelo,Camboinha,apartamento,venda,10530.3,8326.2,13000.0,233,,dezembro/2026
+Cabedelo,Camboinha III,apartamento,venda,8040.5,5921.1,8981.8,5,,dezembro/2026
+Cabedelo,Formosa,apartamento,venda,13630.9,10190.6,17112.2,86,,dezembro/2026
+Cabedelo,Intermares,apartamento,venda,9517.5,7272.8,12896.4,496,8.56,dezembro/2026
+Cabedelo,Intermares,apartamento,aluguel,67.9,47.2,88.8,40,8.56,dezembro/2026
+Cabedelo,Jardim Atlantica,apartamento,venda,10381.8,9732.9,11809.2,7,,dezembro/2026
+Cabedelo,Jardim Brasília,apartamento,venda,14122.7,9589.7,17082.5,12,,dezembro/2026
+Cabedelo,Jardim Camboinha,apartamento,venda,4456.5,4145.4,9132.7,11,,dezembro/2026
+Cabedelo,Jardim Jerico,apartamento,venda,7697.6,6750.9,8643.7,6,,dezembro/2026
+Cabedelo,Loteamento Bela Vista,apartamento,venda,8941.5,7797.5,9491.3,16,,dezembro/2026
+Cabedelo,Loteamento Leonor,apartamento,venda,9071.8,6481.4,10231.7,5,,dezembro/2026
+Cabedelo,Monte Castelo,apartamento,venda,11950.4,9607.5,14762.0,17,,dezembro/2026
+Cabedelo,P. Areia Dourada,apartamento,venda,13259.3,11837.0,15442.6,8,,dezembro/2026
+Cabedelo,Poço,apartamento,venda,9918.8,7253.2,12300.5,152,,dezembro/2026
+Cabedelo,Ponta de Campina,apartamento,venda,12764.5,8826.0,16903.4,240,5.05,dezembro/2026
+Cabedelo,Ponta de Campina,apartamento,aluguel,53.7,49.9,82.7,16,5.05,dezembro/2026
+Cabedelo,Ponta de Matos,apartamento,venda,12875.1,8908.9,16815.2,67,,dezembro/2026
+Cabedelo,Praia do Poço,apartamento,venda,9013.8,7881.4,19409.8,10,,dezembro/2026
+Cabedelo,Praia Formosa,apartamento,venda,15019.5,12404.3,17801.3,67,,dezembro/2026
+Cabedelo,Santa Catarina,apartamento,venda,10836.2,9166.7,13657.8,9,,dezembro/2026
+Cabedelo,Vila Sao Joao,apartamento,venda,11058.2,9607.5,14440.4,29,,dezembro/2026
+Cabedelo,Amazônia Park,casa,venda,8672.8,6968.8,10180.4,22,7.78,dezembro/2026
+Cabedelo,Amazônia Park,casa,aluguel,56.2,50.4,61.6,7,7.78,dezembro/2026
+Cabedelo,Camboinha,casa,venda,7741.9,4362.4,10714.3,21,2.9,dezembro/2026
+Cabedelo,Camboinha,casa,aluguel,18.7,11.5,43.0,8,2.9,dezembro/2026
+Cabedelo,Intermares,casa,venda,7814.8,6322.9,9720.0,78,6.14,dezembro/2026
+Cabedelo,Intermares,casa,aluguel,40.0,35.7,47.3,5,6.14,dezembro/2026
+Cabedelo,Jacaré,casa,venda,10000.0,7664.4,11870.4,15,,dezembro/2026
+Cabedelo,Loteamento Bela Vista,casa,venda,8587.7,8192.1,9039.5,5,,dezembro/2026
+Cabedelo,Poço,casa,venda,6250.0,4531.2,9629.6,17,,dezembro/2026
+Cabedelo,Ponta de Campina,casa,venda,9725.7,6738.5,11423.9,22,,dezembro/2026
+Cabedelo,Portal do Poço,casa,venda,7445.4,5897.6,8082.8,10,,dezembro/2026
+Cabedelo,Amazônia Park,terreno,venda,2037.0,1687.2,2151.8,7,,dezembro/2026
+Cabedelo,Intermares,terreno,venda,2340.0,1842.9,2650.5,22,,dezembro/2026
+Cabedelo,Jacaré,terreno,venda,2851.6,2785.0,3108.4,5,,dezembro/2026
+Cabedelo,Morada Nova,terreno,venda,2398.8,2087.1,2683.8,8,,dezembro/2026
+Cabedelo,Poço,terreno,venda,3570.1,2646.4,3603.6,6,,dezembro/2026
+Cabedelo,Ponta de Campina,terreno,venda,3589.5,3552.3,3821.6,11,,dezembro/2026
+Cabedelo,Portal do Poço,terreno,venda,3744.4,2939.7,3873.5,12,,dezembro/2026
+Cabedelo,Intermares,galpao,aluguel,28.6,25.0,33.3,5,,dezembro/2026
+Cabedelo,Renascer,galpao,aluguel,16.5,16.3,17.7,6,,dezembro/2026

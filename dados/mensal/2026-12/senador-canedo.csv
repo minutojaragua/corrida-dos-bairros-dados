@@ -1,0 +1,51 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Senador Canedo,Alvorada,casa,venda,4565.2,4416.7,6081.9,5,,dezembro/2026
+Senador Canedo,Das Indústrias,casa,venda,4670.3,4279.4,13510.4,11,,dezembro/2026
+Senador Canedo,Estância Vargem Bonita,casa,venda,6862.7,6397.8,7042.3,5,,dezembro/2026
+Senador Canedo,Jardim Veneza,casa,venda,6851.9,6529.1,7548.1,8,,dezembro/2026
+Senador Canedo,Jardins Barcelona,casa,venda,7812.5,6955.4,8124.6,19,,dezembro/2026
+Senador Canedo,Jardins Berlim,casa,venda,5578.4,3046.4,8606.7,7,,dezembro/2026
+Senador Canedo,Jardins Bolonha,casa,venda,7712.4,6917.2,8455.5,39,,dezembro/2026
+Senador Canedo,Jardins Capri,casa,venda,7757.1,6976.6,8127.8,28,,dezembro/2026
+Senador Canedo,Jardins Nápoles,casa,venda,8077.9,5756.3,8903.1,14,,dezembro/2026
+Senador Canedo,Jardins Parma,casa,venda,7495.8,6719.7,8022.8,11,,dezembro/2026
+Senador Canedo,Jardins Porto,casa,venda,7750.6,6722.5,8416.1,10,,dezembro/2026
+Senador Canedo,Residencial Anuar Auad,casa,venda,4000.0,3389.5,4557.2,7,,dezembro/2026
+Senador Canedo,Residencial Boa Vista,casa,venda,3545.5,3177.9,3681.8,11,,dezembro/2026
+Senador Canedo,Residencial Boa Vista II,casa,venda,3727.3,3636.4,4040.4,9,,dezembro/2026
+Senador Canedo,Residencial Buriti,casa,venda,3239.0,3036.6,3425.0,8,,dezembro/2026
+Senador Canedo,Residencial Condomínio Jardim Veneza,casa,venda,6212.1,3956.2,6549.8,12,,dezembro/2026
+Senador Canedo,Residencial Flor do Ipê I,casa,venda,3636.4,3508.4,3636.4,5,,dezembro/2026
+Senador Canedo,Residencial Jardim Canedo,casa,venda,4166.7,3416.7,4782.6,13,,dezembro/2026
+Senador Canedo,Residencial Jardim Canedo III,casa,venda,3425.7,3355.7,3589.2,6,,dezembro/2026
+Senador Canedo,Residencial Marília,casa,venda,5800.0,4731.8,7614.2,13,,dezembro/2026
+Senador Canedo,Residencial Morada do Bosque,casa,venda,5357.1,4062.5,8355.7,11,,dezembro/2026
+Senador Canedo,Residencial Paraíso,casa,venda,3496.2,3364.1,3800.3,8,,dezembro/2026
+Senador Canedo,Residencial Parque das Flores,casa,venda,3703.7,3038.5,3900.0,5,,dezembro/2026
+Senador Canedo,Residencial Parque dos Buritis,casa,venda,3928.6,3674.3,4255.4,7,,dezembro/2026
+Senador Canedo,Residencial Prado,casa,venda,4056.5,3625.3,4390.9,8,,dezembro/2026
+Senador Canedo,Residencial Ravena,casa,venda,3703.7,3232.1,3900.0,17,,dezembro/2026
+Senador Canedo,Residencial Santa Edwiges,casa,venda,4166.7,3765.0,4346.6,10,,dezembro/2026
+Senador Canedo,São Francisco II,casa,venda,3772.2,2761.0,4105.0,8,,dezembro/2026
+Senador Canedo,Setor Monte Azul,casa,venda,3725.5,3190.0,3741.5,5,,dezembro/2026
+Senador Canedo,Sítios Vale das Brisas,casa,venda,3519.9,3195.1,3573.6,6,,dezembro/2026
+Senador Canedo,Terrabela Cerrado II,casa,venda,3386.3,2453.3,3714.3,8,,dezembro/2026
+Senador Canedo,Terras Alpha 2,casa,venda,7220.0,6661.5,7505.0,6,,dezembro/2026
+Senador Canedo,Terras Alpha Residencial 1,casa,venda,6245.0,5555.6,6741.6,9,,dezembro/2026
+Senador Canedo,Terras Alpha Residencial 2,casa,venda,6275.3,5689.2,6857.3,10,,dezembro/2026
+Senador Canedo,Vila São Sebastião,casa,venda,4000.0,3636.4,4017.9,5,,dezembro/2026
+Senador Canedo,Estância Vargem Bonita,terreno,venda,591.0,409.3,796.5,7,,dezembro/2026
+Senador Canedo,Jardins Barcelona,terreno,venda,987.7,922.0,1058.2,11,,dezembro/2026
+Senador Canedo,Jardins Bolonha,terreno,venda,972.2,874.7,1053.3,10,,dezembro/2026
+Senador Canedo,Jardins Capri,terreno,venda,1018.9,959.6,1094.0,14,,dezembro/2026
+Senador Canedo,Jardins Nápoles,terreno,venda,879.6,871.7,972.2,11,,dezembro/2026
+Senador Canedo,Jardins Parma,terreno,venda,927.0,868.7,985.9,25,,dezembro/2026
+Senador Canedo,Jardins Porto,terreno,venda,1010.9,905.2,1096.6,18,,dezembro/2026
+Senador Canedo,Jardins Turim,terreno,venda,1399.3,1245.7,1478.9,8,,dezembro/2026
+Senador Canedo,Parque Alvorada,terreno,venda,511.3,429.4,535.3,5,,dezembro/2026
+Senador Canedo,Solaris Laguna,terreno,venda,1072.7,993.4,1139.2,9,,dezembro/2026
+Senador Canedo,Terras Alpha 1,terreno,venda,583.3,541.7,666.7,7,,dezembro/2026
+Senador Canedo,Terras Alpha 2,terreno,venda,623.0,521.1,690.0,19,,dezembro/2026
+Senador Canedo,Terras Alpha Residencial 1,terreno,venda,638.9,532.6,694.4,9,,dezembro/2026
+Senador Canedo,Terras Alpha Residencial 2,terreno,venda,578.8,546.4,649.4,17,,dezembro/2026
+Senador Canedo,Vinhas Flamboyant,terreno,venda,1482.9,1395.7,1541.4,10,,dezembro/2026

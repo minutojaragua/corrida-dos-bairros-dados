@@ -1,0 +1,82 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Viamão,Águas Claras,casa,venda,2494.1,1964.3,3125.0,73,,dezembro/2026
+Viamão,Augusta,casa,venda,2016.1,1011.7,2353.8,22,,dezembro/2026
+Viamão,Buena Vista,casa,venda,6772.7,6004.3,7028.3,9,,dezembro/2026
+Viamão,Caminho do Meio,casa,venda,4500.0,2133.3,5048.5,5,,dezembro/2026
+Viamão,Cantegril II,casa,venda,3286.9,2788.2,3683.9,6,,dezembro/2026
+Viamão,Cecília,casa,venda,2888.7,1960.8,3500.0,41,,dezembro/2026
+Viamão,Centro,casa,venda,3601.3,2511.0,5314.6,182,7.03,dezembro/2026
+Viamão,Centro,casa,aluguel,21.1,20.0,32.8,10,7.03,dezembro/2026
+Viamão,Cocão,casa,venda,4844.7,3333.3,6376.0,39,,dezembro/2026
+Viamão,Condado de Castella,casa,venda,2999.7,1909.7,4672.8,12,,dezembro/2026
+Viamão,Dom Feliciano,casa,venda,2766.7,2337.5,3133.7,6,,dezembro/2026
+Viamão,Elsa,casa,venda,3125.8,2500.0,4026.3,34,,dezembro/2026
+Viamão,Esmeralda,casa,venda,2475.9,1704.3,3813.1,28,,dezembro/2026
+Viamão,Estalagem,casa,venda,2958.3,2108.3,4006.6,16,,dezembro/2026
+Viamão,Fiuza,casa,venda,2809.1,1948.6,4236.8,63,,dezembro/2026
+Viamão,Florescente,casa,venda,2500.0,1475.0,3500.0,17,,dezembro/2026
+Viamão,Itapuã,casa,venda,1920.0,1375.0,3000.0,49,,dezembro/2026
+Viamão,Jardim do Cocão,casa,venda,2044.3,1617.1,2155.0,6,,dezembro/2026
+Viamão,Jardim Fiúza,casa,venda,3000.0,2156.2,3479.2,15,,dezembro/2026
+Viamão,Jardim Itapema,casa,venda,3373.0,2962.5,4156.0,10,,dezembro/2026
+Viamão,Jardim Krahe,casa,venda,2806.6,1940.0,4127.0,102,,dezembro/2026
+Viamão,Jardim Universitário,casa,venda,1971.8,1321.4,2818.2,5,,dezembro/2026
+Viamão,Jardim Viamar,casa,venda,2603.8,1800.7,3268.0,18,,dezembro/2026
+Viamão,Jari,casa,venda,2725.0,2231.1,3145.5,7,,dezembro/2026
+Viamão,Krahe,casa,venda,3794.2,2643.3,6007.6,96,,dezembro/2026
+Viamão,Lomba Tarumã,casa,venda,1727.9,1337.2,3437.5,6,,dezembro/2026
+Viamão,Loteamento Vivare,casa,venda,6486.8,6432.0,7872.5,6,,dezembro/2026
+Viamão,Martinica,casa,venda,2500.0,1536.7,3000.0,19,,dezembro/2026
+Viamão,Morro Grande,casa,venda,1780.2,1513.2,2604.2,12,,dezembro/2026
+Viamão,Nossa Senhora Aparecida,casa,venda,1638.9,1048.8,2224.3,7,,dezembro/2026
+Viamão,Parque Índio Jari,casa,venda,1743.4,1485.7,2041.7,12,,dezembro/2026
+Viamão,Parque São Cristóvão,casa,venda,2190.9,2133.3,2843.1,5,,dezembro/2026
+Viamão,Passo do Vigário,casa,venda,2568.0,2126.3,3256.7,30,,dezembro/2026
+Viamão,Planalto,casa,venda,3068.6,2717.5,3332.1,8,,dezembro/2026
+Viamão,Querência,casa,venda,3783.8,2836.9,5082.2,75,,dezembro/2026
+Viamão,Santa Cecília,casa,venda,2400.0,1808.9,3365.4,53,,dezembro/2026
+Viamão,Santa Isabel,casa,venda,2579.6,1787.9,3573.0,110,,dezembro/2026
+Viamão,Santo Onofre,casa,venda,2177.8,1578.2,3307.2,47,,dezembro/2026
+Viamão,São Lucas,casa,venda,3538.5,2428.6,4745.8,157,,dezembro/2026
+Viamão,São Tomé,casa,venda,2500.0,1777.8,3571.4,57,,dezembro/2026
+Viamão,Sitio São José,casa,venda,2371.5,1813.6,3181.0,32,,dezembro/2026
+Viamão,Tarumã,casa,venda,3349.6,2319.7,4456.7,242,,dezembro/2026
+Viamão,Viamópolis,casa,venda,2927.0,2092.5,4232.3,72,,dezembro/2026
+Viamão,Vila Augusta,casa,venda,4995.8,3062.5,6076.8,40,,dezembro/2026
+Viamão,Vila Elsa,casa,venda,2428.6,1692.3,3711.4,89,,dezembro/2026
+Viamão,Cecília,apartamento,venda,4371.2,4004.0,4805.0,20,,dezembro/2026
+Viamão,Centro,apartamento,venda,5187.5,4264.3,6348.7,79,7.84,dezembro/2026
+Viamão,Centro,apartamento,aluguel,33.9,26.0,39.3,9,7.84,dezembro/2026
+Viamão,Fiuza,apartamento,venda,3978.3,3579.8,4192.9,11,,dezembro/2026
+Viamão,Jardim Krahe,apartamento,venda,4810.9,4011.1,5189.4,8,,dezembro/2026
+Viamão,Querência,apartamento,venda,4213.1,3712.9,4772.9,14,,dezembro/2026
+Viamão,Santa Cecília,apartamento,venda,4371.5,3620.1,5043.8,24,,dezembro/2026
+Viamão,Santa Isabel,apartamento,venda,4173.1,3902.8,4496.4,12,,dezembro/2026
+Viamão,Sitio São José,apartamento,venda,4842.9,4116.8,5541.7,19,,dezembro/2026
+Viamão,Tarumã,apartamento,venda,4858.0,3880.8,5157.7,11,,dezembro/2026
+Viamão,Águas Claras,terreno,venda,126.6,86.4,207.0,157,,dezembro/2026
+Viamão,Augusta,terreno,venda,623.0,585.2,710.0,6,,dezembro/2026
+Viamão,Cecília,terreno,venda,565.9,485.4,710.0,6,,dezembro/2026
+Viamão,Centro,terreno,venda,600.0,442.2,816.6,61,,dezembro/2026
+Viamão,Cocão,terreno,venda,617.3,577.3,694.3,13,,dezembro/2026
+Viamão,Fiuza,terreno,venda,140.0,118.5,235.7,15,,dezembro/2026
+Viamão,Itapuã,terreno,venda,102.9,55.5,226.5,31,,dezembro/2026
+Viamão,Jardim Krahe,terreno,venda,325.0,204.9,515.1,23,,dezembro/2026
+Viamão,Krahe,terreno,venda,884.6,674.8,1111.5,15,,dezembro/2026
+Viamão,Mendanha,terreno,venda,593.9,441.2,649.4,5,,dezembro/2026
+Viamão,Morro Grande,terreno,venda,133.3,69.0,194.4,5,,dezembro/2026
+Viamão,Passo do Vigário,terreno,venda,316.7,178.8,692.0,12,,dezembro/2026
+Viamão,Querência,terreno,venda,578.7,449.1,685.5,15,,dezembro/2026
+Viamão,Santa Cecília,terreno,venda,343.8,223.4,435.4,11,,dezembro/2026
+Viamão,Santa Isabel,terreno,venda,326.5,235.0,683.7,37,,dezembro/2026
+Viamão,Santo Onofre,terreno,venda,360.0,206.0,836.1,15,,dezembro/2026
+Viamão,São Lucas,terreno,venda,481.2,295.0,764.0,51,,dezembro/2026
+Viamão,São Tomé,terreno,venda,220.0,130.5,403.0,10,,dezembro/2026
+Viamão,Sitio São José,terreno,venda,134.0,85.6,306.0,16,,dezembro/2026
+Viamão,Tarumã,terreno,venda,406.1,205.4,563.1,83,,dezembro/2026
+Viamão,Viamópolis,terreno,venda,346.7,150.7,536.1,16,,dezembro/2026
+Viamão,Vila Augusta,terreno,venda,760.0,621.1,840.3,20,,dezembro/2026
+Viamão,Vila Elsa,terreno,venda,266.7,206.4,336.0,17,,dezembro/2026
+Viamão,Centro,sala,venda,6953.9,4437.5,8351.2,8,6.99,dezembro/2026
+Viamão,Centro,sala,aluguel,40.5,27.8,67.4,14,6.99,dezembro/2026
+Viamão,Viamópolis,sala,aluguel,60.0,44.4,80.3,7,,dezembro/2026

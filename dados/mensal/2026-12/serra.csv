@@ -1,0 +1,66 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Serra,Alphaville Jacuhy,casa,venda,9768.2,8873.6,10855.8,44,,dezembro/2026
+Serra,Alterosas,casa,venda,5417.4,3846.2,6361.7,5,,dezembro/2026
+Serra,Balneário de Carapebus,casa,venda,3390.0,1894.6,6770.4,7,,dezembro/2026
+Serra,Bicanga,casa,venda,7592.6,6965.5,10598.3,6,,dezembro/2026
+Serra,Boulevard Lagoa,casa,venda,9712.7,7846.7,11296.9,58,,dezembro/2026
+Serra,Colina de Laranjeiras,casa,venda,7916.7,6796.8,9996.2,31,,dezembro/2026
+Serra,Costa Bela,casa,venda,5314.0,4494.9,6130.3,10,,dezembro/2026
+Serra,Das Laranjeiras,casa,venda,4642.9,3252.4,6400.0,23,,dezembro/2026
+Serra,De Fátima,casa,venda,4642.9,4166.7,5950.0,5,,dezembro/2026
+Serra,Enseada de Jacaraípe,casa,venda,3616.5,2395.8,5777.2,10,,dezembro/2026
+Serra,Estância Monazítica,casa,venda,5391.0,5009.3,6255.7,6,,dezembro/2026
+Serra,Eurico Salles,casa,venda,5429.9,5277.8,5876.8,5,,dezembro/2026
+Serra,Hélio Ferraz,casa,venda,7786.9,5152.9,9045.5,11,,dezembro/2026
+Serra,Jacaraípe,casa,venda,4201.3,2737.8,5687.0,12,,dezembro/2026
+Serra,Jacuhy,casa,venda,9811.3,7979.6,10333.1,55,,dezembro/2026
+Serra,Jardim Atlântico,casa,venda,4174.6,2586.3,5103.7,10,,dezembro/2026
+Serra,Jardim Limoeiro,casa,venda,4769.9,4573.7,4970.4,6,,dezembro/2026
+Serra,Manguinhos,casa,venda,7908.2,6466.6,9598.1,47,,dezembro/2026
+Serra,Morada de Laranjeiras,casa,venda,7887.2,6666.7,9575.0,45,,dezembro/2026
+Serra,Parque Jacaraipe,casa,venda,4538.5,3719.0,5454.6,15,,dezembro/2026
+Serra,Parque Residencial Laranjeiras,casa,venda,5937.5,3875.0,7333.3,29,,dezembro/2026
+Serra,Planície,casa,venda,5777.8,5186.0,5993.3,9,,dezembro/2026
+Serra,Residencial Jacaraípe,casa,venda,5967.7,4666.7,6081.1,5,,dezembro/2026
+Serra,Santa Luzia,casa,venda,7375.0,6999.7,8587.5,6,,dezembro/2026
+Serra,São Francisco,casa,venda,5705.1,4719.4,6453.8,14,,dezembro/2026
+Serra,Serra Centro,casa,venda,6287.8,4351.8,7194.2,6,,dezembro/2026
+Serra,Alphaville Jacuhy,apartamento,venda,10450.0,9900.0,10997.4,12,,dezembro/2026
+Serra,Bicanga,apartamento,venda,6512.4,5669.0,6895.5,15,,dezembro/2026
+Serra,Campinho da Serra II,apartamento,venda,6054.2,5845.0,6172.1,6,,dezembro/2026
+Serra,Cidade Continental-Setor America,apartamento,venda,4090.3,3534.1,4173.8,5,,dezembro/2026
+Serra,Colina de Laranjeiras,apartamento,venda,7709.1,6740.8,8554.1,40,5.95,dezembro/2026
+Serra,Colina de Laranjeiras,apartamento,aluguel,38.2,34.3,43.8,7,5.95,dezembro/2026
+Serra,De Fátima,apartamento,venda,9522.3,7314.0,10744.7,32,,dezembro/2026
+Serra,De Fátima - Serra / Es.,apartamento,venda,10642.5,10627.6,10824.4,5,,dezembro/2026
+Serra,Hélio Ferraz,apartamento,venda,9625.0,8852.6,10452.9,8,,dezembro/2026
+Serra,Jardim Atlântico,apartamento,venda,5217.4,4983.3,5714.3,5,,dezembro/2026
+Serra,Jardim Limoeiro,apartamento,venda,6780.4,5833.3,7641.5,41,,dezembro/2026
+Serra,Manguinhos,apartamento,venda,8584.9,5260.1,11227.1,8,,dezembro/2026
+Serra,Maringá,apartamento,venda,6025.2,5422.2,7666.7,7,,dezembro/2026
+Serra,Morada de Laranjeiras,apartamento,venda,8623.6,7727.7,9757.6,34,,dezembro/2026
+Serra,Parque Residencial Laranjeiras,apartamento,venda,8005.5,6603.0,8625.7,10,,dezembro/2026
+Serra,Planalto de Carapina,apartamento,venda,6976.2,6353.3,7824.5,14,,dezembro/2026
+Serra,Porto Canoa,apartamento,venda,6604.0,5004.4,6925.5,10,,dezembro/2026
+Serra,Praia da Baleia,apartamento,venda,6007.2,5781.4,6340.1,24,,dezembro/2026
+Serra,Santa Luzia,apartamento,venda,8746.2,8163.3,9523.8,9,,dezembro/2026
+Serra,São Diogo II,apartamento,venda,5583.8,5247.5,6204.1,10,,dezembro/2026
+Serra,Valparaíso,apartamento,venda,8082.2,7639.9,8667.5,27,4.57,dezembro/2026
+Serra,Valparaíso,apartamento,aluguel,30.8,28.2,34.2,5,4.57,dezembro/2026
+Serra,Alphaville Jacuhy,terreno,venda,1158.7,1065.7,1235.9,6,,dezembro/2026
+Serra,Boulevard Lagoa,terreno,venda,1781.5,1626.8,1979.4,16,,dezembro/2026
+Serra,Jacuhy,terreno,venda,1240.7,1106.1,1333.3,9,,dezembro/2026
+Serra,Jardim Limoeiro,terreno,venda,946.4,574.2,1373.1,6,,dezembro/2026
+Serra,Manguinhos,terreno,venda,1670.4,1228.4,2029.9,12,,dezembro/2026
+Serra,Morada de Laranjeiras,terreno,venda,1952.9,1905.8,2012.1,6,,dezembro/2026
+Serra,São Francisco,terreno,venda,711.9,607.1,1000.0,5,,dezembro/2026
+Serra,De Fátima,sala,venda,11188.8,10973.1,11523.1,6,,dezembro/2026
+Serra,Eurico Salles,sala,venda,9008.8,8396.5,10983.8,6,,dezembro/2026
+Serra,Morada de Laranjeiras,sala,venda,7704.3,7398.0,8340.7,6,,dezembro/2026
+Serra,Parque Residencial Laranjeiras,sala,venda,7111.1,6129.0,7729.2,7,7.9,dezembro/2026
+Serra,Parque Residencial Laranjeiras,sala,aluguel,46.8,44.6,60.0,6,7.9,dezembro/2026
+Serra,Alterosas,galpao,aluguel,28.4,22.2,32.2,6,,dezembro/2026
+Serra,Civit I,galpao,aluguel,23.0,19.3,24.4,7,,dezembro/2026
+Serra,Civit II,galpao,aluguel,27.0,21.3,28.6,11,,dezembro/2026
+Serra,Jardim Limoeiro,galpao,venda,4761.9,3448.3,5138.9,5,6.07,dezembro/2026
+Serra,Jardim Limoeiro,galpao,aluguel,24.1,20.3,32.2,11,6.07,dezembro/2026

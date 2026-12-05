@@ -1,0 +1,408 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Campo Grande,Aero Rancho,casa,venda,4615.4,1777.8,5555.6,9,,dezembro/2026
+Campo Grande,Água Limpa Park,casa,venda,4750.0,3000.0,5847.5,57,,dezembro/2026
+Campo Grande,Alphaville,casa,venda,10000.0,8607.4,11730.7,15,,dezembro/2026
+Campo Grande,Alphaville 2,casa,venda,11360.3,10913.6,12141.7,10,,dezembro/2026
+Campo Grande,Alphaville 4,casa,venda,11358.8,11034.1,11895.3,6,,dezembro/2026
+Campo Grande,Alphaville Campo Grande 3,casa,venda,11622.3,10610.5,12317.9,7,,dezembro/2026
+Campo Grande,Alphaville Campo Grande 4,casa,venda,11598.7,11387.5,12091.5,9,,dezembro/2026
+Campo Grande,Alphaville II,casa,venda,12371.1,11612.9,13170.1,5,,dezembro/2026
+Campo Grande,Altos do Panamá,casa,venda,6115.9,5888.9,6666.7,5,,dezembro/2026
+Campo Grande,Alves Pereira,casa,venda,2950.0,2350.0,4708.3,6,,dezembro/2026
+Campo Grande,Amambaí,casa,venda,3712.1,3015.2,4923.6,26,6.85,dezembro/2026
+Campo Grande,Amambaí,casa,aluguel,21.2,10.7,28.7,7,6.85,dezembro/2026
+Campo Grande,Arnaldo Estevão Figueiredo,casa,venda,3385.7,3056.0,3611.5,6,,dezembro/2026
+Campo Grande,Bairro Seminário,casa,venda,3398.7,2659.7,5063.8,36,,dezembro/2026
+Campo Grande,Bela Laguna,casa,venda,3786.6,3610.7,3813.3,5,,dezembro/2026
+Campo Grande,Bom Retiro,casa,venda,2650.0,2552.0,3301.0,9,,dezembro/2026
+Campo Grande,Bosque de Avilan,casa,venda,2815.0,2014.9,3279.9,6,,dezembro/2026
+Campo Grande,Cabreúva,casa,venda,3551.9,2444.4,5072.5,21,,dezembro/2026
+Campo Grande,Caiçara,casa,venda,3004.1,2631.2,3539.7,22,,dezembro/2026
+Campo Grande,Carandá Bosque,casa,venda,6188.9,4680.7,7822.4,107,4.46,dezembro/2026
+Campo Grande,Carandá Bosque,casa,aluguel,23.0,20.3,28.9,12,4.46,dezembro/2026
+Campo Grande,Centro,casa,venda,5165.3,3509.1,7085.8,39,5.2,dezembro/2026
+Campo Grande,Centro,casa,aluguel,22.4,16.1,27.7,19,5.2,dezembro/2026
+Campo Grande,Chácara Cachoeira,casa,venda,7248.3,5324.2,9058.4,60,6.56,dezembro/2026
+Campo Grande,Chácara Cachoeira,casa,aluguel,39.6,32.7,44.0,13,6.56,dezembro/2026
+Campo Grande,Cidade Jardim,casa,venda,6666.7,5535.3,7748.8,23,,dezembro/2026
+Campo Grande,Conjunto Aero Rancho,casa,venda,2294.3,2017.0,3626.7,26,,dezembro/2026
+Campo Grande,Conjunto Habitacional Estrela d'Alva I,casa,venda,4216.9,2730.6,4570.2,7,,dezembro/2026
+Campo Grande,Conjunto José Abrão,casa,venda,2496.1,2371.1,3129.4,6,,dezembro/2026
+Campo Grande,Conjunto Parati II,casa,venda,2240.0,2083.3,3190.5,5,,dezembro/2026
+Campo Grande,Conjunto Residencial Estrela do Sul,casa,venda,2250.0,2115.4,2635.3,9,,dezembro/2026
+Campo Grande,Conjunto Residencial Octavio Pécora,casa,venda,2400.0,1850.0,3833.3,9,,dezembro/2026
+Campo Grande,Conjunto Residencial Recanto dos Rouxinóis,casa,venda,2675.0,2265.4,4046.2,14,,dezembro/2026
+Campo Grande,Conjunto União II,casa,venda,2393.1,2166.7,2852.2,6,,dezembro/2026
+Campo Grande,Coophafé,casa,venda,4023.7,3399.0,7066.9,7,,dezembro/2026
+Campo Grande,Coopharádio,casa,venda,4845.4,3150.0,5148.1,5,,dezembro/2026
+Campo Grande,Coophasul,casa,venda,2831.3,2443.1,3199.4,8,,dezembro/2026
+Campo Grande,Coophatrabalho,casa,venda,2266.7,1697.4,3876.1,18,,dezembro/2026
+Campo Grande,Coophavila II,casa,venda,3000.0,1943.2,5075.5,15,,dezembro/2026
+Campo Grande,Coronel Antonino,casa,venda,4246.3,2641.4,5045.5,47,,dezembro/2026
+Campo Grande,Figueiras do Parque,casa,venda,4442.6,4100.0,4607.2,6,,dezembro/2026
+Campo Grande,Guanandi,casa,venda,4384.6,2469.5,5294.6,25,,dezembro/2026
+Campo Grande,Guanandi II,casa,venda,3164.2,2154.0,4381.2,16,,dezembro/2026
+Campo Grande,Itanhangá Park,casa,venda,6651.9,5153.8,7439.2,9,,dezembro/2026
+Campo Grande,Jardim Aero Rancho,casa,venda,3237.4,2269.5,4409.3,51,,dezembro/2026
+Campo Grande,Jardim Aeroporto,casa,venda,3714.3,2466.7,4391.0,15,,dezembro/2026
+Campo Grande,Jardim Alto São Francisco,casa,venda,3560.0,2939.8,4757.0,15,,dezembro/2026
+Campo Grande,Jardim Anache,casa,venda,3183.3,2270.1,4413.8,30,,dezembro/2026
+Campo Grande,Jardim Antáres,casa,venda,3771.9,2550.0,3859.6,5,,dezembro/2026
+Campo Grande,Jardim Autonomista,casa,venda,5705.8,4558.8,6787.3,32,,dezembro/2026
+Campo Grande,Jardim Auxiliadora,casa,venda,5514.7,3816.7,6154.2,11,,dezembro/2026
+Campo Grande,Jardim Batistão,casa,venda,2909.7,2262.9,4245.3,8,,dezembro/2026
+Campo Grande,Jardim Bela Vista,casa,venda,5354.2,4718.4,7505.0,18,,dezembro/2026
+Campo Grande,Jardim Campo Alto,casa,venda,2644.8,2469.7,3370.6,8,,dezembro/2026
+Campo Grande,Jardim Campo Belo,casa,venda,2111.1,1935.5,2500.0,5,,dezembro/2026
+Campo Grande,Jardim Canguru,casa,venda,2196.5,1354.2,3164.2,8,,dezembro/2026
+Campo Grande,Jardim Carioca,casa,venda,3498.3,2168.7,3806.0,5,,dezembro/2026
+Campo Grande,Jardim Centenário,casa,venda,3055.6,2272.3,3995.7,15,,dezembro/2026
+Campo Grande,Jardim Centro Oeste,casa,venda,2162.2,1444.4,3356.0,11,,dezembro/2026
+Campo Grande,Jardim Colibrí,casa,venda,2500.0,1865.1,3121.4,15,,dezembro/2026
+Campo Grande,Jardim Colúmbia,casa,venda,2812.5,1500.0,4082.5,39,,dezembro/2026
+Campo Grande,Jardim das Cerejeiras,casa,venda,2650.0,2302.4,4260.5,14,,dezembro/2026
+Campo Grande,Jardim das Nações,casa,venda,4392.4,3067.5,5452.1,32,,dezembro/2026
+Campo Grande,Jardim das Virtudes,casa,venda,2900.0,2245.8,3211.1,7,,dezembro/2026
+Campo Grande,Jardim do Zé Pereira,casa,venda,2000.0,1900.0,2480.6,5,,dezembro/2026
+Campo Grande,Jardim dos Estados,casa,venda,7142.9,4125.0,9562.8,25,,dezembro/2026
+Campo Grande,Jardim Imá,casa,venda,2583.3,2394.6,4166.7,9,,dezembro/2026
+Campo Grande,Jardim Inápolis,casa,venda,2800.6,2391.3,4782.6,5,,dezembro/2026
+Campo Grande,Jardim Itália,casa,venda,1958.3,1388.9,3508.8,9,,dezembro/2026
+Campo Grande,Jardim Itamaracá,casa,venda,3162.3,2273.3,4515.0,50,,dezembro/2026
+Campo Grande,Jardim Itatiaia,casa,venda,3333.3,2601.9,4818.2,31,,dezembro/2026
+Campo Grande,Jardim Jacy,casa,venda,4384.4,2793.6,5649.6,16,,dezembro/2026
+Campo Grande,Jardim Jatobá,casa,venda,4669.8,3444.4,5427.4,7,,dezembro/2026
+Campo Grande,Jardim Jerusalem,casa,venda,2549.0,1592.0,2845.0,5,,dezembro/2026
+Campo Grande,Jardim Jockey Club,casa,venda,2891.6,2369.7,2999.6,5,,dezembro/2026
+Campo Grande,Jardim Jóquei Club,casa,venda,3208.8,2360.0,4733.0,14,,dezembro/2026
+Campo Grande,Jardim Leblon,casa,venda,4024.3,2777.8,4902.0,25,,dezembro/2026
+Campo Grande,Jardim Los Angeles,casa,venda,2031.8,1710.9,3475.3,32,,dezembro/2026
+Campo Grande,Jardim Mansur,casa,venda,5138.9,4000.0,5711.3,19,,dezembro/2026
+Campo Grande,Jardim Moema,casa,venda,4090.9,2600.0,5172.4,9,,dezembro/2026
+Campo Grande,Jardim Monte Alegre,casa,venda,3076.9,2332.8,4061.1,7,,dezembro/2026
+Campo Grande,Jardim Monte Líbano,casa,venda,4150.7,3587.2,5709.3,24,,dezembro/2026
+Campo Grande,Jardim Montevidéu,casa,venda,5434.8,3180.3,9042.4,83,,dezembro/2026
+Campo Grande,Jardim Monumento,casa,venda,3792.3,2263.9,4286.6,16,,dezembro/2026
+Campo Grande,Jardim Morenão,casa,venda,2500.0,2333.3,3602.1,13,,dezembro/2026
+Campo Grande,Jardim Nashiville,casa,venda,2500.0,2359.3,2615.5,6,,dezembro/2026
+Campo Grande,Jardim Nashville,casa,venda,2345.7,2080.0,2600.0,5,,dezembro/2026
+Campo Grande,Jardim Nhanhá,casa,venda,2376.2,1795.1,4657.0,6,,dezembro/2026
+Campo Grande,Jardim Noroeste,casa,venda,3600.0,1729.2,4990.7,47,,dezembro/2026
+Campo Grande,Jardim Nossa Senhora do Perpétuo Socorro,casa,venda,4017.9,2636.1,4707.7,15,,dezembro/2026
+Campo Grande,Jardim Panamá,casa,venda,3355.8,2915.4,4941.1,24,,dezembro/2026
+Campo Grande,Jardim Parati,casa,venda,3000.0,2504.7,4347.6,23,8.0,dezembro/2026
+Campo Grande,Jardim Parati,casa,aluguel,20.0,12.5,24.4,5,8.0,dezembro/2026
+Campo Grande,Jardim Paulista,casa,venda,4404.6,3484.2,6049.7,18,10.05,dezembro/2026
+Campo Grande,Jardim Paulista,casa,aluguel,36.9,30.7,40.0,5,10.05,dezembro/2026
+Campo Grande,Jardim Presidente,casa,venda,2950.8,2288.2,4112.0,35,,dezembro/2026
+Campo Grande,Jardim Samambaia,casa,venda,3125.0,2333.3,4500.0,13,,dezembro/2026
+Campo Grande,Jardim Santa Emília,casa,venda,2319.4,1960.9,3502.6,12,,dezembro/2026
+Campo Grande,Jardim São Bento,casa,venda,5714.3,4019.6,7286.8,27,,dezembro/2026
+Campo Grande,Jardim São Conrado,casa,venda,2800.0,2170.5,3844.9,48,6.43,dezembro/2026
+Campo Grande,Jardim São Conrado,casa,aluguel,15.0,12.4,20.6,5,6.43,dezembro/2026
+Campo Grande,Jardim São Lourenço,casa,venda,4772.7,4162.7,5582.5,10,,dezembro/2026
+Campo Grande,Jardim Seminário,casa,venda,3561.0,2638.9,5036.0,25,,dezembro/2026
+Campo Grande,Jardim Tarumã,casa,venda,2182.7,1802.5,4070.0,16,,dezembro/2026
+Campo Grande,Jardim Tijuca,casa,venda,2975.0,2444.9,4511.5,99,7.58,dezembro/2026
+Campo Grande,Jardim Tijuca,casa,aluguel,18.8,15.3,23.5,10,7.58,dezembro/2026
+Campo Grande,Jardim Tv Morena,casa,venda,6347.6,3835.4,9167.2,40,,dezembro/2026
+Campo Grande,Jardim Veraneio,casa,venda,7312.3,5119.7,8980.2,24,,dezembro/2026
+Campo Grande,Jardim Vida Nova,casa,venda,1866.7,1318.2,3666.7,9,,dezembro/2026
+Campo Grande,Lagoa Dourada,casa,venda,3444.4,2699.8,3958.3,8,,dezembro/2026
+Campo Grande,Los Angeles,casa,venda,3423.3,2659.6,4166.7,9,,dezembro/2026
+Campo Grande,Loteamento Bela Laguna,casa,venda,2095.2,1864.6,2689.7,28,,dezembro/2026
+Campo Grande,Loteamento Praia da Urca,casa,venda,3700.0,3073.8,5712.6,16,,dezembro/2026
+Campo Grande,Loteamento Rancho Alegre II,casa,venda,1680.0,1616.3,2272.7,5,,dezembro/2026
+Campo Grande,Maria Aparecida Pedrossian,casa,venda,3733.3,2687.5,9736.0,6,,dezembro/2026
+Campo Grande,Mata do Jacinto,casa,venda,3138.9,2254.8,4740.9,52,9.56,dezembro/2026
+Campo Grande,Mata do Jacinto,casa,aluguel,25.0,17.5,27.8,5,9.56,dezembro/2026
+Campo Grande,Mata do Segredo,casa,venda,4115.8,2568.8,5000.0,12,,dezembro/2026
+Campo Grande,Monte Carlo,casa,venda,4000.0,3644.4,4722.2,5,6.33,dezembro/2026
+Campo Grande,Monte Carlo,casa,aluguel,21.1,20.8,22.0,5,6.33,dezembro/2026
+Campo Grande,Monte Castelo,casa,venda,4642.5,2964.0,6015.2,84,6.33,dezembro/2026
+Campo Grande,Monte Castelo,casa,aluguel,24.5,23.8,25.0,10,6.33,dezembro/2026
+Campo Grande,Morada dos Deuses,casa,venda,3400.0,2521.7,4672.1,13,,dezembro/2026
+Campo Grande,Morada Verde,casa,venda,2718.3,2141.7,4720.4,30,,dezembro/2026
+Campo Grande,North Park,casa,venda,2627.9,2069.6,4318.5,30,,dezembro/2026
+Campo Grande,Nova Lima,casa,venda,3695.8,2423.6,4887.6,162,,dezembro/2026
+Campo Grande,Núcleo Habitacional Buriti,casa,venda,2533.3,1900.0,3075.7,9,,dezembro/2026
+Campo Grande,Núcleo Habitacional Universitárias,casa,venda,2816.9,2225.0,3209.9,11,,dezembro/2026
+Campo Grande,Panamá,casa,venda,3176.2,2161.5,4355.7,24,,dezembro/2026
+Campo Grande,Panorama,casa,venda,3714.3,2388.9,4855.7,29,,dezembro/2026
+Campo Grande,Paraíso do Lageado,casa,venda,3217.4,2561.1,4649.4,7,,dezembro/2026
+Campo Grande,Parque Dallas,casa,venda,6016.0,3642.4,7258.1,9,,dezembro/2026
+Campo Grande,Parque do Lageado,casa,venda,1558.5,1118.1,2254.9,6,,dezembro/2026
+Campo Grande,Parque dos Laranjais,casa,venda,3782.5,2717.6,5373.3,12,,dezembro/2026
+Campo Grande,Parque dos Novos Estados,casa,venda,4381.0,2704.5,6633.0,94,5.12,dezembro/2026
+Campo Grande,Parque dos Novos Estados,casa,aluguel,18.7,15.8,19.9,8,5.12,dezembro/2026
+Campo Grande,Parque Iguatemi,casa,venda,2500.0,2157.3,3804.3,7,,dezembro/2026
+Campo Grande,Parque Residencial Azaléia,casa,venda,2628.3,1945.2,3700.0,10,,dezembro/2026
+Campo Grande,Parque Residencial Damha IV,casa,venda,14024.3,11897.6,14521.0,8,,dezembro/2026
+Campo Grande,Parque Residencial dos Girassóis,casa,venda,3272.7,2293.4,4607.6,23,,dezembro/2026
+Campo Grande,Parque Residencial Iracy Coelho Netto,casa,venda,4031.2,2183.7,4506.1,10,,dezembro/2026
+Campo Grande,Parque Residencial Rita Vieira,casa,venda,5056.2,3446.1,6120.6,127,,dezembro/2026
+Campo Grande,Parque Residencial União,casa,venda,2392.0,1742.6,4474.4,15,,dezembro/2026
+Campo Grande,Pioneiros,casa,venda,3374.2,2638.4,5181.2,43,,dezembro/2026
+Campo Grande,Portal Caiobá,casa,venda,3211.0,2053.6,4000.0,25,,dezembro/2026
+Campo Grande,Portal Caiobá II,casa,venda,2150.0,1891.8,3003.1,12,,dezembro/2026
+Campo Grande,Portal do Panamá,casa,venda,3000.0,2532.5,3968.3,17,,dezembro/2026
+Campo Grande,Recanto dos Pássaros,casa,venda,3333.3,2523.7,4132.0,15,,dezembro/2026
+Campo Grande,Residencial Ana Maria do Couto,casa,venda,3158.3,2453.6,3676.1,14,,dezembro/2026
+Campo Grande,Residencial Aquarius I,casa,venda,2760.0,2360.0,3120.0,9,,dezembro/2026
+Campo Grande,Residencial Búzios,casa,venda,2600.0,2280.0,3703.7,9,,dezembro/2026
+Campo Grande,Residencial Damha,casa,venda,13559.5,11556.8,14195.8,22,,dezembro/2026
+Campo Grande,Residencial Damha II,casa,venda,12804.8,11647.5,13782.4,42,,dezembro/2026
+Campo Grande,Residencial Damha III,casa,venda,12782.6,10481.8,13069.0,14,,dezembro/2026
+Campo Grande,Residencial Damha IV,casa,venda,12516.2,10927.3,12622.1,5,,dezembro/2026
+Campo Grande,Residencial Estrela Park,casa,venda,3162.5,2120.0,4364.5,8,,dezembro/2026
+Campo Grande,Residencial Figueiras do Parque,casa,venda,2596.2,2144.2,4313.5,67,,dezembro/2026
+Campo Grande,Residencial Oiti,casa,venda,1593.2,1370.0,2009.0,8,,dezembro/2026
+Campo Grande,Residencial Oliveira,casa,venda,3013.5,2438.2,4337.6,26,,dezembro/2026
+Campo Grande,Residencial Oliveira III,casa,venda,2412.7,2000.0,3826.8,12,,dezembro/2026
+Campo Grande,Residencial Shalom,casa,venda,9509.2,9311.7,9995.8,5,,dezembro/2026
+Campo Grande,Residencial Sírio Libanês I,casa,venda,3050.9,2241.6,5027.7,19,,dezembro/2026
+Campo Grande,Residencial Sírio Libanês II,casa,venda,2972.3,2049.5,3551.1,8,,dezembro/2026
+Campo Grande,Residencial Vida Nova III,casa,venda,3142.9,2000.0,3250.0,5,,dezembro/2026
+Campo Grande,Rita Vieira,casa,venda,5156.3,3221.5,6340.7,90,,dezembro/2026
+Campo Grande,Santa Fé,casa,venda,7875.7,5631.0,8592.1,18,5.65,dezembro/2026
+Campo Grande,Santa Fé,casa,aluguel,37.1,35.0,47.6,7,5.65,dezembro/2026
+Campo Grande,Santo Amaro,casa,venda,3166.7,2652.2,4614.1,16,,dezembro/2026
+Campo Grande,Santo Antônio,casa,venda,3719.0,2906.2,5237.5,46,,dezembro/2026
+Campo Grande,São Francisco,casa,venda,4949.1,3361.6,6381.6,42,,dezembro/2026
+Campo Grande,Seminário,casa,venda,3636.4,3555.6,4424.8,5,,dezembro/2026
+Campo Grande,Sobrinho,casa,venda,4337.3,3765.2,5799.3,6,,dezembro/2026
+Campo Grande,Taquaral Bosque,casa,venda,3140.9,2350.0,4822.7,12,,dezembro/2026
+Campo Grande,Terras Alpha,casa,venda,8571.4,8028.8,8918.9,9,,dezembro/2026
+Campo Grande,Tijuca,casa,venda,3205.1,2270.5,4450.0,21,,dezembro/2026
+Campo Grande,Tiradentes,casa,venda,4881.0,3147.8,6910.9,74,8.14,dezembro/2026
+Campo Grande,Tiradentes,casa,aluguel,33.1,25.1,38.5,9,8.14,dezembro/2026
+Campo Grande,Universitário,casa,venda,3238.9,2606.6,4973.4,66,,dezembro/2026
+Campo Grande,Vila Alba,casa,venda,2958.3,1724.2,3729.7,10,,dezembro/2026
+Campo Grande,Vila Albuquerque,casa,venda,3593.8,3111.1,5555.6,13,,dezembro/2026
+Campo Grande,Vila Almeida,casa,venda,3694.4,2773.5,4722.2,32,,dezembro/2026
+Campo Grande,Vila Anahy,casa,venda,2871.8,2458.3,3200.0,11,,dezembro/2026
+Campo Grande,Vila Antônio Vendas,casa,venda,7452.6,6231.9,8653.8,5,,dezembro/2026
+Campo Grande,Vila Bandeirante,casa,venda,4130.5,3387.8,4600.8,24,,dezembro/2026
+Campo Grande,Vila Carlota,casa,venda,5289.6,3906.9,6534.6,44,,dezembro/2026
+Campo Grande,Vila Carvalho,casa,venda,2721.1,2157.0,4515.4,18,,dezembro/2026
+Campo Grande,Vila Cidade Morena,casa,venda,2830.4,2180.9,4440.9,14,,dezembro/2026
+Campo Grande,Vila Danúbio Azul,casa,venda,5015.3,4600.4,5250.6,8,,dezembro/2026
+Campo Grande,Vila do Polonês,casa,venda,7017.7,5737.8,7778.5,28,,dezembro/2026
+Campo Grande,Vila Duque de Caxias,casa,venda,4109.6,3165.5,4681.6,5,,dezembro/2026
+Campo Grande,Vila Flório,casa,venda,3098.5,2840.0,4370.6,8,,dezembro/2026
+Campo Grande,Vila Giocondo Orsi,casa,venda,4413.4,3783.8,5471.7,17,,dezembro/2026
+Campo Grande,Vila Gomes,casa,venda,5274.9,4639.6,7116.9,10,,dezembro/2026
+Campo Grande,Vila Ieda,casa,venda,3658.9,2218.3,5631.7,6,,dezembro/2026
+Campo Grande,Vila Ipiranga,casa,venda,5953.2,3520.0,6378.0,12,,dezembro/2026
+Campo Grande,Vila Manoel Taveira,casa,venda,3039.2,2500.0,4444.4,33,,dezembro/2026
+Campo Grande,Vila Marcos Roberto,casa,venda,2588.1,2222.5,3288.5,12,,dezembro/2026
+Campo Grande,Vila Margarida,casa,venda,4689.7,3850.2,6262.2,31,,dezembro/2026
+Campo Grande,Vila Marli,casa,venda,3385.4,2944.6,4153.3,19,,dezembro/2026
+Campo Grande,Vila Miguel Couto,casa,venda,6165.2,5885.8,7074.0,5,,dezembro/2026
+Campo Grande,Vila Morumbi,casa,venda,4975.0,3581.1,6043.0,75,,dezembro/2026
+Campo Grande,Vila Nascente,casa,venda,7231.8,5864.6,7978.2,20,,dezembro/2026
+Campo Grande,Vila Nasser,casa,venda,3438.8,2513.9,4846.6,102,,dezembro/2026
+Campo Grande,Vila Nogueira,casa,venda,2703.1,1917.5,3250.0,8,,dezembro/2026
+Campo Grande,Vila Nossa Senhora das Graças,casa,venda,3615.5,2559.9,4669.8,18,,dezembro/2026
+Campo Grande,Vila Nova,casa,venda,2400.0,1751.4,4214.3,73,,dezembro/2026
+Campo Grande,Vila Nova Capital,casa,venda,4285.7,2604.2,4464.3,5,,dezembro/2026
+Campo Grande,Vila Palmira,casa,venda,3200.6,2465.3,4605.2,26,,dezembro/2026
+Campo Grande,Vila Piratininga,casa,venda,3653.4,2810.1,4906.6,20,,dezembro/2026
+Campo Grande,Vila Planalto,casa,venda,4764.3,3137.3,5937.5,48,5.31,dezembro/2026
+Campo Grande,Vila Planalto,casa,aluguel,21.1,15.0,28.1,5,5.31,dezembro/2026
+Campo Grande,Vila Popular,casa,venda,1939.4,1857.1,2485.5,5,,dezembro/2026
+Campo Grande,Vila Ravenna,casa,venda,3006.4,2334.6,5356.1,8,,dezembro/2026
+Campo Grande,Vila Rica,casa,venda,5982.3,4428.8,7369.6,16,,dezembro/2026
+Campo Grande,Vila Rosa Pires,casa,venda,5322.6,4268.3,6428.6,9,,dezembro/2026
+Campo Grande,Vila Santa Luzia,casa,venda,2840.2,2333.3,4711.5,65,,dezembro/2026
+Campo Grande,Vila Santo Amaro,casa,venda,4517.3,3031.2,5503.1,12,,dezembro/2026
+Campo Grande,Vila Santo Eugênio,casa,venda,3837.7,2836.9,5121.0,26,,dezembro/2026
+Campo Grande,Vila São Jorge da Lagoa,casa,venda,2496.1,1833.7,3485.2,18,,dezembro/2026
+Campo Grande,Vila Sílvia Regina,casa,venda,3250.0,2525.7,3835.9,15,,dezembro/2026
+Campo Grande,Vila Sobrinho,casa,venda,5006.1,4409.7,5698.5,7,,dezembro/2026
+Campo Grande,Vila Taquarussu,casa,venda,3984.4,2305.1,4917.6,18,,dezembro/2026
+Campo Grande,Vila Taveirópolis,casa,venda,3370.4,2616.1,3860.8,27,,dezembro/2026
+Campo Grande,Vila Vilas Boas,casa,venda,6325.9,4837.8,8091.7,67,5.48,dezembro/2026
+Campo Grande,Vila Vilas Boas,casa,aluguel,28.9,22.1,38.6,10,5.48,dezembro/2026
+Campo Grande,Vilas Boas,casa,venda,6296.5,5864.4,7126.5,10,,dezembro/2026
+Campo Grande,Vivendas do Bosque,casa,venda,6846.4,6486.0,7500.0,5,,dezembro/2026
+Campo Grande,Vivendas do Parque,casa,venda,3728.8,2231.0,5211.1,11,,dezembro/2026
+Campo Grande,Amambaí,apartamento,venda,3125.0,2719.8,4006.9,15,6.68,dezembro/2026
+Campo Grande,Amambaí,apartamento,aluguel,17.4,15.3,17.6,5,6.68,dezembro/2026
+Campo Grande,Bairro Seminário,apartamento,venda,5500.0,4750.0,6500.0,21,7.59,dezembro/2026
+Campo Grande,Bairro Seminário,apartamento,aluguel,34.8,30.2,38.2,8,7.59,dezembro/2026
+Campo Grande,Cabreúva,apartamento,venda,4062.5,3471.4,4732.7,11,,dezembro/2026
+Campo Grande,Carandá Bosque,apartamento,venda,9701.5,7852.6,11304.2,79,4.89,dezembro/2026
+Campo Grande,Carandá Bosque,apartamento,aluguel,39.5,27.8,55.8,8,4.89,dezembro/2026
+Campo Grande,Centenário,apartamento,venda,5130.1,4817.3,5442.9,6,,dezembro/2026
+Campo Grande,Centro,apartamento,venda,5128.6,3781.6,9469.7,241,4.87,dezembro/2026
+Campo Grande,Centro,apartamento,aluguel,20.8,15.6,31.7,56,4.87,dezembro/2026
+Campo Grande,Chácara Cachoeira,apartamento,venda,9666.7,8182.1,12500.0,47,,dezembro/2026
+Campo Grande,Conjunto Aero Rancho,apartamento,venda,2857.1,2672.7,3244.7,11,,dezembro/2026
+Campo Grande,Coopharádio,apartamento,venda,5154.9,4659.1,5452.8,6,,dezembro/2026
+Campo Grande,Coronel Antonino,apartamento,venda,4537.5,4134.2,5083.0,22,9.34,dezembro/2026
+Campo Grande,Coronel Antonino,apartamento,aluguel,35.3,28.5,42.9,11,9.34,dezembro/2026
+Campo Grande,Guanandi,apartamento,venda,3103.4,2857.1,3174.6,5,,dezembro/2026
+Campo Grande,Itanhangá Park,apartamento,venda,11070.1,9731.6,13142.4,38,5.17,dezembro/2026
+Campo Grande,Itanhangá Park,apartamento,aluguel,47.7,37.6,54.4,12,5.17,dezembro/2026
+Campo Grande,Jardim Alto São Francisco,apartamento,venda,8738.7,8558.6,9482.8,5,,dezembro/2026
+Campo Grande,Jardim América,apartamento,venda,7526.7,6988.8,8321.1,8,,dezembro/2026
+Campo Grande,Jardim Autonomista,apartamento,venda,10686.1,8198.8,12438.4,7,,dezembro/2026
+Campo Grande,Jardim Bela Vista,apartamento,venda,10857.1,9096.6,11575.2,23,,dezembro/2026
+Campo Grande,Jardim Carioca,apartamento,venda,2515.2,2129.4,2980.8,8,,dezembro/2026
+Campo Grande,Jardim Centenário,apartamento,venda,3571.4,3232.1,3903.1,15,7.26,dezembro/2026
+Campo Grande,Jardim Centenário,apartamento,aluguel,21.6,20.4,23.5,14,7.26,dezembro/2026
+Campo Grande,Jardim das Nações,apartamento,venda,4922.5,4597.2,5176.5,6,,dezembro/2026
+Campo Grande,Jardim dos Estados,apartamento,venda,11828.0,7861.6,14160.6,109,4.43,dezembro/2026
+Campo Grande,Jardim dos Estados,apartamento,aluguel,43.7,27.6,78.3,25,4.43,dezembro/2026
+Campo Grande,Jardim Leblon,apartamento,venda,4523.8,3653.8,5089.1,13,,dezembro/2026
+Campo Grande,Jardim Monte Alegre,apartamento,venda,3286.2,3060.1,3454.7,8,,dezembro/2026
+Campo Grande,Jardim Monte Líbano,apartamento,venda,3545.5,3098.3,4453.1,12,,dezembro/2026
+Campo Grande,Jardim Paradiso,apartamento,venda,4909.1,4284.1,5489.5,15,6.11,dezembro/2026
+Campo Grande,Jardim Paradiso,apartamento,aluguel,25.0,24.0,26.6,5,6.11,dezembro/2026
+Campo Grande,Jardim Paulista,apartamento,venda,3679.2,3645.8,5816.3,5,,dezembro/2026
+Campo Grande,Jardim Petrópolis,apartamento,venda,3636.4,3090.9,3942.3,9,,dezembro/2026
+Campo Grande,Jardim São Conrado,apartamento,venda,2714.3,2445.5,3000.0,5,,dezembro/2026
+Campo Grande,Jardim São Lourenço,apartamento,venda,4164.0,3401.2,5000.2,18,,dezembro/2026
+Campo Grande,Jardim Seminário,apartamento,venda,5543.5,4889.8,6429.2,19,,dezembro/2026
+Campo Grande,Jardim Tijuca,apartamento,venda,3265.7,2800.2,3333.3,10,,dezembro/2026
+Campo Grande,Jardim Veraneio,apartamento,venda,7090.1,5440.2,9010.4,24,,dezembro/2026
+Campo Grande,Mata do Jacinto,apartamento,venda,7496.6,6816.7,8459.9,28,5.95,dezembro/2026
+Campo Grande,Mata do Jacinto,apartamento,aluguel,37.2,32.7,43.7,12,5.95,dezembro/2026
+Campo Grande,Mata do Segredo,apartamento,venda,5251.2,4272.7,6074.1,12,8.82,dezembro/2026
+Campo Grande,Mata do Segredo,apartamento,aluguel,38.6,29.6,40.3,5,8.82,dezembro/2026
+Campo Grande,Monte Castelo,apartamento,venda,5458.7,4111.2,7920.3,103,6.46,dezembro/2026
+Campo Grande,Monte Castelo,apartamento,aluguel,29.4,21.3,37.0,38,6.46,dezembro/2026
+Campo Grande,Morada do Sossego,apartamento,venda,5088.6,4759.3,5309.5,10,,dezembro/2026
+Campo Grande,Parque Isabel Garden'S,apartamento,venda,3555.6,3222.2,3777.8,5,,dezembro/2026
+Campo Grande,Parque Residencial Maria A Pedrossian,apartamento,venda,7115.4,6009.6,7610.3,6,,dezembro/2026
+Campo Grande,Parque Residencial Rita Vieira,apartamento,venda,5340.2,4521.0,6366.5,44,7.64,dezembro/2026
+Campo Grande,Parque Residencial Rita Vieira,apartamento,aluguel,34.0,27.9,47.1,21,7.64,dezembro/2026
+Campo Grande,Parque Residencial União,apartamento,venda,6312.5,5974.3,6656.2,6,,dezembro/2026
+Campo Grande,Pioneiros,apartamento,venda,4238.2,3615.4,4975.0,36,8.81,dezembro/2026
+Campo Grande,Pioneiros,apartamento,aluguel,31.1,27.0,38.4,27,8.81,dezembro/2026
+Campo Grande,Residecial Nelson Trad,apartamento,venda,3309.5,3181.8,3310.0,5,,dezembro/2026
+Campo Grande,Residencial Ana Maria do Couto,apartamento,aluguel,30.0,26.4,33.8,7,,dezembro/2026
+Campo Grande,Residencial Novo Seminário,apartamento,venda,5375.0,5208.3,5967.7,11,,dezembro/2026
+Campo Grande,Rita Vieira,apartamento,venda,5888.9,5144.0,6929.8,21,7.27,dezembro/2026
+Campo Grande,Rita Vieira,apartamento,aluguel,35.7,32.2,39.6,7,7.27,dezembro/2026
+Campo Grande,Royal Park,apartamento,venda,13671.9,11972.9,15023.1,39,4.94,dezembro/2026
+Campo Grande,Royal Park,apartamento,aluguel,56.3,52.8,115.7,5,4.94,dezembro/2026
+Campo Grande,Santa Fé,apartamento,venda,10454.5,7103.8,13200.0,41,5.42,dezembro/2026
+Campo Grande,Santa Fé,apartamento,aluguel,47.2,27.8,55.8,6,5.42,dezembro/2026
+Campo Grande,Santo Antônio,apartamento,venda,3769.2,3433.6,4208.8,11,,dezembro/2026
+Campo Grande,São Francisco,apartamento,venda,6260.9,4911.3,8356.7,104,6.31,dezembro/2026
+Campo Grande,São Francisco,apartamento,aluguel,32.9,27.1,37.3,25,6.31,dezembro/2026
+Campo Grande,Seminário,apartamento,venda,4991.3,3885.7,5803.6,10,,dezembro/2026
+Campo Grande,Tiradentes,apartamento,venda,5518.1,4354.0,6884.7,82,7.35,dezembro/2026
+Campo Grande,Tiradentes,apartamento,aluguel,33.8,26.5,41.5,39,7.35,dezembro/2026
+Campo Grande,Universitário,apartamento,venda,4200.0,3980.0,4250.0,5,,dezembro/2026
+Campo Grande,Vila Adelina,apartamento,venda,5256.3,5032.0,5396.2,6,,dezembro/2026
+Campo Grande,Vila Albuquerque,apartamento,venda,5784.2,4647.6,6145.8,18,6.64,dezembro/2026
+Campo Grande,Vila Albuquerque,apartamento,aluguel,32.0,30.1,38.4,6,6.64,dezembro/2026
+Campo Grande,Vila Bandeirante,apartamento,venda,3807.7,2552.1,3880.6,5,,dezembro/2026
+Campo Grande,Vila Carlota,apartamento,venda,3720.9,3314.0,5072.5,9,6.45,dezembro/2026
+Campo Grande,Vila Carlota,apartamento,aluguel,20.0,17.0,25.0,7,6.45,dezembro/2026
+Campo Grande,Vila Cidade Morena,apartamento,venda,4468.0,4157.5,4638.9,6,,dezembro/2026
+Campo Grande,Vila Glória,apartamento,venda,3399.8,2637.1,4222.2,8,,dezembro/2026
+Campo Grande,Vila Gomes,apartamento,venda,6356.1,5105.3,8612.2,12,,dezembro/2026
+Campo Grande,Vila Margarida,apartamento,venda,8771.3,7539.8,9489.1,58,5.47,dezembro/2026
+Campo Grande,Vila Margarida,apartamento,aluguel,40.0,31.2,44.1,20,5.47,dezembro/2026
+Campo Grande,Vila Nascente,apartamento,venda,10408.0,9455.2,10743.6,6,,dezembro/2026
+Campo Grande,Vila Nasser,apartamento,venda,5333.3,4028.4,5883.5,11,5.24,dezembro/2026
+Campo Grande,Vila Nasser,apartamento,aluguel,23.3,21.7,25.7,5,5.24,dezembro/2026
+Campo Grande,Vila Planalto,apartamento,venda,6333.3,5652.6,7449.6,19,,dezembro/2026
+Campo Grande,Vila Rica,apartamento,venda,8478.3,6514.6,9456.5,7,,dezembro/2026
+Campo Grande,Vila São Jorge da Lagoa,apartamento,venda,3581.6,2626.8,4136.8,6,,dezembro/2026
+Campo Grande,Vila Sobrinho,apartamento,venda,3953.1,2537.5,4174.6,10,,dezembro/2026
+Campo Grande,Vila Taquarussu,apartamento,venda,2924.6,2529.5,3417.7,12,8.58,dezembro/2026
+Campo Grande,Vila Taquarussu,apartamento,aluguel,20.9,17.4,27.9,6,8.58,dezembro/2026
+Campo Grande,Vila Vilas Boas,apartamento,venda,7987.4,6725.8,10851.7,12,,dezembro/2026
+Campo Grande,Vivendas do Bosque,apartamento,venda,10845.7,10186.7,12676.4,20,,dezembro/2026
+Campo Grande,Vivendas do Parque,apartamento,venda,7186.3,6388.7,8273.4,32,6.11,dezembro/2026
+Campo Grande,Vivendas do Parque,apartamento,aluguel,36.6,32.0,46.3,14,6.11,dezembro/2026
+Campo Grande,Água Limpa Park,terreno,venda,675.9,630.9,705.9,16,,dezembro/2026
+Campo Grande,Alphaville,terreno,venda,1432.5,1290.2,1541.4,35,,dezembro/2026
+Campo Grande,Alphaville Campo Grande 3,terreno,venda,1482.5,1397.9,1569.8,11,,dezembro/2026
+Campo Grande,Alphaville Campo Grande 4,terreno,venda,1204.9,1119.3,1392.5,6,,dezembro/2026
+Campo Grande,Amambaí,terreno,venda,862.5,775.9,1000.0,13,,dezembro/2026
+Campo Grande,Bairro Seminário,terreno,venda,680.6,569.4,748.7,10,,dezembro/2026
+Campo Grande,Bom Retiro,terreno,venda,514.3,442.4,562.5,7,,dezembro/2026
+Campo Grande,Carandá Bosque,terreno,venda,1152.3,1039.3,1270.4,12,,dezembro/2026
+Campo Grande,Centro,terreno,venda,1648.2,1175.3,2188.1,28,,dezembro/2026
+Campo Grande,Chácara Cachoeira,terreno,venda,2321.4,1739.6,2799.1,8,,dezembro/2026
+Campo Grande,Chácara dos Poderes,terreno,venda,1941.7,157.2,2350.6,17,,dezembro/2026
+Campo Grande,Conjunto Aero Rancho,terreno,venda,583.3,551.7,823.7,5,,dezembro/2026
+Campo Grande,Coronel Antonino,terreno,venda,1000.0,791.7,1535.6,11,,dezembro/2026
+Campo Grande,Guanandi II,terreno,venda,416.7,400.0,700.0,5,,dezembro/2026
+Campo Grande,Jardim Aero Rancho,terreno,venda,527.8,444.4,1000.0,9,,dezembro/2026
+Campo Grande,Jardim Centenário,terreno,venda,500.0,450.8,567.9,7,,dezembro/2026
+Campo Grande,Jardim Centro Oeste,terreno,venda,416.7,361.1,550.0,5,,dezembro/2026
+Campo Grande,Jardim Colúmbia,terreno,venda,353.5,302.1,407.2,6,,dezembro/2026
+Campo Grande,Jardim da Mooca,terreno,venda,499.8,452.2,544.7,6,,dezembro/2026
+Campo Grande,Jardim dos Estados,terreno,venda,2495.5,1938.0,2916.7,5,,dezembro/2026
+Campo Grande,Jardim Imá,terreno,venda,549.9,518.9,655.9,8,,dezembro/2026
+Campo Grande,Jardim Itamaracá,terreno,venda,509.3,426.7,728.8,11,,dezembro/2026
+Campo Grande,Jardim Itatiaia,terreno,venda,786.4,680.9,815.5,6,,dezembro/2026
+Campo Grande,Jardim Monte Alegre,terreno,venda,300.0,270.0,317.7,7,,dezembro/2026
+Campo Grande,Jardim Montevidéu,terreno,venda,1193.8,752.5,1340.0,28,,dezembro/2026
+Campo Grande,Jardim Noroeste,terreno,venda,572.9,305.6,944.9,25,,dezembro/2026
+Campo Grande,Jardim Presidente,terreno,venda,494.4,482.2,725.0,6,,dezembro/2026
+Campo Grande,Jardim São Conrado,terreno,venda,357.1,244.9,483.3,13,,dezembro/2026
+Campo Grande,Jardim São Lourenço,terreno,venda,1169.4,833.3,1310.0,5,,dezembro/2026
+Campo Grande,Jardim Tijuca,terreno,venda,453.6,388.9,590.3,18,,dezembro/2026
+Campo Grande,Jardim Veraneio,terreno,venda,1113.7,660.3,2108.0,31,,dezembro/2026
+Campo Grande,Loteamento Bela Laguna,terreno,venda,361.1,347.2,444.4,5,,dezembro/2026
+Campo Grande,Mata do Segredo,terreno,venda,520.0,491.3,537.7,7,,dezembro/2026
+Campo Grande,Monte Castelo,terreno,venda,900.0,779.0,1176.1,35,,dezembro/2026
+Campo Grande,Morada Verde,terreno,venda,458.5,411.0,482.4,6,,dezembro/2026
+Campo Grande,Moreninha,terreno,venda,194.4,68.6,375.7,7,,dezembro/2026
+Campo Grande,North Park,terreno,venda,387.9,356.9,514.0,11,,dezembro/2026
+Campo Grande,Nova Lima,terreno,venda,527.8,421.3,684.2,37,,dezembro/2026
+Campo Grande,Núcleo Industrial,terreno,venda,496.1,425.0,712.4,5,,dezembro/2026
+Campo Grande,Panorama,terreno,venda,410.1,344.5,453.3,10,,dezembro/2026
+Campo Grande,Parque dos Novos Estados,terreno,venda,1305.4,1180.5,1517.9,10,,dezembro/2026
+Campo Grande,Parque Isabel Garden'S,terreno,venda,600.0,520.0,661.8,5,,dezembro/2026
+Campo Grande,Parque Residencial Damha IV,terreno,venda,2623.0,2533.3,2721.8,9,,dezembro/2026
+Campo Grande,Parque Residencial Rita Vieira,terreno,venda,757.4,626.7,955.8,14,,dezembro/2026
+Campo Grande,Portal Caiobá,terreno,venda,305.6,254.4,373.6,14,,dezembro/2026
+Campo Grande,Residencial Estrela Park,terreno,venda,490.9,434.8,560.0,5,,dezembro/2026
+Campo Grande,Residencial Figueiras do Parque,terreno,venda,440.0,410.6,480.0,9,,dezembro/2026
+Campo Grande,Residencial Shalom,terreno,venda,1080.7,1055.0,1182.9,7,,dezembro/2026
+Campo Grande,Rita Vieira,terreno,venda,866.7,783.6,935.4,11,,dezembro/2026
+Campo Grande,Riviera Home Club,terreno,venda,1939.7,1899.8,2468.3,5,,dezembro/2026
+Campo Grande,Santo Antônio,terreno,venda,818.8,609.5,976.0,6,,dezembro/2026
+Campo Grande,São Francisco,terreno,venda,933.3,788.5,972.5,15,,dezembro/2026
+Campo Grande,Shalom,terreno,venda,1200.0,1098.2,1200.0,5,,dezembro/2026
+Campo Grande,Terras Alpha,terreno,venda,1117.7,970.7,1202.5,20,,dezembro/2026
+Campo Grande,Terras do Golfe,terreno,venda,1030.5,874.1,1143.0,11,,dezembro/2026
+Campo Grande,Tiradentes,terreno,venda,1289.7,800.0,1409.3,17,,dezembro/2026
+Campo Grande,Universitário,terreno,venda,582.5,462.8,735.0,8,,dezembro/2026
+Campo Grande,Vila Bandeirante,terreno,venda,727.3,696.3,954.0,7,,dezembro/2026
+Campo Grande,Vila Carvalho,terreno,venda,1644.7,1097.5,1788.0,7,,dezembro/2026
+Campo Grande,Vila do Polonês,terreno,venda,1416.7,1393.7,1597.2,7,,dezembro/2026
+Campo Grande,Vila Glória,terreno,venda,1111.1,1096.0,1413.0,5,,dezembro/2026
+Campo Grande,Vila Ipiranga,terreno,venda,795.5,643.8,1096.2,7,,dezembro/2026
+Campo Grande,Vila Marcos Roberto,terreno,venda,494.4,486.1,552.8,5,,dezembro/2026
+Campo Grande,Vila Margarida,terreno,venda,1111.1,1000.0,1333.3,9,,dezembro/2026
+Campo Grande,Vila Morumbi,terreno,venda,1013.9,836.4,1107.6,18,,dezembro/2026
+Campo Grande,Vila Nascente,terreno,venda,1631.9,1486.1,2083.3,8,,dezembro/2026
+Campo Grande,Vila Nasser,terreno,venda,585.5,516.4,730.2,24,,dezembro/2026
+Campo Grande,Vila Nova,terreno,venda,286.5,244.9,350.2,18,,dezembro/2026
+Campo Grande,Vila Palmira,terreno,venda,918.8,610.9,1115.0,6,,dezembro/2026
+Campo Grande,Vila Planalto,terreno,venda,858.8,675.1,1116.0,15,,dezembro/2026
+Campo Grande,Vila Santa Luzia,terreno,venda,493.1,454.9,500.0,6,,dezembro/2026
+Campo Grande,Vila Taquarussu,terreno,venda,694.4,500.0,892.9,5,,dezembro/2026
+Campo Grande,Vila Taveirópolis,terreno,venda,727.3,652.8,975.8,7,,dezembro/2026
+Campo Grande,Vila Vilas Boas,terreno,venda,983.2,886.5,1203.5,24,,dezembro/2026
+Campo Grande,Vivendas do Parque,terreno,venda,328.5,229.1,413.2,12,,dezembro/2026
+Campo Grande,Carandá Bosque,sala,aluguel,69.1,53.0,108.1,5,,dezembro/2026
+Campo Grande,Centro,sala,venda,3941.2,3171.5,6023.7,26,10.35,dezembro/2026
+Campo Grande,Centro,sala,aluguel,34.0,23.9,55.4,44,10.35,dezembro/2026
+Campo Grande,Chácara Cachoeira,sala,aluguel,62.0,36.7,80.6,8,,dezembro/2026
+Campo Grande,Jardim dos Estados,sala,aluguel,45.3,36.9,88.6,14,,dezembro/2026
+Campo Grande,Monte Castelo,sala,aluguel,45.7,37.2,57.3,16,,dezembro/2026
+Campo Grande,Santa Fé,sala,aluguel,66.7,22.7,70.0,9,,dezembro/2026
+Campo Grande,São Francisco,sala,aluguel,50.3,30.4,54.7,6,,dezembro/2026
+Campo Grande,Jardim Noroeste,galpao,aluguel,30.0,26.6,30.0,6,,dezembro/2026
+Campo Grande,Vila Cidade Morena,galpao,aluguel,18.0,14.5,20.2,9,,dezembro/2026

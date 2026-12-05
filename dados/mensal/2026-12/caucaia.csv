@@ -1,0 +1,32 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Caucaia,Centro,apartamento,venda,4140.7,3913.6,4794.1,8,,dezembro/2026
+Caucaia,Cumbuco,apartamento,venda,9356.6,7575.8,13072.1,76,,dezembro/2026
+Caucaia,Curicaca,apartamento,venda,4360.7,4059.7,4554.5,10,,dezembro/2026
+Caucaia,Icaraí,apartamento,venda,3411.6,2607.4,4344.5,36,,dezembro/2026
+Caucaia,Itambé,apartamento,venda,3943.4,3556.2,4074.3,8,,dezembro/2026
+Caucaia,Jardim Icaraí,apartamento,venda,4026.5,3227.1,4338.9,7,,dezembro/2026
+Caucaia,Marechal Rondon (Jurema),apartamento,venda,5852.3,5727.0,5983.0,5,,dezembro/2026
+Caucaia,Mestre Antônio,apartamento,venda,4250.0,3881.3,4541.1,6,,dezembro/2026
+Caucaia,Pacheco,apartamento,venda,3661.8,3117.6,4291.3,5,,dezembro/2026
+Caucaia,Parque Albano (Jurema),apartamento,venda,4651.8,4106.2,5282.4,8,,dezembro/2026
+Caucaia,Parque Guadalajara (Jurema),apartamento,venda,3895.8,3342.6,3991.7,6,,dezembro/2026
+Caucaia,Praia de Cumbuco,apartamento,venda,9852.0,8995.6,14072.4,16,,dezembro/2026
+Caucaia,Tabapuá,apartamento,venda,3005.4,2619.8,4326.1,14,6.75,dezembro/2026
+Caucaia,Tabapuá,apartamento,aluguel,16.9,14.8,17.8,5,6.75,dezembro/2026
+Caucaia,Tabuba,apartamento,venda,4148.0,3424.0,4547.4,12,,dezembro/2026
+Caucaia,Alto do Garrote,casa,venda,6715.7,5958.1,7410.6,8,,dezembro/2026
+Caucaia,Camurupim,casa,venda,3706.2,3555.6,3800.2,7,,dezembro/2026
+Caucaia,Cumbuco,casa,venda,7090.9,4333.3,9428.6,33,,dezembro/2026
+Caucaia,Curicaca,casa,venda,3915.0,3747.7,4085.9,8,,dezembro/2026
+Caucaia,Garrote,casa,venda,2617.1,2466.2,3400.7,6,,dezembro/2026
+Caucaia,Icaraí,casa,venda,3142.4,1816.4,3854.9,20,,dezembro/2026
+Caucaia,Iparana,casa,venda,2267.4,1826.0,2800.7,6,,dezembro/2026
+Caucaia,Jardim Icaraí,casa,venda,3709.3,3461.5,3825.7,33,,dezembro/2026
+Caucaia,Lagoa do Banana,casa,venda,4601.2,3413.8,5000.0,5,,dezembro/2026
+Caucaia,Mestre Antônio,casa,venda,3367.6,2916.7,3442.6,9,,dezembro/2026
+Caucaia,Pacheco,casa,venda,3409.1,2776.8,3514.4,19,,dezembro/2026
+Caucaia,Tabuba,casa,venda,3175.0,2906.7,4451.1,8,,dezembro/2026
+Caucaia,Garrote,terreno,venda,319.6,308.7,421.4,10,,dezembro/2026
+Caucaia,Icaraí,terreno,venda,267.7,254.2,323.5,13,,dezembro/2026
+Caucaia,Itambé,terreno,venda,887.3,741.4,1018.7,28,,dezembro/2026
+Caucaia,Lagoa do Banana,terreno,venda,264.8,181.5,350.0,25,,dezembro/2026

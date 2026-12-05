@@ -1,0 +1,746 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+São José dos Campos,Água_ Soca,casa,venda,6987.2,6006.4,7520.9,12,,dezembro/2026
+São José dos Campos,Alphaville,casa,venda,10528.9,9118.5,11987.2,18,,dezembro/2026
+São José dos Campos,Alto da Ponte,casa,venda,3674.9,2950.2,5311.0,28,,dezembro/2026
+São José dos Campos,Altos da Vila Paiva,casa,venda,3846.2,3216.4,4915.8,73,,dezembro/2026
+São José dos Campos,Bairro da Floresta,casa,venda,7835.8,7269.1,8333.3,65,,dezembro/2026
+São José dos Campos,Bom Retiro,casa,venda,2460.7,1790.5,3212.5,11,,dezembro/2026
+São José dos Campos,Bosque dos Eucaliptos,casa,venda,5128.2,3677.4,6831.1,483,6.32,dezembro/2026
+São José dos Campos,Bosque dos Eucaliptos,casa,aluguel,27.0,21.9,34.8,51,6.32,dezembro/2026
+São José dos Campos,Bosque dos Ipês,casa,venda,4651.2,4395.7,5898.1,20,,dezembro/2026
+São José dos Campos,Bsq dos Eucaliptos,casa,venda,5182.2,5142.9,5559.8,5,,dezembro/2026
+São José dos Campos,Buquirinha,casa,venda,2843.8,2315.8,3101.2,12,,dezembro/2026
+São José dos Campos,Campo dos Alemães,casa,venda,3392.0,2425.9,4646.4,39,,dezembro/2026
+São José dos Campos,Campos de São José,casa,venda,2989.6,2320.9,3925.9,86,,dezembro/2026
+São José dos Campos,Centro,casa,venda,4246.8,3214.7,5566.2,118,7.21,dezembro/2026
+São José dos Campos,Centro,casa,aluguel,25.5,19.4,35.4,24,7.21,dezembro/2026
+São José dos Campos,Chácaras Araújo I,casa,venda,3488.4,2800.0,4666.7,17,,dezembro/2026
+São José dos Campos,Chácaras Pousada do Vale,casa,venda,4403.7,3505.4,5427.7,47,10.33,dezembro/2026
+São José dos Campos,Chácaras Pousada do Vale,casa,aluguel,37.9,33.6,44.9,6,10.33,dezembro/2026
+São José dos Campos,Chácaras Reunidas,casa,venda,5076.9,3800.0,7307.7,9,,dezembro/2026
+São José dos Campos,Chácaras São José,casa,venda,5960.2,5351.2,7694.9,16,7.15,dezembro/2026
+São José dos Campos,Chácaras São José,casa,aluguel,35.5,30.1,38.0,8,7.15,dezembro/2026
+São José dos Campos,Cidade Morumbi,casa,venda,4152.5,3266.7,5153.2,175,9.77,dezembro/2026
+São José dos Campos,Cidade Morumbi,casa,aluguel,33.8,24.6,36.8,7,9.77,dezembro/2026
+São José dos Campos,Cidade Vista Verde,casa,venda,4435.5,3487.4,5571.1,171,,dezembro/2026
+São José dos Campos,Colinas do Parahyba,casa,venda,7823.3,6450.9,8833.1,8,,dezembro/2026
+São José dos Campos,Colinas do Paratehy,casa,venda,10244.1,9064.7,11098.6,18,7.32,dezembro/2026
+São José dos Campos,Colinas do Paratehy,casa,aluguel,62.5,59.9,62.5,5,7.32,dezembro/2026
+São José dos Campos,Colinas do Paratehy Norte,casa,venda,10786.2,8546.8,12794.0,6,,dezembro/2026
+São José dos Campos,Conjunto Habitacional São José dos Campos A,casa,venda,3233.0,2958.8,3926.6,12,,dezembro/2026
+São José dos Campos,Conjunto Residencial Dom Pedro I,casa,venda,3623.9,2839.3,4881.3,31,,dezembro/2026
+São José dos Campos,Conjunto Residencial Dom Pedro II,casa,venda,3346.2,2603.6,4293.3,19,,dezembro/2026
+São José dos Campos,Conjunto Residencial Elmano Veloso,casa,venda,2661.4,2229.6,4267.9,12,,dezembro/2026
+São José dos Campos,Conjunto Residencial Esplanada do Sol,casa,venda,9572.7,8216.9,11697.5,55,5.32,dezembro/2026
+São José dos Campos,Conjunto Residencial Esplanada do Sol,casa,aluguel,42.4,36.4,53.6,10,5.32,dezembro/2026
+São José dos Campos,Conjunto Residencial Galo Branco,casa,venda,3370.2,2442.1,4785.3,100,,dezembro/2026
+São José dos Campos,Conjunto Residencial Trinta e Um de Março,casa,venda,4466.7,3471.0,6011.4,111,8.27,dezembro/2026
+São José dos Campos,Conjunto Residencial Trinta e Um de Março,casa,aluguel,30.8,26.7,33.6,9,8.27,dezembro/2026
+São José dos Campos,Conjunto Residencial Vale dos Pinheiros,casa,venda,5555.6,4301.1,6933.3,27,,dezembro/2026
+São José dos Campos,Conjunto Residencial Vila Leila,casa,venda,3437.8,3324.3,4709.0,6,,dezembro/2026
+São José dos Campos,Eugênio de Mello,casa,venda,5871.0,4229.8,7171.0,99,,dezembro/2026
+São José dos Campos,Eugênio de Melo,casa,venda,5431.8,3656.2,6896.6,81,8.53,dezembro/2026
+São José dos Campos,Eugênio de Melo,casa,aluguel,38.6,35.1,39.0,5,8.53,dezembro/2026
+São José dos Campos,Floresta,casa,venda,8078.7,7228.5,8835.5,52,,dezembro/2026
+São José dos Campos,Freitas,casa,venda,4411.8,3321.2,5650.6,19,,dezembro/2026
+São José dos Campos,Galo Branco,casa,venda,6551.7,4150.0,7086.1,9,,dezembro/2026
+São José dos Campos,Jardim Aeroporto,casa,venda,3544.3,2481.3,3729.5,19,,dezembro/2026
+São José dos Campos,Jardim Altos de Santana,casa,venda,3305.1,2600.0,4240.0,77,5.77,dezembro/2026
+São José dos Campos,Jardim Altos de Santana,casa,aluguel,15.9,14.2,28.0,5,5.77,dezembro/2026
+São José dos Campos,Jardim Alvorada,casa,venda,5635.3,4775.0,6916.7,93,5.43,dezembro/2026
+São José dos Campos,Jardim Alvorada,casa,aluguel,25.5,24.0,37.8,17,5.43,dezembro/2026
+São José dos Campos,Jardim América,casa,venda,5333.3,4037.9,6847.2,120,5.92,dezembro/2026
+São José dos Campos,Jardim América,casa,aluguel,26.3,22.4,36.3,7,5.92,dezembro/2026
+São José dos Campos,Jardim Americano,casa,venda,2805.4,2008.1,4313.3,28,,dezembro/2026
+São José dos Campos,Jardim Anhembi,casa,venda,5400.0,3327.1,8050.8,17,,dezembro/2026
+São José dos Campos,Jardim Apolo,casa,venda,9333.3,8125.0,10526.3,65,6.03,dezembro/2026
+São José dos Campos,Jardim Apolo,casa,aluguel,46.9,39.4,55.6,16,6.03,dezembro/2026
+São José dos Campos,Jardim Apolo I,casa,venda,8866.7,8372.6,10370.7,19,,dezembro/2026
+São José dos Campos,Jardim Apolo II,casa,venda,9214.3,7947.0,10256.4,17,,dezembro/2026
+São José dos Campos,Jardim Aquárius,casa,venda,9222.6,7453.4,11408.1,162,5.48,dezembro/2026
+São José dos Campos,Jardim Aquárius,casa,aluguel,42.1,36.9,51.8,47,5.48,dezembro/2026
+São José dos Campos,Jardim Augusta,casa,venda,5355.3,3618.2,6109.0,35,7.17,dezembro/2026
+São José dos Campos,Jardim Augusta,casa,aluguel,32.0,25.7,40.9,6,7.17,dezembro/2026
+São José dos Campos,Jardim Bela Vista,casa,venda,3930.6,3225.8,5000.0,79,8.43,dezembro/2026
+São José dos Campos,Jardim Bela Vista,casa,aluguel,27.6,22.9,30.8,15,8.43,dezembro/2026
+São José dos Campos,Jardim Castanheira,casa,venda,3652.1,3269.7,3993.8,22,,dezembro/2026
+São José dos Campos,Jardim Colonial,casa,venda,3413.2,2298.8,4073.6,44,,dezembro/2026
+São José dos Campos,Jardim Colorado,casa,venda,3419.4,3084.4,3590.9,7,,dezembro/2026
+São José dos Campos,Jardim Cruzeiro do Sul,casa,venda,4062.5,3044.0,5087.6,39,6.62,dezembro/2026
+São José dos Campos,Jardim Cruzeiro do Sul,casa,aluguel,22.4,18.8,27.3,6,6.62,dezembro/2026
+São José dos Campos,Jardim da Granja,casa,venda,2625.0,2173.5,3777.5,24,12.39,dezembro/2026
+São José dos Campos,Jardim da Granja,casa,aluguel,27.1,22.9,31.1,8,12.39,dezembro/2026
+São José dos Campos,Jardim das Cerejeiras,casa,venda,3100.8,2491.0,3907.4,39,,dezembro/2026
+São José dos Campos,Jardim das Colinas,casa,venda,9364.0,7698.2,10714.3,197,4.91,dezembro/2026
+São José dos Campos,Jardim das Colinas,casa,aluguel,38.3,31.3,43.1,54,4.91,dezembro/2026
+São José dos Campos,Jardim das Flores,casa,venda,7000.0,5854.5,7939.0,91,,dezembro/2026
+São José dos Campos,Jardim das Indústrias,casa,venda,5559.7,4482.8,7053.6,477,6.78,dezembro/2026
+São José dos Campos,Jardim das Indústrias,casa,aluguel,31.4,26.1,37.9,74,6.78,dezembro/2026
+São José dos Campos,Jardim das Paineiras II,casa,venda,3066.7,2649.5,4300.0,11,,dezembro/2026
+São José dos Campos,Jardim Del Rey,casa,venda,4500.0,3553.5,5520.0,25,,dezembro/2026
+São José dos Campos,Jardim Diamante,casa,venda,2678.6,2134.4,5365.9,7,,dezembro/2026
+São José dos Campos,Jardim do Céu,casa,venda,4393.9,3666.7,5394.6,9,,dezembro/2026
+São José dos Campos,Jardim do Golfe,casa,venda,13432.8,12273.9,15565.9,111,6.29,dezembro/2026
+São José dos Campos,Jardim do Golfe,casa,aluguel,70.4,61.3,78.6,20,6.29,dezembro/2026
+São José dos Campos,Jardim do Golfe 3,casa,venda,15000.0,13136.9,17572.1,7,,dezembro/2026
+São José dos Campos,Jardim dos Bandeirantes,casa,venda,3571.4,2699.7,4489.6,47,,dezembro/2026
+São José dos Campos,Jardim Esplanada,casa,venda,6779.2,5303.1,8769.4,222,6.46,dezembro/2026
+São José dos Campos,Jardim Esplanada,casa,aluguel,36.5,29.1,46.7,56,6.46,dezembro/2026
+São José dos Campos,Jardim Esplanada do Sol,casa,venda,10575.8,9716.9,12363.1,11,4.58,dezembro/2026
+São José dos Campos,Jardim Esplanada do Sol,casa,aluguel,40.4,35.6,44.5,6,4.58,dezembro/2026
+São José dos Campos,Jardim Esplanada II,casa,venda,6360.0,5093.8,7142.9,97,6.94,dezembro/2026
+São José dos Campos,Jardim Esplanada II,casa,aluguel,36.8,25.5,45.0,25,6.94,dezembro/2026
+São José dos Campos,Jardim Estoril,casa,venda,4633.9,3549.0,5666.7,25,,dezembro/2026
+São José dos Campos,Jardim Guimarães,casa,venda,3150.0,2574.8,4966.3,8,,dezembro/2026
+São José dos Campos,Jardim Imperial,casa,venda,4000.0,2475.8,5667.0,40,,dezembro/2026
+São José dos Campos,Jardim Ismênia,casa,venda,4063.2,2971.0,5328.1,118,6.38,dezembro/2026
+São José dos Campos,Jardim Ismênia,casa,aluguel,21.6,18.3,28.3,17,6.38,dezembro/2026
+São José dos Campos,Jardim Itapoã,casa,venda,3142.8,2808.4,4397.8,18,,dezembro/2026
+São José dos Campos,Jardim Limoeiro,casa,venda,4240.0,3502.0,5296.2,39,,dezembro/2026
+São José dos Campos,Jardim Mariana I,casa,venda,3329.9,2897.1,3531.8,8,,dezembro/2026
+São José dos Campos,Jardim Mariana II,casa,venda,3471.4,2761.4,4396.2,35,,dezembro/2026
+São José dos Campos,Jardim Maringá,casa,venda,7961.8,5047.6,8482.1,9,,dezembro/2026
+São José dos Campos,Jardim Minas Gerais,casa,venda,4071.7,3240.5,4810.4,27,,dezembro/2026
+São José dos Campos,Jardim Morumbi,casa,venda,4000.0,3500.0,4772.7,13,,dezembro/2026
+São José dos Campos,Jardim Motorama,casa,venda,4226.5,2929.3,5496.0,53,,dezembro/2026
+São José dos Campos,Jardim Nova América,casa,venda,7977.2,6016.8,10110.7,19,5.84,dezembro/2026
+São José dos Campos,Jardim Nova América,casa,aluguel,38.8,33.3,54.7,9,5.84,dezembro/2026
+São José dos Campos,Jardim Nova Detroit,casa,venda,3147.1,2440.3,4640.0,29,,dezembro/2026
+São José dos Campos,Jardim Nova Flórida,casa,venda,3731.9,2665.3,4696.3,18,,dezembro/2026
+São José dos Campos,Jardim Nova Michigan,casa,venda,2477.8,2160.0,3651.5,7,,dezembro/2026
+São José dos Campos,Jardim Nova República,casa,venda,3910.0,2278.9,4674.0,18,,dezembro/2026
+São José dos Campos,Jardim Oriente,casa,venda,4584.7,3568.5,5934.9,118,7.35,dezembro/2026
+São José dos Campos,Jardim Oriente,casa,aluguel,28.1,20.8,34.7,8,7.35,dezembro/2026
+São José dos Campos,Jardim Oswaldo Cruz,casa,venda,3386.4,2800.0,4485.2,11,12.3,dezembro/2026
+São José dos Campos,Jardim Oswaldo Cruz,casa,aluguel,34.7,31.1,40.0,5,12.3,dezembro/2026
+São José dos Campos,Jardim Paraíso,casa,venda,5602.0,3818.9,7098.2,28,,dezembro/2026
+São José dos Campos,Jardim Paraíso do Sol,casa,venda,3150.0,2333.3,4111.1,41,,dezembro/2026
+São José dos Campos,Jardim Pararangaba,casa,venda,3928.6,2941.2,5303.0,61,,dezembro/2026
+São José dos Campos,Jardim Paulista,casa,venda,4144.4,2970.1,5459.1,96,9.09,dezembro/2026
+São José dos Campos,Jardim Paulista,casa,aluguel,31.4,27.3,40.0,17,9.09,dezembro/2026
+São José dos Campos,Jardim Petrópolis,casa,venda,5150.0,3917.7,5929.6,10,,dezembro/2026
+São José dos Campos,Jardim Portugal,casa,venda,4210.5,3546.7,5385.6,111,8.21,dezembro/2026
+São José dos Campos,Jardim Portugal,casa,aluguel,28.8,20.3,33.1,11,8.21,dezembro/2026
+São José dos Campos,Jardim Renata,casa,venda,5960.0,4977.8,7415.0,7,,dezembro/2026
+São José dos Campos,Jardim República,casa,venda,3432.0,2756.0,4444.4,21,,dezembro/2026
+São José dos Campos,Jardim Rodolfo,casa,venda,4603.6,3990.0,5262.6,22,,dezembro/2026
+São José dos Campos,Jardim San Marino,casa,venda,7944.3,6711.6,8912.8,20,6.01,dezembro/2026
+São José dos Campos,Jardim San Marino,casa,aluguel,39.8,35.8,57.2,5,6.01,dezembro/2026
+São José dos Campos,Jardim San Rafael,casa,venda,2633.3,2577.1,3309.4,5,,dezembro/2026
+São José dos Campos,Jardim Santa Hermínia,casa,venda,2777.8,2132.9,3345.7,7,,dezembro/2026
+São José dos Campos,Jardim Santa Inês,casa,venda,3636.4,2903.3,4960.0,39,,dezembro/2026
+São José dos Campos,Jardim Santa Inês I,casa,venda,3625.0,2724.2,4883.2,60,,dezembro/2026
+São José dos Campos,Jardim Santa Inês II,casa,venda,3880.4,2518.3,5313.7,44,,dezembro/2026
+São José dos Campos,Jardim Santa Inês III,casa,venda,3307.7,2785.1,4589.4,26,,dezembro/2026
+São José dos Campos,Jardim Santa Júlia,casa,venda,4174.8,3291.5,5853.5,95,7.27,dezembro/2026
+São José dos Campos,Jardim Santa Júlia,casa,aluguel,25.3,21.6,33.7,7,7.27,dezembro/2026
+São José dos Campos,Jardim Santa Luzia,casa,venda,3219.7,2393.7,4575.8,43,,dezembro/2026
+São José dos Campos,Jardim Santa Rosa,casa,venda,4705.9,3076.9,6125.0,9,,dezembro/2026
+São José dos Campos,Jardim Santo Onofre,casa,venda,3416.7,2643.1,4274.8,40,,dezembro/2026
+São José dos Campos,Jardim São Dimas,casa,venda,5553.4,4249.7,7789.0,34,5.86,dezembro/2026
+São José dos Campos,Jardim São Dimas,casa,aluguel,27.1,23.1,47.4,14,5.86,dezembro/2026
+São José dos Campos,Jardim São Jorge,casa,venda,2682.0,2431.2,3802.4,13,,dezembro/2026
+São José dos Campos,Jardim São José,casa,venda,2937.5,2165.6,4651.0,15,,dezembro/2026
+São José dos Campos,Jardim São José Centro,casa,venda,3966.7,3160.0,4816.0,5,,dezembro/2026
+São José dos Campos,Jardim São José Leste,casa,venda,3593.8,2006.2,4617.2,8,,dezembro/2026
+São José dos Campos,Jardim São Judas Tadeu,casa,venda,2994.7,2218.8,4257.5,52,,dezembro/2026
+São José dos Campos,Jardim São Leopoldo,casa,venda,3340.0,2721.9,4572.6,12,,dezembro/2026
+São José dos Campos,Jardim São Vicente,casa,venda,4083.3,3040.9,5160.0,29,,dezembro/2026
+São José dos Campos,Jardim Satélite,casa,venda,4857.1,3594.8,6570.2,333,7.66,dezembro/2026
+São José dos Campos,Jardim Satélite,casa,aluguel,31.0,22.7,36.6,69,7.66,dezembro/2026
+São José dos Campos,Jardim Souto,casa,venda,3416.1,2646.6,4029.4,27,,dezembro/2026
+São José dos Campos,Jardim Sul,casa,venda,4503.5,3454.7,5501.4,63,7.06,dezembro/2026
+São José dos Campos,Jardim Sul,casa,aluguel,26.5,22.0,29.0,5,7.06,dezembro/2026
+São José dos Campos,Jardim Telespark,casa,venda,3252.0,2048.4,3608.4,27,,dezembro/2026
+São José dos Campos,Jardim Terras do Sul,casa,venda,4347.8,3602.5,5135.1,69,,dezembro/2026
+São José dos Campos,Jardim Torrão de Ouro,casa,venda,3494.2,2877.4,5726.4,60,,dezembro/2026
+São José dos Campos,Jardim Uirá,casa,venda,3981.0,3364.7,5441.7,70,10.76,dezembro/2026
+São José dos Campos,Jardim Uirá,casa,aluguel,35.7,24.6,39.9,8,10.76,dezembro/2026
+São José dos Campos,Jardim Vale do Sol,casa,venda,4080.0,3200.8,5796.2,79,,dezembro/2026
+São José dos Campos,Jardim Valparaíba,casa,venda,3904.6,2988.8,5015.5,64,,dezembro/2026
+São José dos Campos,Jardim Veneza,casa,venda,3819.4,3602.9,5217.4,9,,dezembro/2026
+São José dos Campos,Locacao Casa,casa,venda,10240.3,8321.8,11794.0,14,,dezembro/2026
+São José dos Campos,Lotamento Floresta,casa,venda,8007.1,6638.3,8276.4,7,,dezembro/2026
+São José dos Campos,Loteamento Dunamis,casa,venda,4694.3,4068.2,4954.3,6,,dezembro/2026
+São José dos Campos,Loteamento Fazenda Ronda,casa,venda,6800.0,5560.0,7950.0,33,,dezembro/2026
+São José dos Campos,Loteamento Floresta,casa,venda,7291.1,6199.0,8075.9,100,,dezembro/2026
+São José dos Campos,Loteamento Jardim Helena,casa,venda,1923.1,1624.5,5932.2,9,,dezembro/2026
+São José dos Campos,Loteamento Portal Santa Inês,casa,venda,5717.3,5467.9,5866.1,6,,dezembro/2026
+São José dos Campos,Loteamento Residencial Vista Linda,casa,venda,5000.0,4035.5,5952.4,41,,dezembro/2026
+São José dos Campos,Loteamento Santa Edwiges,casa,venda,3214.3,2966.7,4078.7,15,,dezembro/2026
+São José dos Campos,Loteamento Terras Alpha,casa,venda,10562.9,9945.8,11463.9,34,,dezembro/2026
+São José dos Campos,Loteamento Verana,casa,venda,8750.1,7336.5,10074.7,20,,dezembro/2026
+São José dos Campos,Loteamento Vivant Urbanova,casa,venda,8159.7,7000.0,8974.4,37,,dezembro/2026
+São José dos Campos,Monte Castelo,casa,venda,3963.4,3015.9,5209.6,135,7.05,dezembro/2026
+São José dos Campos,Monte Castelo,casa,aluguel,23.3,21.1,28.7,15,7.05,dezembro/2026
+São José dos Campos,Morada do Fênix,casa,venda,5588.5,4307.3,5849.6,10,,dezembro/2026
+São José dos Campos,Morada do Sol,casa,venda,5563.6,3543.2,5931.1,10,,dezembro/2026
+São José dos Campos,Palmeiras de São José,casa,venda,4454.5,3765.1,5202.7,35,8.7,dezembro/2026
+São José dos Campos,Palmeiras de São José,casa,aluguel,32.3,26.5,44.1,10,8.7,dezembro/2026
+São José dos Campos,Parque dos Ipês,casa,venda,4272.7,3333.3,5800.0,37,,dezembro/2026
+São José dos Campos,Parque Industrial,casa,venda,4714.3,3427.6,6071.4,185,7.51,dezembro/2026
+São José dos Campos,Parque Industrial,casa,aluguel,29.5,22.5,33.9,8,7.51,dezembro/2026
+São José dos Campos,Parque Interlagos,casa,venda,3879.2,2846.4,4956.9,104,,dezembro/2026
+São José dos Campos,Parque Martim Cererê,casa,venda,3769.2,3200.0,4000.0,5,,dezembro/2026
+São José dos Campos,Parque Nova Esperança,casa,venda,3666.7,2889.7,5166.1,35,,dezembro/2026
+São José dos Campos,Parque Novo Horizonte,casa,venda,3181.0,2397.0,4995.8,86,,dezembro/2026
+São José dos Campos,Parque Residencial Aquarius,casa,venda,7111.1,5271.6,9000.0,69,7.04,dezembro/2026
+São José dos Campos,Parque Residencial Aquarius,casa,aluguel,41.7,35.7,54.3,15,7.04,dezembro/2026
+São José dos Campos,Parque Residencial Flamboyant,casa,venda,3478.8,2914.0,4475.0,32,,dezembro/2026
+São José dos Campos,Parque Santa Rita,casa,venda,2552.0,2165.4,2798.2,8,,dezembro/2026
+São José dos Campos,Portal de Minas,casa,venda,4356.4,3341.7,4872.7,20,,dezembro/2026
+São José dos Campos,Portal dos Passaros,casa,venda,5580.9,4510.2,6626.8,64,,dezembro/2026
+São José dos Campos,Portal Santa Inês,casa,venda,5915.5,5385.7,6012.8,9,,dezembro/2026
+São José dos Campos,Primavera 1A,casa,venda,1857.1,1484.0,2000.0,5,,dezembro/2026
+São José dos Campos,Primavera 1B,casa,venda,2741.6,2510.4,4951.2,6,,dezembro/2026
+São José dos Campos,Putim,casa,venda,6859.0,4642.9,8611.5,54,,dezembro/2026
+São José dos Campos,Quinta das Flores,casa,venda,6884.1,5511.0,10756.5,20,,dezembro/2026
+São José dos Campos,Recando dos Eucaliptos,casa,venda,8284.0,7550.0,9006.5,5,,dezembro/2026
+São José dos Campos,Recanto dos Eucaliptos,casa,venda,7041.7,5939.4,8241.8,145,6.07,dezembro/2026
+São José dos Campos,Recanto dos Eucaliptos,casa,aluguel,35.6,31.1,40.7,5,6.07,dezembro/2026
+São José dos Campos,Reserva Aruanã,casa,venda,7889.3,7351.5,9039.6,28,,dezembro/2026
+São José dos Campos,Reserva do Paratehy,casa,venda,11973.0,10789.8,12909.2,22,,dezembro/2026
+São José dos Campos,Reserva Ruda,casa,venda,7963.4,7427.5,8980.3,46,,dezembro/2026
+São José dos Campos,Residencial Alto dos Ypês,casa,venda,3040.0,2663.3,3610.4,7,,dezembro/2026
+São José dos Campos,Residencial Altos do Bosque,casa,venda,3960.0,3278.7,4699.9,28,,dezembro/2026
+São José dos Campos,Residencial Ana Maria,casa,venda,3885.1,3544.4,5755.5,38,,dezembro/2026
+São José dos Campos,Residencial Armando Moreira Righi,casa,venda,3666.7,2754.2,4589.2,43,,dezembro/2026
+São José dos Campos,Residencial Bosque dos Ipês,casa,venda,4558.7,3643.9,5967.0,171,6.45,dezembro/2026
+São José dos Campos,Residencial Bosque dos Ipês,casa,aluguel,24.5,19.2,33.9,11,6.45,dezembro/2026
+São José dos Campos,Residencial Cambuí,casa,venda,2874.1,2491.2,5142.8,8,,dezembro/2026
+São José dos Campos,Residencial de Ville,casa,venda,5161.2,4356.9,5983.4,26,,dezembro/2026
+São José dos Campos,Residencial Dom Bosco,casa,venda,3000.0,2347.7,3943.6,36,,dezembro/2026
+São José dos Campos,Residencial Dunamis,casa,venda,4698.3,3038.2,5000.0,18,,dezembro/2026
+São José dos Campos,Residencial Galo Branco,casa,venda,5157.1,2804.4,5924.3,10,,dezembro/2026
+São José dos Campos,Residencial Gazzo,casa,venda,4400.7,2994.3,5010.5,14,,dezembro/2026
+São José dos Campos,Residencial Jaguary,casa,venda,8499.8,7430.1,11546.1,7,,dezembro/2026
+São José dos Campos,Residencial Jatobá,casa,venda,3400.0,3086.4,4259.3,5,,dezembro/2026
+São José dos Campos,Residencial Pinheirinho dos Palmares II,casa,venda,2920.1,1896.2,4576.9,10,,dezembro/2026
+São José dos Campos,Residencial Planalto,casa,venda,4744.2,4230.8,6194.0,9,,dezembro/2026
+São José dos Campos,Residencial São Francisco,casa,venda,3933.3,2870.4,5000.0,41,,dezembro/2026
+São José dos Campos,Residencial Sol Nascente,casa,venda,3818.7,2800.7,4476.0,6,,dezembro/2026
+São José dos Campos,Residencial Tatetuba,casa,venda,5217.4,4132.1,6941.5,19,,dezembro/2026
+São José dos Campos,Residencial União,casa,venda,4000.0,3037.3,5196.0,123,8.94,dezembro/2026
+São José dos Campos,Residencial União,casa,aluguel,29.8,22.8,32.3,10,8.94,dezembro/2026
+São José dos Campos,Residencial Verana,casa,venda,8931.4,7666.7,9653.6,10,,dezembro/2026
+São José dos Campos,Ronda,casa,venda,7109.0,5020.0,7312.5,5,,dezembro/2026
+São José dos Campos,Santa Cecília II,casa,venda,5052.5,3319.4,5944.0,18,,dezembro/2026
+São José dos Campos,Santa Herminia,casa,venda,4551.5,3385.6,5041.1,8,,dezembro/2026
+São José dos Campos,Santana,casa,venda,3670.4,2866.7,4889.3,144,9.61,dezembro/2026
+São José dos Campos,Santana,casa,aluguel,29.4,25.4,32.3,10,9.61,dezembro/2026
+São José dos Campos,São José dos Campos,casa,venda,9933.7,8816.8,10959.6,10,,dezembro/2026
+São José dos Campos,São Judas Tadeu,casa,venda,5777.8,4403.8,6854.2,6,,dezembro/2026
+São José dos Campos,Setville,casa,venda,5167.4,4135.7,5652.9,26,,dezembro/2026
+São José dos Campos,Setville Altos de São José,casa,venda,4733.3,3607.0,5694.4,86,,dezembro/2026
+São José dos Campos,Terras Alpha,casa,venda,10714.3,10000.0,11410.8,21,,dezembro/2026
+São José dos Campos,Terras Alpha - Urbanova,casa,venda,10703.3,10356.0,11111.1,13,,dezembro/2026
+São José dos Campos,Torrão de Ouro,casa,venda,7330.5,4956.1,8640.8,6,,dezembro/2026
+São José dos Campos,Urbanona,casa,venda,9717.9,7777.8,12104.0,9,,dezembro/2026
+São José dos Campos,Urbanova,casa,venda,9166.7,7202.2,11263.7,1171,5.98,dezembro/2026
+São José dos Campos,Urbanova,casa,aluguel,45.7,37.2,59.3,208,5.98,dezembro/2026
+São José dos Campos,Urbanova I,casa,venda,8000.0,6234.2,8881.1,36,,dezembro/2026
+São José dos Campos,Urbanova II,casa,venda,6503.1,5889.6,7428.6,17,,dezembro/2026
+São José dos Campos,Urbanova III,casa,venda,6809.4,4386.6,9613.0,20,,dezembro/2026
+São José dos Campos,Urbanova IV-A,casa,venda,8073.6,7213.3,8642.9,16,,dezembro/2026
+São José dos Campos,Urbanova V,casa,venda,7560.6,6614.6,8998.5,35,,dezembro/2026
+São José dos Campos,Urbanova VI,casa,venda,8476.0,7404.2,9571.4,20,6.61,dezembro/2026
+São José dos Campos,Urbanova VI,casa,aluguel,46.7,41.0,50.0,5,6.61,dezembro/2026
+São José dos Campos,Urbanova VII,casa,venda,8841.3,7500.0,10000.0,100,,dezembro/2026
+São José dos Campos,Vereda dos Campos,casa,venda,7679.1,7136.6,8328.1,22,,dezembro/2026
+São José dos Campos,Vila Adyana,casa,venda,9230.8,7414.4,11392.4,33,5.72,dezembro/2026
+São José dos Campos,Vila Adyana,casa,aluguel,44.0,40.5,49.6,30,5.72,dezembro/2026
+São José dos Campos,Vila Betânia,casa,venda,6349.4,5077.4,7683.0,52,9.15,dezembro/2026
+São José dos Campos,Vila Betânia,casa,aluguel,48.4,38.5,67.2,16,9.15,dezembro/2026
+São José dos Campos,Vila das Flores,casa,venda,4240.0,3649.8,5323.9,39,,dezembro/2026
+São José dos Campos,Vila Ema,casa,venda,8269.2,6081.1,10483.9,57,6.28,dezembro/2026
+São José dos Campos,Vila Ema,casa,aluguel,43.3,32.9,49.8,22,6.28,dezembro/2026
+São José dos Campos,Vila Ester,casa,venda,4298.5,3322.2,4845.8,24,,dezembro/2026
+São José dos Campos,Vila Guaianazes,casa,venda,6977.0,6720.5,9010.5,7,,dezembro/2026
+São José dos Campos,Vila Industrial,casa,venda,4687.5,3750.0,6215.2,129,5.43,dezembro/2026
+São José dos Campos,Vila Industrial,casa,aluguel,21.2,13.6,23.6,6,5.43,dezembro/2026
+São José dos Campos,Vila Iracema,casa,venda,3490.0,2267.9,4992.6,8,,dezembro/2026
+São José dos Campos,Vila Jaci,casa,venda,4173.8,3575.4,4654.0,6,,dezembro/2026
+São José dos Campos,Vila Maria,casa,venda,3424.1,2518.6,4338.8,58,8.1,dezembro/2026
+São José dos Campos,Vila Maria,casa,aluguel,23.1,19.8,25.9,11,8.1,dezembro/2026
+São José dos Campos,Vila Monterrey,casa,venda,5432.7,2088.2,6376.9,9,,dezembro/2026
+São José dos Campos,Vila Nair,casa,venda,3236.4,2736.7,4403.2,30,,dezembro/2026
+São José dos Campos,Vila Paiva,casa,venda,5494.3,2558.6,6899.6,16,,dezembro/2026
+São José dos Campos,Vila Rangel,casa,venda,4418.5,3039.0,6475.0,6,,dezembro/2026
+São José dos Campos,Vila Rossi,casa,venda,3190.0,2505.5,4652.1,11,,dezembro/2026
+São José dos Campos,Vila Rubi,casa,aluguel,36.8,31.5,48.3,12,,dezembro/2026
+São José dos Campos,Vila Santa Helena,casa,venda,4115.4,3553.3,6750.0,5,,dezembro/2026
+São José dos Campos,Vila São Benedito,casa,venda,3244.1,2040.5,3750.0,5,,dezembro/2026
+São José dos Campos,Vila São Bento,casa,venda,4021.9,3314.1,5747.8,23,,dezembro/2026
+São José dos Campos,Vila São Geraldo,casa,venda,4500.0,3953.5,5294.1,49,,dezembro/2026
+São José dos Campos,Vila São Pedro,casa,venda,2901.8,2488.8,4688.5,11,,dezembro/2026
+São José dos Campos,Vila Sinhá,casa,venda,2500.0,1880.0,2839.8,7,,dezembro/2026
+São José dos Campos,Vila Tatetuba,casa,venda,4240.0,2893.7,4793.2,51,,dezembro/2026
+São José dos Campos,Vila Tesouro,casa,venda,3773.0,3065.6,4867.6,72,,dezembro/2026
+São José dos Campos,Vila Unidos,casa,venda,3400.3,3250.0,3563.5,11,,dezembro/2026
+São José dos Campos,Vista Verde,casa,venda,4818.2,3919.5,6404.7,23,,dezembro/2026
+São José dos Campos,Vivant Urbanova,casa,venda,8586.2,7847.0,9925.1,9,,dezembro/2026
+São José dos Campos,Alto da Ponte,apartamento,venda,5935.3,4879.7,6375.0,12,,dezembro/2026
+São José dos Campos,Alto dos Ypes,apartamento,venda,6667.3,6538.7,6696.9,5,,dezembro/2026
+São José dos Campos,Altos da Vila Paiva,apartamento,venda,6039.9,5881.5,6330.1,6,,dezembro/2026
+São José dos Campos,Altos do Esplanada,apartamento,venda,12371.1,10562.1,14409.5,67,7.76,dezembro/2026
+São José dos Campos,Altos do Esplanada,apartamento,aluguel,80.0,60.0,89.2,33,7.76,dezembro/2026
+São José dos Campos,Aquarius,apartamento,venda,12923.1,11649.7,13788.9,15,,dezembro/2026
+São José dos Campos,Bairro da Floresta,apartamento,venda,9368.9,8734.3,9547.1,10,,dezembro/2026
+São José dos Campos,Bom Retiro,apartamento,venda,5106.4,4513.9,5552.4,19,7.07,dezembro/2026
+São José dos Campos,Bom Retiro,apartamento,aluguel,30.1,24.2,36.4,10,7.07,dezembro/2026
+São José dos Campos,Bosque dos Eucaliptos,apartamento,venda,6679.8,5350.2,8234.3,166,6.61,dezembro/2026
+São José dos Campos,Bosque dos Eucaliptos,apartamento,aluguel,36.8,31.0,43.6,72,6.61,dezembro/2026
+São José dos Campos,Cajuru,apartamento,venda,4222.2,3798.0,4250.0,5,,dezembro/2026
+São José dos Campos,Campos de São José,apartamento,venda,3710.0,3104.5,4131.5,14,,dezembro/2026
+São José dos Campos,Centro,apartamento,venda,6122.6,5123.5,7376.7,210,7.49,dezembro/2026
+São José dos Campos,Centro,apartamento,aluguel,38.2,30.6,49.2,127,7.49,dezembro/2026
+São José dos Campos,Chácara dos Eucalíptos,apartamento,venda,6111.9,5225.0,7023.8,12,,dezembro/2026
+São José dos Campos,Chácaras Pousada do Vale,apartamento,venda,3700.0,3515.0,4773.5,7,,dezembro/2026
+São José dos Campos,Chácaras São José,apartamento,venda,6311.8,5881.1,6708.3,6,6.94,dezembro/2026
+São José dos Campos,Chácaras São José,apartamento,aluguel,36.5,33.8,43.2,5,6.94,dezembro/2026
+São José dos Campos,Churrasqueira Na Sacada 2 Quartos Parque Industrial,apartamento,venda,8493.6,8248.1,9376.0,7,,dezembro/2026
+São José dos Campos,Cidade Morumbi,apartamento,venda,5961.5,5187.9,7044.1,57,7.13,dezembro/2026
+São José dos Campos,Cidade Morumbi,apartamento,aluguel,35.4,30.6,41.2,21,7.13,dezembro/2026
+São José dos Campos,Cidade Vista Verde,apartamento,venda,6176.5,4732.1,8888.9,57,6.47,dezembro/2026
+São José dos Campos,Cidade Vista Verde,apartamento,aluguel,33.3,26.5,38.9,13,6.47,dezembro/2026
+São José dos Campos,Conjunto Residencial 31 de Março,apartamento,venda,9350.6,7767.0,9675.3,5,,dezembro/2026
+São José dos Campos,Conjunto Residencial Flamboyant,apartamento,venda,6581.7,5864.9,7191.0,10,,dezembro/2026
+São José dos Campos,Conjunto Residencial Galo Branco,apartamento,venda,4701.1,4102.5,5317.7,16,,dezembro/2026
+São José dos Campos,Conjunto Residencial Trinta e Um de Março,apartamento,venda,7709.1,6493.6,9162.3,139,6.24,dezembro/2026
+São José dos Campos,Conjunto Residencial Trinta e Um de Março,apartamento,aluguel,40.1,36.8,45.8,60,6.24,dezembro/2026
+São José dos Campos,Eugênio de Mello,apartamento,venda,6350.0,4304.3,6808.5,5,,dezembro/2026
+São José dos Campos,Floradas de São José,apartamento,venda,7525.5,6461.7,8848.7,114,6.41,dezembro/2026
+São José dos Campos,Floradas de São José,apartamento,aluguel,40.2,35.3,44.5,55,6.41,dezembro/2026
+São José dos Campos,Floresta,apartamento,venda,9033.1,7402.9,10023.8,8,,dezembro/2026
+São José dos Campos,Jardim Alvorada,apartamento,venda,10319.0,8276.0,13058.7,70,5.81,dezembro/2026
+São José dos Campos,Jardim Alvorada,apartamento,aluguel,50.0,41.6,58.5,40,5.81,dezembro/2026
+São José dos Campos,Jardim América,apartamento,venda,6595.7,5315.0,8143.6,187,6.88,dezembro/2026
+São José dos Campos,Jardim América,apartamento,aluguel,37.8,31.7,43.7,100,6.88,dezembro/2026
+São José dos Campos,Jardim Americano,apartamento,venda,5665.4,5197.1,6236.3,26,8.64,dezembro/2026
+São José dos Campos,Jardim Americano,apartamento,aluguel,40.8,38.4,45.2,16,8.64,dezembro/2026
+São José dos Campos,Jardim Anhembi,apartamento,venda,6761.6,6135.0,7431.2,15,7.08,dezembro/2026
+São José dos Campos,Jardim Anhembi,apartamento,aluguel,39.9,35.4,42.7,6,7.08,dezembro/2026
+São José dos Campos,Jardim Aparecida,apartamento,venda,7725.0,6651.8,8300.5,8,8.64,dezembro/2026
+São José dos Campos,Jardim Aparecida,apartamento,aluguel,55.6,50.8,56.1,6,8.64,dezembro/2026
+São José dos Campos,Jardim Apolo,apartamento,venda,10122.7,8285.7,12500.0,149,5.88,dezembro/2026
+São José dos Campos,Jardim Apolo,apartamento,aluguel,49.6,43.0,55.6,62,5.88,dezembro/2026
+São José dos Campos,Jardim Apolo I,apartamento,venda,12733.3,8461.5,14583.3,21,4.71,dezembro/2026
+São José dos Campos,Jardim Apolo I,apartamento,aluguel,50.0,41.7,66.0,9,4.71,dezembro/2026
+São José dos Campos,Jardim Apolo II,apartamento,venda,9711.3,8800.0,11023.6,21,5.71,dezembro/2026
+São José dos Campos,Jardim Apolo II,apartamento,aluguel,46.2,42.4,48.2,18,5.71,dezembro/2026
+São José dos Campos,Jardim Aquárius,apartamento,venda,11447.4,9230.8,14025.5,612,5.62,dezembro/2026
+São José dos Campos,Jardim Aquárius,apartamento,aluguel,53.6,44.6,67.9,404,5.62,dezembro/2026
+São José dos Campos,Jardim Augusta,apartamento,venda,8653.8,7234.5,10824.6,83,6.73,dezembro/2026
+São José dos Campos,Jardim Augusta,apartamento,aluguel,48.5,40.6,55.5,52,6.73,dezembro/2026
+São José dos Campos,Jardim Bela Vista,apartamento,venda,5887.8,5163.6,6868.7,42,6.11,dezembro/2026
+São José dos Campos,Jardim Bela Vista,apartamento,aluguel,30.0,22.2,34.9,27,6.11,dezembro/2026
+São José dos Campos,Jardim Castanheira,apartamento,venda,7249.8,6551.1,7418.1,5,,dezembro/2026
+São José dos Campos,Jardim Colonial,apartamento,venda,5980.4,4815.5,6698.7,19,7.42,dezembro/2026
+São José dos Campos,Jardim Colonial,apartamento,aluguel,37.0,36.5,38.0,9,7.42,dezembro/2026
+São José dos Campos,Jardim Copacabana,apartamento,venda,6589.3,5898.0,7151.3,20,8.61,dezembro/2026
+São José dos Campos,Jardim Copacabana,apartamento,aluguel,47.3,42.3,54.1,18,8.61,dezembro/2026
+São José dos Campos,Jardim Cruzeiro do Sul,apartamento,venda,7227.6,6825.9,7496.2,6,,dezembro/2026
+São José dos Campos,Jardim das Cerejeiras,apartamento,venda,5920.6,5278.6,6998.7,14,,dezembro/2026
+São José dos Campos,Jardim das Colinas,apartamento,venda,12355.2,10000.0,14902.0,185,5.18,dezembro/2026
+São José dos Campos,Jardim das Colinas,apartamento,aluguel,53.3,44.6,64.3,121,5.18,dezembro/2026
+São José dos Campos,Jardim das Indústrias,apartamento,venda,8455.9,6756.0,10245.5,190,6.43,dezembro/2026
+São José dos Campos,Jardim das Indústrias,apartamento,aluguel,45.3,38.3,53.3,106,6.43,dezembro/2026
+São José dos Campos,Jardim das Paineiras I,apartamento,venda,5888.9,4805.9,6843.9,17,5.26,dezembro/2026
+São José dos Campos,Jardim das Paineiras I,apartamento,aluguel,25.8,23.7,28.2,6,5.26,dezembro/2026
+São José dos Campos,Jardim das Paineiras II,apartamento,venda,4816.3,4214.3,6188.4,12,,dezembro/2026
+São José dos Campos,Jardim Del Rey,apartamento,venda,6934.5,6446.4,7449.4,6,,dezembro/2026
+São José dos Campos,Jardim dos Bandeirantes,apartamento,venda,5740.0,5254.5,5965.5,8,,dezembro/2026
+São José dos Campos,Jardim Esplanada,apartamento,venda,10778.1,8333.3,12545.6,168,5.86,dezembro/2026
+São José dos Campos,Jardim Esplanada,apartamento,aluguel,52.6,41.8,71.3,127,5.86,dezembro/2026
+São José dos Campos,Jardim Esplanada II,apartamento,venda,11136.7,9149.4,12849.3,92,6.51,dezembro/2026
+São José dos Campos,Jardim Esplanada II,apartamento,aluguel,60.4,50.2,81.9,72,6.51,dezembro/2026
+São José dos Campos,Jardim Estoril,apartamento,venda,7929.0,7170.5,8954.8,40,5.81,dezembro/2026
+São José dos Campos,Jardim Estoril,apartamento,aluguel,38.4,37.0,39.2,10,5.81,dezembro/2026
+São José dos Campos,Jardim Fátima,apartamento,venda,9388.2,7974.7,13218.4,9,,dezembro/2026
+São José dos Campos,Jardim Imperial,apartamento,venda,6323.3,5150.8,6876.1,8,,dezembro/2026
+São José dos Campos,Jardim Ismênia,apartamento,venda,6696.4,5851.1,7520.0,61,7.96,dezembro/2026
+São José dos Campos,Jardim Ismênia,apartamento,aluguel,44.4,40.5,50.0,23,7.96,dezembro/2026
+São José dos Campos,Jardim Limoeiro,apartamento,venda,7194.8,6491.8,9023.1,6,,dezembro/2026
+São José dos Campos,Jardim Maringá,apartamento,venda,12002.0,11659.9,13496.1,6,,dezembro/2026
+São José dos Campos,Jardim Minas Gerais,apartamento,venda,3723.5,3271.7,4885.9,12,,dezembro/2026
+São José dos Campos,Jardim Morumbi,apartamento,venda,6935.7,6238.8,7751.5,8,,dezembro/2026
+São José dos Campos,Jardim Motorama,apartamento,venda,6216.2,5468.3,6600.0,11,5.64,dezembro/2026
+São José dos Campos,Jardim Motorama,apartamento,aluguel,29.2,25.4,33.8,6,5.64,dezembro/2026
+São José dos Campos,Jardim Nova América,apartamento,venda,6751.3,5839.9,6875.0,5,,dezembro/2026
+São José dos Campos,Jardim Nova Michigan,apartamento,venda,5688.9,4998.8,6721.6,26,6.03,dezembro/2026
+São José dos Campos,Jardim Nova Michigan,apartamento,aluguel,28.6,22.9,32.5,13,6.03,dezembro/2026
+São José dos Campos,Jardim Oriente,apartamento,venda,7662.7,6202.4,8903.6,102,6.78,dezembro/2026
+São José dos Campos,Jardim Oriente,apartamento,aluguel,43.3,37.9,50.0,45,6.78,dezembro/2026
+São José dos Campos,Jardim Oswaldo Cruz,apartamento,venda,11043.5,9158.0,12444.2,68,6.33,dezembro/2026
+São José dos Campos,Jardim Oswaldo Cruz,apartamento,aluguel,58.3,47.1,66.5,31,6.33,dezembro/2026
+São José dos Campos,Jardim Paraíso,apartamento,venda,8370.8,6911.1,9479.6,43,5.89,dezembro/2026
+São José dos Campos,Jardim Paraíso,apartamento,aluguel,41.1,33.7,46.3,18,5.89,dezembro/2026
+São José dos Campos,Jardim Paraíso do Sol,apartamento,venda,4361.1,3932.3,5254.3,16,,dezembro/2026
+São José dos Campos,Jardim Paulista,apartamento,venda,7153.3,5922.6,8211.4,60,6.44,dezembro/2026
+São José dos Campos,Jardim Paulista,apartamento,aluguel,38.4,32.4,43.1,36,6.44,dezembro/2026
+São José dos Campos,Jardim Petrópolis,apartamento,venda,9081.3,7619.7,9960.9,26,5.33,dezembro/2026
+São José dos Campos,Jardim Petrópolis,apartamento,aluguel,40.3,36.8,47.7,17,5.33,dezembro/2026
+São José dos Campos,Jardim Portugal,apartamento,venda,7287.1,5966.6,9244.3,22,6.24,dezembro/2026
+São José dos Campos,Jardim Portugal,apartamento,aluguel,37.9,35.4,41.7,5,6.24,dezembro/2026
+São José dos Campos,Jardim San Marino,apartamento,venda,8532.9,7301.6,9285.7,29,5.96,dezembro/2026
+São José dos Campos,Jardim San Marino,apartamento,aluguel,42.4,39.1,45.1,8,5.96,dezembro/2026
+São José dos Campos,Jardim Santa Inês,apartamento,venda,6536.7,5150.0,7419.9,16,,dezembro/2026
+São José dos Campos,Jardim Santa Inês II,apartamento,venda,6625.0,5264.7,6999.3,27,,dezembro/2026
+São José dos Campos,Jardim Santa Inês III,apartamento,venda,5051.0,4756.1,5542.6,22,,dezembro/2026
+São José dos Campos,Jardim Santa Júlia,apartamento,venda,5527.8,5138.0,6500.9,18,,dezembro/2026
+São José dos Campos,Jardim Santa Luzia,apartamento,aluguel,29.3,26.5,33.1,6,,dezembro/2026
+São José dos Campos,Jardim São Dimas,apartamento,venda,7355.3,5994.1,8860.8,189,7.75,dezembro/2026
+São José dos Campos,Jardim São Dimas,apartamento,aluguel,47.5,37.3,56.2,122,7.75,dezembro/2026
+São José dos Campos,Jardim São José,apartamento,venda,4895.8,4408.3,5421.2,12,6.13,dezembro/2026
+São José dos Campos,Jardim São José,apartamento,aluguel,25.0,22.2,31.1,9,6.13,dezembro/2026
+São José dos Campos,Jardim São José II,apartamento,aluguel,25.0,21.8,27.0,6,,dezembro/2026
+São José dos Campos,Jardim São José Leste,apartamento,venda,4397.3,2795.8,4546.2,6,6.74,dezembro/2026
+São José dos Campos,Jardim São José Leste,apartamento,aluguel,24.7,22.4,29.6,6,6.74,dezembro/2026
+São José dos Campos,Jardim São Judas Tadeu,apartamento,venda,5250.0,4817.7,5912.7,23,,dezembro/2026
+São José dos Campos,Jardim São Leopoldo,apartamento,venda,5562.5,4945.5,6491.1,11,,dezembro/2026
+São José dos Campos,Jardim São Vicente,apartamento,venda,6481.5,5568.6,7800.0,25,5.44,dezembro/2026
+São José dos Campos,Jardim São Vicente,apartamento,aluguel,29.4,27.7,36.9,7,5.44,dezembro/2026
+São José dos Campos,Jardim Satélite,apartamento,venda,8155.8,6541.7,9850.3,277,6.87,dezembro/2026
+São José dos Campos,Jardim Satélite,apartamento,aluguel,46.7,37.7,57.5,145,6.87,dezembro/2026
+São José dos Campos,Jardim Souto,apartamento,venda,7222.2,6643.8,8548.4,13,7.11,dezembro/2026
+São José dos Campos,Jardim Souto,apartamento,aluguel,42.8,39.4,47.9,6,7.11,dezembro/2026
+São José dos Campos,Jardim Sul,apartamento,venda,7679.5,6400.0,8720.6,104,6.53,dezembro/2026
+São José dos Campos,Jardim Sul,apartamento,aluguel,41.8,34.7,48.0,49,6.53,dezembro/2026
+São José dos Campos,Jardim Terras do Sul,apartamento,venda,5618.3,4488.0,6346.8,32,8.29,dezembro/2026
+São José dos Campos,Jardim Terras do Sul,apartamento,aluguel,38.8,34.0,40.1,8,8.29,dezembro/2026
+São José dos Campos,Jardim Topázio,apartamento,venda,7252.8,5018.0,8646.4,22,7.84,dezembro/2026
+São José dos Campos,Jardim Topázio,apartamento,aluguel,47.4,44.2,50.3,10,7.84,dezembro/2026
+São José dos Campos,Jardim Torrão de Ouro,apartamento,venda,5729.2,4913.1,6479.5,15,,dezembro/2026
+São José dos Campos,Jardim Uirá,apartamento,venda,7297.3,6000.0,8277.8,21,5.99,dezembro/2026
+São José dos Campos,Jardim Uirá,apartamento,aluguel,36.4,36.3,38.6,9,5.99,dezembro/2026
+São José dos Campos,Jardim Vale do Sol,apartamento,venda,6666.7,6058.1,8086.3,27,7.11,dezembro/2026
+São José dos Campos,Jardim Vale do Sol,apartamento,aluguel,39.5,36.1,48.1,17,7.11,dezembro/2026
+São José dos Campos,Jardim Valparaíba,apartamento,venda,5393.3,4405.3,6466.5,11,,dezembro/2026
+São José dos Campos,Jardim Veneza,apartamento,venda,7555.6,6590.2,9214.9,26,6.15,dezembro/2026
+São José dos Campos,Jardim Veneza,apartamento,aluguel,38.7,35.2,48.2,18,6.15,dezembro/2026
+São José dos Campos,Loteamento Floresta,apartamento,venda,9511.4,8574.5,10928.6,14,5.65,dezembro/2026
+São José dos Campos,Loteamento Floresta,apartamento,aluguel,44.8,40.3,48.0,13,5.65,dezembro/2026
+São José dos Campos,Loteamento Residencial Vista Linda,apartamento,venda,8893.3,7932.1,10042.8,15,,dezembro/2026
+São José dos Campos,Loteamento Terra Brasilis,apartamento,venda,6260.9,5851.4,6796.6,15,6.67,dezembro/2026
+São José dos Campos,Loteamento Terra Brasilis,apartamento,aluguel,34.8,32.0,40.1,7,6.67,dezembro/2026
+São José dos Campos,Loteamento Urbanova II,apartamento,venda,9459.9,8894.7,9912.9,8,,dezembro/2026
+São José dos Campos,Monte Castelo,apartamento,venda,6465.5,5196.1,7466.7,81,7.59,dezembro/2026
+São José dos Campos,Monte Castelo,apartamento,aluguel,40.9,36.0,46.0,62,7.59,dezembro/2026
+São José dos Campos,Morada do Fênix,apartamento,venda,5519.6,5093.1,5833.3,6,,dezembro/2026
+São José dos Campos,Nossa Senhora do Bom Retiro,apartamento,venda,5555.6,5281.6,5641.4,7,,dezembro/2026
+São José dos Campos,Novo Horizonte,apartamento,venda,6547.6,5200.0,6904.8,5,,dezembro/2026
+São José dos Campos,Palmeiras de São José,apartamento,venda,7971.5,6795.7,9670.1,84,6.67,dezembro/2026
+São José dos Campos,Palmeiras de São José,apartamento,aluguel,44.3,38.3,51.6,52,6.67,dezembro/2026
+São José dos Campos,Parque dos Ipês,apartamento,venda,4706.4,3657.1,7844.5,22,10.71,dezembro/2026
+São José dos Campos,Parque dos Ipês,apartamento,aluguel,42.0,40.4,44.4,8,10.71,dezembro/2026
+São José dos Campos,Parque Industrial,apartamento,venda,8130.3,6855.4,9490.9,234,6.63,dezembro/2026
+São José dos Campos,Parque Industrial,apartamento,aluguel,44.9,38.3,52.2,125,6.63,dezembro/2026
+São José dos Campos,Parque Interlagos,apartamento,venda,6418.3,5723.4,6886.1,14,5.4,dezembro/2026
+São José dos Campos,Parque Interlagos,apartamento,aluguel,28.9,23.6,31.5,9,5.4,dezembro/2026
+São José dos Campos,Parque Nova Esperança,apartamento,venda,5055.6,4546.8,5767.0,18,7.86,dezembro/2026
+São José dos Campos,Parque Nova Esperança,apartamento,aluguel,33.1,29.9,34.9,6,7.86,dezembro/2026
+São José dos Campos,Parque Novo Horizonte,apartamento,venda,6008.8,4875.0,7007.5,28,5.57,dezembro/2026
+São José dos Campos,Parque Novo Horizonte,apartamento,aluguel,27.9,25.6,42.3,9,5.57,dezembro/2026
+São José dos Campos,Parque Residencial Aquarius,apartamento,venda,10993.0,9069.2,13171.4,266,5.57,dezembro/2026
+São José dos Campos,Parque Residencial Aquarius,apartamento,aluguel,51.0,44.3,62.5,258,5.57,dezembro/2026
+São José dos Campos,Parque Residencial Flamboyant,apartamento,venda,6481.5,5896.6,7692.3,77,7.92,dezembro/2026
+São José dos Campos,Parque Residencial Flamboyant,apartamento,aluguel,42.8,35.6,50.0,82,7.92,dezembro/2026
+São José dos Campos,Putim,apartamento,venda,5638.3,5555.6,6063.8,5,,dezembro/2026
+São José dos Campos,Reserva Vale Real,apartamento,venda,7691.3,7317.3,8118.9,6,7.16,dezembro/2026
+São José dos Campos,Reserva Vale Real,apartamento,aluguel,45.9,45.0,46.4,6,7.16,dezembro/2026
+São José dos Campos,Residencial Bosque dos Ipês,apartamento,venda,6825.4,6194.2,7541.7,26,7.31,dezembro/2026
+São José dos Campos,Residencial Bosque dos Ipês,apartamento,aluguel,41.6,35.5,51.9,8,7.31,dezembro/2026
+São José dos Campos,Residencial Dom Bosco,apartamento,venda,5174.6,4872.4,5500.0,8,,dezembro/2026
+São José dos Campos,Residencial Frei Galvão,apartamento,venda,5401.6,4990.6,5828.5,14,5.93,dezembro/2026
+São José dos Campos,Residencial Frei Galvão,apartamento,aluguel,26.7,24.9,28.4,8,5.93,dezembro/2026
+São José dos Campos,Residencial Gazzo,apartamento,aluguel,40.0,36.5,41.7,5,,dezembro/2026
+São José dos Campos,Residencial Tatetuba,apartamento,venda,4769.2,4731.3,5333.3,9,,dezembro/2026
+São José dos Campos,Royal Park,apartamento,venda,13412.7,12008.0,15354.2,76,5.49,dezembro/2026
+São José dos Campos,Royal Park,apartamento,aluguel,61.4,53.4,79.1,26,5.49,dezembro/2026
+São José dos Campos,Santana,apartamento,venda,7784.2,6785.3,8786.3,68,5.1,dezembro/2026
+São José dos Campos,Santana,apartamento,aluguel,33.1,30.8,34.4,21,5.1,dezembro/2026
+São José dos Campos,Setville Altos de São José,apartamento,venda,6642.9,4976.7,8181.8,5,,dezembro/2026
+São José dos Campos,Splendor Blue,apartamento,venda,10512.8,9871.8,11474.4,5,,dezembro/2026
+São José dos Campos,Terra Brasilis,apartamento,venda,6354.2,5912.6,6765.2,6,,dezembro/2026
+São José dos Campos,Urbanova,apartamento,venda,9134.7,8027.5,10297.0,153,6.17,dezembro/2026
+São José dos Campos,Urbanova,apartamento,aluguel,47.0,42.7,51.9,76,6.17,dezembro/2026
+São José dos Campos,Urbanova II,apartamento,venda,8285.7,7333.3,8807.3,5,,dezembro/2026
+São José dos Campos,Urbanova V,apartamento,venda,8830.6,8363.4,9557.0,10,5.86,dezembro/2026
+São José dos Campos,Urbanova V,apartamento,aluguel,43.1,42.9,44.6,5,5.86,dezembro/2026
+São José dos Campos,Urbanova VI,apartamento,venda,8660.0,7933.4,9135.4,8,7.21,dezembro/2026
+São José dos Campos,Urbanova VI,apartamento,aluguel,52.0,47.9,60.8,10,7.21,dezembro/2026
+São José dos Campos,Varanda Gourmet 2 Quartos Parque Industrial,apartamento,venda,8207.8,7759.5,8475.8,6,,dezembro/2026
+São José dos Campos,Vila Adriana,apartamento,venda,4647.9,3967.5,4931.1,7,,dezembro/2026
+São José dos Campos,Vila Adyana,apartamento,venda,9044.6,7082.1,11812.0,294,5.89,dezembro/2026
+São José dos Campos,Vila Adyana,apartamento,aluguel,44.4,34.7,57.9,127,5.89,dezembro/2026
+São José dos Campos,Vila Alexandrina,apartamento,venda,6625.0,6551.7,6940.3,5,,dezembro/2026
+São José dos Campos,Vila Amélia,apartamento,venda,7111.0,6077.0,7520.0,6,,dezembro/2026
+São José dos Campos,Vila Betânia,apartamento,venda,7551.8,6333.3,8616.5,76,5.93,dezembro/2026
+São José dos Campos,Vila Betânia,apartamento,aluguel,37.3,27.9,43.4,18,5.93,dezembro/2026
+São José dos Campos,Vila Cardoso,apartamento,venda,7500.0,6781.9,7910.8,15,6.72,dezembro/2026
+São José dos Campos,Vila Cardoso,apartamento,aluguel,42.0,38.0,42.9,12,6.72,dezembro/2026
+São José dos Campos,Vila das Flores,apartamento,venda,7384.9,6581.0,7979.4,6,,dezembro/2026
+São José dos Campos,Vila Ema,apartamento,venda,10416.7,8333.3,12322.8,377,5.93,dezembro/2026
+São José dos Campos,Vila Ema,apartamento,aluguel,51.5,42.3,64.1,175,5.93,dezembro/2026
+São José dos Campos,Vila Guaianazes,apartamento,venda,8532.4,6470.0,10250.0,15,,dezembro/2026
+São José dos Campos,Vila Industrial,apartamento,venda,7701.7,5975.3,9294.8,102,7.03,dezembro/2026
+São José dos Campos,Vila Industrial,apartamento,aluguel,45.1,36.9,53.1,56,7.03,dezembro/2026
+São José dos Campos,Vila Iracema,apartamento,venda,5975.6,5207.4,6813.4,32,,dezembro/2026
+São José dos Campos,Vila Jaci,apartamento,aluguel,40.0,35.5,51.0,7,,dezembro/2026
+São José dos Campos,Vila Maria,apartamento,venda,7258.1,6328.1,8998.3,37,5.67,dezembro/2026
+São José dos Campos,Vila Maria,apartamento,aluguel,34.3,32.1,45.4,8,5.67,dezembro/2026
+São José dos Campos,Vila Nair,apartamento,venda,4272.7,4000.0,4500.0,5,,dezembro/2026
+São José dos Campos,Vila Rangel,apartamento,venda,6197.9,5402.5,7197.3,16,,dezembro/2026
+São José dos Campos,Vila Rossi,apartamento,venda,7033.3,6330.0,8322.3,12,6.57,dezembro/2026
+São José dos Campos,Vila Rossi,apartamento,aluguel,38.5,32.3,42.7,8,6.57,dezembro/2026
+São José dos Campos,Vila Sanches,apartamento,venda,7555.6,6464.6,8383.8,33,5.62,dezembro/2026
+São José dos Campos,Vila Sanches,apartamento,aluguel,35.4,32.6,39.0,5,5.62,dezembro/2026
+São José dos Campos,Vila São Bento,apartamento,venda,5548.9,5278.7,6283.6,8,,dezembro/2026
+São José dos Campos,Vila São Geraldo,apartamento,venda,5058.9,4382.8,5494.2,10,,dezembro/2026
+São José dos Campos,Vila Tatetuba,apartamento,venda,6432.0,5368.3,7316.5,40,6.88,dezembro/2026
+São José dos Campos,Vila Tatetuba,apartamento,aluguel,36.9,28.2,40.0,17,6.88,dezembro/2026
+São José dos Campos,Vila Tesouro,apartamento,venda,5882.4,4818.2,6794.9,45,7.1,dezembro/2026
+São José dos Campos,Vila Tesouro,apartamento,aluguel,34.8,30.8,39.0,20,7.1,dezembro/2026
+São José dos Campos,Vila Zizinha,apartamento,venda,6583.3,5536.4,7573.5,27,7.62,dezembro/2026
+São José dos Campos,Vila Zizinha,apartamento,aluguel,41.8,32.3,43.6,9,7.62,dezembro/2026
+São José dos Campos,Vista Verde,apartamento,venda,5036.8,4683.9,5768.9,20,,dezembro/2026
+São José dos Campos,Água_ Soca,terreno,venda,1114.3,276.2,1700.0,5,,dezembro/2026
+São José dos Campos,Águas de Canindu,terreno,venda,292.6,289.8,319.3,5,,dezembro/2026
+São José dos Campos,Alphaville,terreno,venda,2294.5,2245.3,3004.3,9,,dezembro/2026
+São José dos Campos,Alto da Ponte,terreno,venda,299.7,252.5,348.5,80,,dezembro/2026
+São José dos Campos,Alto dos Ypes,terreno,venda,1215.6,1159.4,1347.2,6,,dezembro/2026
+São José dos Campos,Altos da Vila Paiva,terreno,venda,1207.0,962.4,1324.4,24,,dezembro/2026
+São José dos Campos,Altos do Caetê I,terreno,venda,63.3,62.2,454.5,5,,dezembro/2026
+São José dos Campos,Bairro da Floresta,terreno,venda,1744.1,1664.1,1920.8,32,,dezembro/2026
+São José dos Campos,Bairro da Pernambucana,terreno,venda,280.2,197.1,420.0,9,,dezembro/2026
+São José dos Campos,Bom Retiro,terreno,venda,510.6,201.6,795.8,23,,dezembro/2026
+São José dos Campos,Bosque dos Eucaliptos,terreno,venda,1896.0,1455.6,2277.5,27,,dezembro/2026
+São José dos Campos,Buquirinha,terreno,venda,207.4,141.6,291.7,10,,dezembro/2026
+São José dos Campos,Campos de São José,terreno,venda,843.7,647.9,990.6,28,,dezembro/2026
+São José dos Campos,Capão Grosso II,terreno,venda,643.9,387.7,661.6,7,,dezembro/2026
+São José dos Campos,Centro,terreno,venda,2247.6,1800.5,2733.7,54,,dezembro/2026
+São José dos Campos,Chácaras Araújo I,terreno,venda,508.8,445.6,620.3,12,,dezembro/2026
+São José dos Campos,Chácaras Araújo II,terreno,venda,1018.5,890.9,1200.0,5,,dezembro/2026
+São José dos Campos,Chácaras Pousada do Vale,terreno,venda,461.3,355.0,743.1,82,,dezembro/2026
+São José dos Campos,Chácaras Reunidas,terreno,venda,1362.4,1020.8,1725.0,8,,dezembro/2026
+São José dos Campos,Chácaras São José,terreno,venda,975.2,770.1,1068.3,11,,dezembro/2026
+São José dos Campos,Cidade Morumbi,terreno,venda,1931.3,1351.2,2563.8,15,,dezembro/2026
+São José dos Campos,Colinas do Paratehy,terreno,venda,1580.0,1513.9,1916.7,9,,dezembro/2026
+São José dos Campos,Colinas do Paratehy Norte,terreno,venda,1662.3,1533.3,1735.3,6,,dezembro/2026
+São José dos Campos,Conjunto Residencial Galo Branco,terreno,venda,1090.0,971.5,1275.7,20,,dezembro/2026
+São José dos Campos,Espelho D Água,terreno,venda,302.7,271.0,342.6,24,,dezembro/2026
+São José dos Campos,Eugênio de Mello,terreno,venda,1060.0,666.4,1271.8,35,,dezembro/2026
+São José dos Campos,Eugênio de Melo,terreno,venda,953.3,672.3,1181.9,26,,dezembro/2026
+São José dos Campos,Floresta,terreno,venda,1846.2,1455.6,1944.4,21,,dezembro/2026
+São José dos Campos,Freitas,terreno,venda,137.7,111.7,173.2,16,,dezembro/2026
+São José dos Campos,Galo Branco,terreno,venda,1282.0,1084.0,1459.0,6,,dezembro/2026
+São José dos Campos,Jardim Alvorada,terreno,venda,4541.8,3696.4,4920.6,14,,dezembro/2026
+São José dos Campos,Jardim América,terreno,venda,2165.9,1594.0,2525.0,16,,dezembro/2026
+São José dos Campos,Jardim Americano,terreno,venda,1099.8,1010.8,1349.9,8,,dezembro/2026
+São José dos Campos,Jardim Aquárius,terreno,venda,3490.7,2684.6,4818.4,35,,dezembro/2026
+São José dos Campos,Jardim Bela Vista,terreno,venda,1357.6,1290.4,1437.2,12,,dezembro/2026
+São José dos Campos,Jardim Colonial,terreno,venda,1076.1,1004.8,1198.9,18,,dezembro/2026
+São José dos Campos,Jardim Cruzeiro do Sul,terreno,venda,1061.2,1000.0,1104.2,17,,dezembro/2026
+São José dos Campos,Jardim da Granja,terreno,venda,969.7,862.4,1441.9,11,,dezembro/2026
+São José dos Campos,Jardim das Cerejeiras,terreno,venda,1596.2,1233.3,2783.3,5,,dezembro/2026
+São José dos Campos,Jardim das Colinas,terreno,venda,3756.9,3597.7,4446.9,8,,dezembro/2026
+São José dos Campos,Jardim das Flores,terreno,venda,1305.2,1187.5,1386.8,16,,dezembro/2026
+São José dos Campos,Jardim das Indústrias,terreno,venda,2367.9,1747.1,2832.4,34,,dezembro/2026
+São José dos Campos,Jardim do Golfe,terreno,venda,4444.4,4212.8,5000.0,21,,dezembro/2026
+São José dos Campos,Jardim dos Bandeirantes,terreno,venda,886.2,794.2,987.8,19,,dezembro/2026
+São José dos Campos,Jardim Esplanada,terreno,venda,2500.0,1484.1,2874.0,21,,dezembro/2026
+São José dos Campos,Jardim Esplanada II,terreno,venda,2546.4,1243.4,3289.5,15,,dezembro/2026
+São José dos Campos,Jardim Guimarães,terreno,venda,644.3,613.3,653.4,5,,dezembro/2026
+São José dos Campos,Jardim Imperial,terreno,venda,1090.3,1012.5,1264.4,14,,dezembro/2026
+São José dos Campos,Jardim Ismênia,terreno,venda,1333.3,850.0,1400.0,5,,dezembro/2026
+São José dos Campos,Jardim Limoeiro,terreno,venda,1037.9,940.6,1240.6,14,,dezembro/2026
+São José dos Campos,Jardim Mariana,terreno,venda,972.2,800.0,1104.0,5,,dezembro/2026
+São José dos Campos,Jardim Mariana I,terreno,venda,876.6,575.0,1132.9,6,,dezembro/2026
+São José dos Campos,Jardim Mariana II,terreno,venda,915.2,746.0,1006.7,16,,dezembro/2026
+São José dos Campos,Jardim Minas Gerais,terreno,venda,1111.4,1028.5,1227.0,8,,dezembro/2026
+São José dos Campos,Jardim Nova Michigan,terreno,venda,1131.0,350.0,1500.0,5,,dezembro/2026
+São José dos Campos,Jardim Nova Michigan II,terreno,venda,1058.2,1014.1,1165.0,6,,dezembro/2026
+São José dos Campos,Jardim Nova República,terreno,venda,916.0,747.7,993.0,24,,dezembro/2026
+São José dos Campos,Jardim Oriente,terreno,venda,2264.4,2197.9,2637.3,8,,dezembro/2026
+São José dos Campos,Jardim Paraíso do Sol,terreno,venda,850.0,370.3,1243.0,7,,dezembro/2026
+São José dos Campos,Jardim Paulista,terreno,venda,1520.0,1323.1,2042.8,11,,dezembro/2026
+São José dos Campos,Jardim Portugal,terreno,venda,1004.2,966.3,1500.0,62,,dezembro/2026
+São José dos Campos,Jardim República,terreno,venda,724.3,652.2,1000.0,9,,dezembro/2026
+São José dos Campos,Jardim Rodolfo,terreno,venda,1321.4,881.1,1363.6,5,,dezembro/2026
+São José dos Campos,Jardim S Herminia,terreno,venda,616.6,547.3,810.2,6,,dezembro/2026
+São José dos Campos,Jardim Santa Hermínia,terreno,venda,506.8,327.0,781.2,28,,dezembro/2026
+São José dos Campos,Jardim Santa Inês,terreno,venda,1410.0,1160.0,1480.0,6,,dezembro/2026
+São José dos Campos,Jardim Santa Inês II,terreno,venda,1168.3,906.7,1316.7,7,,dezembro/2026
+São José dos Campos,Jardim Santa Inês III,terreno,venda,1020.0,956.6,1114.1,10,,dezembro/2026
+São José dos Campos,Jardim Santa Júlia,terreno,venda,1035.7,914.3,1204.8,105,,dezembro/2026
+São José dos Campos,Jardim Santa Luzia,terreno,venda,1160.1,1062.4,1272.5,20,,dezembro/2026
+São José dos Campos,Jardim Santa Maria,terreno,venda,346.1,303.0,819.7,13,,dezembro/2026
+São José dos Campos,Jardim Santa Rosa,terreno,venda,1101.2,927.1,1116.6,7,,dezembro/2026
+São José dos Campos,Jardim São Dimas,terreno,venda,3567.6,2959.8,4273.8,9,,dezembro/2026
+São José dos Campos,Jardim São José,terreno,venda,780.6,631.7,876.6,10,,dezembro/2026
+São José dos Campos,Jardim São Judas Tadeu,terreno,venda,1138.9,830.7,1347.4,8,,dezembro/2026
+São José dos Campos,Jardim Satélite,terreno,venda,2200.0,1570.2,2597.0,51,,dezembro/2026
+São José dos Campos,Jardim Sul,terreno,venda,1480.0,1344.1,2750.0,9,,dezembro/2026
+São José dos Campos,Jardim Torrão de Ouro,terreno,venda,727.5,460.0,829.3,41,,dezembro/2026
+São José dos Campos,Jardim Uirá,terreno,venda,903.5,525.0,1152.8,8,,dezembro/2026
+São José dos Campos,Jardim Vale do Sol,terreno,venda,1500.0,945.1,2079.2,7,,dezembro/2026
+São José dos Campos,Jardins das Nações - Urbanova,terreno,venda,2261.1,2160.0,2651.2,22,,dezembro/2026
+São José dos Campos,Loteamento Dunamis,terreno,venda,837.0,799.5,899.1,10,,dezembro/2026
+São José dos Campos,Loteamento Fazenda Ronda,terreno,venda,1360.0,1196.8,1448.3,13,,dezembro/2026
+São José dos Campos,Loteamento Floresta,terreno,venda,1846.2,1645.2,2000.0,33,,dezembro/2026
+São José dos Campos,Loteamento Portal Santa Inês,terreno,venda,833.3,733.3,1133.3,9,,dezembro/2026
+São José dos Campos,Loteamento Residencial Vista Linda,terreno,venda,2560.0,2215.2,3315.8,9,,dezembro/2026
+São José dos Campos,Loteamento Santa Edwiges,terreno,venda,804.0,680.0,922.0,13,,dezembro/2026
+São José dos Campos,Loteamento Setparque,terreno,venda,885.7,692.3,957.3,9,,dezembro/2026
+São José dos Campos,Loteamento Terras Alpha,terreno,venda,2034.1,1892.8,2201.7,44,,dezembro/2026
+São José dos Campos,Loteamento Verana,terreno,venda,1402.1,1253.8,1555.4,15,,dezembro/2026
+São José dos Campos,Loteamento Vivant Urbanova,terreno,venda,1884.4,1828.9,1999.7,7,,dezembro/2026
+São José dos Campos,Mirante do Cambuí,terreno,venda,1518.7,1304.3,1689.3,14,,dezembro/2026
+São José dos Campos,Monte Castelo,terreno,venda,1422.6,1051.6,2084.8,22,,dezembro/2026
+São José dos Campos,Morada do Fênix,terreno,venda,796.8,582.1,803.3,10,,dezembro/2026
+São José dos Campos,Nossa Senhora do Bom Retiro,terreno,venda,170.2,163.6,280.6,8,,dezembro/2026
+São José dos Campos,Parque dos Ipês,terreno,venda,1416.3,1319.4,1795.6,9,,dezembro/2026
+São José dos Campos,Parque Industrial,terreno,venda,2266.7,1993.7,2866.7,33,,dezembro/2026
+São José dos Campos,Parque Interlagos,terreno,venda,920.0,447.8,1120.8,19,,dezembro/2026
+São José dos Campos,Parque Nova Esperança,terreno,venda,890.0,837.4,985.0,6,,dezembro/2026
+São José dos Campos,Parque Novo Horizonte,terreno,venda,859.5,700.3,1135.0,15,,dezembro/2026
+São José dos Campos,Parque Residencial Aquarius,terreno,venda,3761.6,1973.6,5045.2,17,,dezembro/2026
+São José dos Campos,Parque Una,terreno,venda,4872.8,4524.9,5519.5,9,,dezembro/2026
+São José dos Campos,Portal do Céu,terreno,venda,394.3,316.9,450.0,14,,dezembro/2026
+São José dos Campos,Portal dos Passaros,terreno,venda,1451.6,1327.8,1600.0,37,,dezembro/2026
+São José dos Campos,Portal Santa Inês,terreno,venda,801.0,800.0,1000.0,13,,dezembro/2026
+São José dos Campos,Putim,terreno,venda,1144.0,665.0,1482.8,92,,dezembro/2026
+São José dos Campos,Recanto da Baronesa,terreno,venda,1000.6,956.5,1229.5,9,,dezembro/2026
+São José dos Campos,Recanto do Vale,terreno,venda,925.0,812.5,1000.0,14,,dezembro/2026
+São José dos Campos,Recanto dos Eucaliptos,terreno,venda,1401.1,1233.8,1672.3,99,,dezembro/2026
+São José dos Campos,Reserva Aruanã,terreno,venda,1980.0,1933.2,2039.8,11,,dezembro/2026
+São José dos Campos,Reserva do Paratehy,terreno,venda,2193.4,1803.2,2504.3,31,,dezembro/2026
+São José dos Campos,Reserva dos Muriquis,terreno,venda,1143.2,1142.6,1143.6,17,,dezembro/2026
+São José dos Campos,Reserva Ruda,terreno,venda,1878.3,1653.2,1950.9,16,,dezembro/2026
+São José dos Campos,Residencial Alto dos Ypês,terreno,venda,1305.6,1057.1,1365.4,5,,dezembro/2026
+São José dos Campos,Residencial Armando Moreira Righi,terreno,venda,1124.0,878.5,1223.1,10,,dezembro/2026
+São José dos Campos,Residencial Bosque dos Ipês,terreno,venda,1800.0,1600.0,2133.3,9,,dezembro/2026
+São José dos Campos,Residencial Dom Bosco,terreno,venda,843.5,761.4,923.5,14,,dezembro/2026
+São José dos Campos,Residencial Dunamis,terreno,venda,752.1,681.6,851.1,19,,dezembro/2026
+São José dos Campos,Residencial São Francisco,terreno,venda,1000.0,865.6,1140.7,17,,dezembro/2026
+São José dos Campos,Residencial Verana,terreno,venda,1388.9,1222.2,1468.1,5,,dezembro/2026
+São José dos Campos,Santa Cecília I,terreno,venda,495.9,200.0,533.5,5,,dezembro/2026
+São José dos Campos,Santa Cecília II,terreno,venda,400.0,181.0,1000.0,29,,dezembro/2026
+São José dos Campos,Santa Herminia,terreno,venda,757.6,652.7,851.4,21,,dezembro/2026
+São José dos Campos,Santa Lúcia,terreno,venda,376.1,362.5,418.1,8,,dezembro/2026
+São José dos Campos,Santana,terreno,venda,1320.6,1032.3,1500.4,20,,dezembro/2026
+São José dos Campos,São José dos Campos,terreno,venda,1909.1,1766.7,2099.7,21,,dezembro/2026
+São José dos Campos,Setparque,terreno,venda,750.0,707.2,870.8,7,,dezembro/2026
+São José dos Campos,Setville,terreno,venda,1371.4,1142.9,1657.1,21,,dezembro/2026
+São José dos Campos,Setville Altos de São José,terreno,venda,1223.8,1039.3,1364.7,27,,dezembro/2026
+São José dos Campos,Terras Alpha,terreno,venda,1985.6,1909.9,2119.5,11,,dezembro/2026
+São José dos Campos,Terras Alpha - Urbanova,terreno,venda,1999.8,1870.1,2133.0,29,,dezembro/2026
+São José dos Campos,Torrão de Ouro,terreno,venda,770.2,699.1,819.9,16,,dezembro/2026
+São José dos Campos,Torrão de Ouro II,terreno,venda,750.0,650.0,964.9,18,,dezembro/2026
+São José dos Campos,Urbanona,terreno,venda,1770.7,1711.5,1934.4,8,,dezembro/2026
+São José dos Campos,Urbanova,terreno,venda,2139.2,1821.4,2532.1,642,,dezembro/2026
+São José dos Campos,Urbanova V,terreno,venda,2600.0,2325.6,2735.6,5,,dezembro/2026
+São José dos Campos,Urbanova VI,terreno,venda,1815.2,1789.2,2003.1,8,,dezembro/2026
+São José dos Campos,Urbanova VII,terreno,venda,2362.2,2066.0,2703.2,18,,dezembro/2026
+São José dos Campos,Vereda dos Campos,terreno,venda,1360.0,1280.0,1430.9,9,,dezembro/2026
+São José dos Campos,Vila Adyana,terreno,venda,4091.4,2995.4,4874.2,10,,dezembro/2026
+São José dos Campos,Vila Amélia,terreno,venda,1025.0,906.4,1209.9,7,,dezembro/2026
+São José dos Campos,Vila das Flores,terreno,venda,1095.4,1049.9,1365.4,18,,dezembro/2026
+São José dos Campos,Vila Ema,terreno,venda,4950.0,4289.5,5246.4,12,,dezembro/2026
+São José dos Campos,Vila Industrial,terreno,venda,1052.9,942.4,1562.1,8,,dezembro/2026
+São José dos Campos,Vila Maria,terreno,venda,1358.7,1248.3,1600.0,17,,dezembro/2026
+São José dos Campos,Vila Nair,terreno,venda,2043.4,1863.6,2443.7,8,,dezembro/2026
+São José dos Campos,Vila Paiva,terreno,venda,1081.6,818.1,1121.0,8,,dezembro/2026
+São José dos Campos,Vila Rossi,terreno,venda,1136.4,966.7,1605.7,5,,dezembro/2026
+São José dos Campos,Vila São Bento,terreno,venda,1127.2,1030.3,1192.6,6,,dezembro/2026
+São José dos Campos,Vila São Geraldo,terreno,venda,1000.0,786.3,1065.8,11,,dezembro/2026
+São José dos Campos,Vila Tatetuba,terreno,venda,900.0,700.0,1475.0,6,,dezembro/2026
+São José dos Campos,Bosque dos Eucaliptos,sala,venda,8919.5,6851.0,15851.6,8,5.79,dezembro/2026
+São José dos Campos,Bosque dos Eucaliptos,sala,aluguel,43.0,33.5,56.0,53,5.79,dezembro/2026
+São José dos Campos,Centro,sala,venda,5553.0,3898.8,7063.5,140,8.25,dezembro/2026
+São José dos Campos,Centro,sala,aluguel,38.2,25.8,54.8,163,8.25,dezembro/2026
+São José dos Campos,Cidade Morumbi,sala,aluguel,27.6,21.7,44.3,15,,dezembro/2026
+São José dos Campos,Cidade Vista Verde,sala,venda,10600.0,10585.1,11500.0,8,,dezembro/2026
+São José dos Campos,Conjunto Residencial Trinta e Um de Março,sala,venda,7794.1,6551.9,9600.0,5,6.57,dezembro/2026
+São José dos Campos,Conjunto Residencial Trinta e Um de Março,sala,aluguel,42.7,38.2,48.2,7,6.57,dezembro/2026
+São José dos Campos,Floradas de São José,sala,venda,7025.7,6570.9,7334.2,7,8.73,dezembro/2026
+São José dos Campos,Floradas de São José,sala,aluguel,51.1,40.2,58.9,6,8.73,dezembro/2026
+São José dos Campos,Jardim Alvorada,sala,venda,12558.1,11481.5,15877.2,13,5.82,dezembro/2026
+São José dos Campos,Jardim Alvorada,sala,aluguel,60.9,45.3,102.6,20,5.82,dezembro/2026
+São José dos Campos,Jardim América,sala,venda,4173.0,3774.5,6500.0,8,11.91,dezembro/2026
+São José dos Campos,Jardim América,sala,aluguel,41.4,38.6,44.7,10,11.91,dezembro/2026
+São José dos Campos,Jardim Apolo,sala,venda,8237.5,5606.2,10785.9,19,5.64,dezembro/2026
+São José dos Campos,Jardim Apolo,sala,aluguel,38.7,36.4,66.7,9,5.64,dezembro/2026
+São José dos Campos,Jardim Aquárius,sala,venda,11861.8,10000.0,15117.2,86,9.7,dezembro/2026
+São José dos Campos,Jardim Aquárius,sala,aluguel,95.9,67.6,121.6,112,9.7,dezembro/2026
+São José dos Campos,Jardim Augusta,sala,venda,9591.8,7872.8,10000.0,6,7.37,dezembro/2026
+São José dos Campos,Jardim Augusta,sala,aluguel,58.9,49.8,69.2,7,7.37,dezembro/2026
+São José dos Campos,Jardim Bela Vista,sala,aluguel,39.0,26.4,45.1,8,,dezembro/2026
+São José dos Campos,Jardim Colonial,sala,aluguel,23.8,19.1,34.0,10,,dezembro/2026
+São José dos Campos,Jardim da Granja,sala,aluguel,38.7,34.7,44.5,6,,dezembro/2026
+São José dos Campos,Jardim das Colinas,sala,venda,12565.4,11310.8,13319.9,11,8.18,dezembro/2026
+São José dos Campos,Jardim das Colinas,sala,aluguel,85.7,75.5,102.6,15,8.18,dezembro/2026
+São José dos Campos,Jardim das Indústrias,sala,aluguel,54.5,38.9,65.5,57,,dezembro/2026
+São José dos Campos,Jardim Esplanada,sala,venda,8930.0,7893.7,10242.0,12,12.04,dezembro/2026
+São José dos Campos,Jardim Esplanada,sala,aluguel,89.6,65.2,119.0,36,12.04,dezembro/2026
+São José dos Campos,Jardim Esplanada II,sala,aluguel,62.1,49.1,81.8,15,,dezembro/2026
+São José dos Campos,Jardim Ismênia,sala,aluguel,40.0,33.3,54.5,13,,dezembro/2026
+São José dos Campos,Jardim Motorama,sala,aluguel,28.6,27.9,30.0,5,,dezembro/2026
+São José dos Campos,Jardim Oswaldo Cruz,sala,venda,8666.7,7650.2,9941.2,15,,dezembro/2026
+São José dos Campos,Jardim Paulista,sala,venda,6689.5,5003.8,7709.7,6,5.53,dezembro/2026
+São José dos Campos,Jardim Paulista,sala,aluguel,30.8,26.0,50.0,9,5.53,dezembro/2026
+São José dos Campos,Jardim Portugal,sala,aluguel,37.8,31.3,43.7,11,,dezembro/2026
+São José dos Campos,Jardim Santa Júlia,sala,aluguel,37.4,35.5,46.9,6,,dezembro/2026
+São José dos Campos,Jardim São Dimas,sala,venda,6908.1,5220.6,10375.6,76,7.99,dezembro/2026
+São José dos Campos,Jardim São Dimas,sala,aluguel,46.0,32.5,61.0,62,7.99,dezembro/2026
+São José dos Campos,Jardim Satélite,sala,venda,7157.7,6308.3,8522.3,18,7.96,dezembro/2026
+São José dos Campos,Jardim Satélite,sala,aluguel,47.5,35.3,64.1,108,7.96,dezembro/2026
+São José dos Campos,Jardim Vale do Sol,sala,aluguel,32.3,27.8,35.7,5,,dezembro/2026
+São José dos Campos,Monte Castelo,sala,aluguel,29.3,21.6,41.5,11,,dezembro/2026
+São José dos Campos,Parque Industrial,sala,aluguel,51.8,42.8,61.8,27,,dezembro/2026
+São José dos Campos,Parque Residencial Aquarius,sala,venda,11996.9,9593.8,14981.3,42,8.11,dezembro/2026
+São José dos Campos,Parque Residencial Aquarius,sala,aluguel,81.1,63.4,126.4,52,8.11,dezembro/2026
+São José dos Campos,Royal Park,sala,aluguel,103.9,100.0,119.3,22,,dezembro/2026
+São José dos Campos,Urbanova,sala,aluguel,59.0,48.5,72.0,30,,dezembro/2026
+São José dos Campos,Vila Adyana,sala,venda,7020.5,6153.8,9850.7,9,10.03,dezembro/2026
+São José dos Campos,Vila Adyana,sala,aluguel,58.7,37.5,112.8,29,10.03,dezembro/2026
+São José dos Campos,Vila Betânia,sala,aluguel,57.0,48.5,66.7,8,,dezembro/2026
+São José dos Campos,Vila Ema,sala,venda,6833.3,6391.9,9533.8,7,9.08,dezembro/2026
+São José dos Campos,Vila Ema,sala,aluguel,51.7,44.7,74.6,14,9.08,dezembro/2026
+São José dos Campos,Vila Guaianazes,sala,venda,7801.9,6682.1,7834.8,7,7.94,dezembro/2026
+São José dos Campos,Vila Guaianazes,sala,aluguel,51.6,40.0,68.8,5,7.94,dezembro/2026
+São José dos Campos,Vila Industrial,sala,aluguel,63.8,33.9,78.8,6,,dezembro/2026
+São José dos Campos,Bosque dos Eucaliptos,galpao,aluguel,26.7,24.0,45.5,7,,dezembro/2026
+São José dos Campos,Centro,galpao,venda,5520.8,4206.9,6250.0,21,5.72,dezembro/2026
+São José dos Campos,Centro,galpao,aluguel,26.3,23.3,30.6,10,5.72,dezembro/2026
+São José dos Campos,Chácaras Reunidas,galpao,venda,3981.7,3525.8,4704.1,48,7.62,dezembro/2026
+São José dos Campos,Chácaras Reunidas,galpao,aluguel,25.3,20.0,30.0,57,7.62,dezembro/2026
+São José dos Campos,Cidade Morumbi,galpao,venda,3611.1,3067.9,4583.9,11,10.0,dezembro/2026
+São José dos Campos,Cidade Morumbi,galpao,aluguel,30.1,27.8,48.5,9,10.0,dezembro/2026
+São José dos Campos,Eldorado,galpao,aluguel,30.7,25.0,32.6,13,,dezembro/2026
+São José dos Campos,Eugênio de Melo,galpao,aluguel,20.0,19.8,24.3,6,,dezembro/2026
+São José dos Campos,Jardim América,galpao,aluguel,42.0,30.6,45.0,5,,dezembro/2026
+São José dos Campos,Jardim das Indústrias,galpao,aluguel,30.4,27.8,33.9,14,,dezembro/2026
+São José dos Campos,Jardim Diamante,galpao,aluguel,23.2,19.8,26.6,6,,dezembro/2026
+São José dos Campos,Jardim Limoeiro,galpao,aluguel,24.3,20.0,35.8,8,,dezembro/2026
+São José dos Campos,Jardim Motorama,galpao,venda,4116.5,3200.0,4810.1,9,,dezembro/2026
+São José dos Campos,Jardim Paulista,galpao,venda,5478.3,4581.5,8125.0,11,6.2,dezembro/2026
+São José dos Campos,Jardim Paulista,galpao,aluguel,28.3,25.0,32.8,10,6.2,dezembro/2026
+São José dos Campos,Jardim San Marino,galpao,venda,10890.2,9909.4,11514.8,6,4.72,dezembro/2026
+São José dos Campos,Jardim San Marino,galpao,aluguel,42.8,31.2,44.3,7,4.72,dezembro/2026
+São José dos Campos,Jardim Santa Júlia,galpao,venda,4166.7,2765.0,5181.4,11,,dezembro/2026
+São José dos Campos,Jardim São Dimas,galpao,aluguel,30.6,22.2,41.2,11,,dezembro/2026
+São José dos Campos,Jardim Satélite,galpao,venda,6875.0,5010.8,8352.6,23,5.24,dezembro/2026
+São José dos Campos,Jardim Satélite,galpao,aluguel,30.0,20.0,37.5,25,5.24,dezembro/2026
+São José dos Campos,Jardim Vale do Sol,galpao,aluguel,19.6,19.0,20.0,5,,dezembro/2026
+São José dos Campos,Palmeiras de São José,galpao,aluguel,30.4,27.0,37.9,12,,dezembro/2026
+São José dos Campos,Parque Industrial,galpao,venda,5007.3,4023.3,5552.2,10,9.63,dezembro/2026
+São José dos Campos,Parque Industrial,galpao,aluguel,40.2,29.7,42.0,12,9.63,dezembro/2026
+São José dos Campos,Residencial União,galpao,venda,4433.5,4043.4,4548.0,7,8.82,dezembro/2026
+São José dos Campos,Residencial União,galpao,aluguel,32.6,29.6,40.6,7,8.82,dezembro/2026
+São José dos Campos,Santana,galpao,aluguel,20.0,18.2,20.6,8,,dezembro/2026
+São José dos Campos,Vila Betânia,galpao,aluguel,43.7,31.5,51.7,5,,dezembro/2026
+São José dos Campos,Vila Nair,galpao,venda,3645.7,2717.4,4414.1,8,9.22,dezembro/2026
+São José dos Campos,Vila Nair,galpao,aluguel,28.0,22.2,34.0,10,9.22,dezembro/2026
+São José dos Campos,Vila Rica,galpao,venda,2600.0,2200.0,5666.7,5,,dezembro/2026
+São José dos Campos,Vila São Bento,galpao,venda,2857.1,2500.0,3396.7,11,,dezembro/2026

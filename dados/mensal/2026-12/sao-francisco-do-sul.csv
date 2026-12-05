@@ -1,0 +1,79 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+São Francisco do Sul,Acaraí,casa,venda,3018.7,2360.6,5104.8,54,,dezembro/2026
+São Francisco do Sul,Água Branca,casa,venda,4888.9,3752.8,6019.4,65,5.28,dezembro/2026
+São Francisco do Sul,Água Branca,casa,aluguel,21.5,17.6,24.0,15,5.28,dezembro/2026
+São Francisco do Sul,Capri,casa,venda,5699.8,4396.6,7327.4,34,,dezembro/2026
+São Francisco do Sul,Centro,casa,venda,4444.4,2638.7,5797.2,120,6.53,dezembro/2026
+São Francisco do Sul,Centro,casa,aluguel,24.2,20.6,28.8,16,6.53,dezembro/2026
+São Francisco do Sul,Enseada,casa,venda,5675.7,4190.1,6938.1,191,4.99,dezembro/2026
+São Francisco do Sul,Enseada,casa,aluguel,23.6,19.0,29.0,20,4.99,dezembro/2026
+São Francisco do Sul,Ervino,casa,venda,3919.8,2372.4,5200.2,226,,dezembro/2026
+São Francisco do Sul,Forte,casa,venda,5067.4,4015.7,5791.7,10,,dezembro/2026
+São Francisco do Sul,Iperoba,casa,venda,4086.0,2911.1,6140.6,83,6.23,dezembro/2026
+São Francisco do Sul,Iperoba,casa,aluguel,21.2,19.1,26.7,6,6.23,dezembro/2026
+São Francisco do Sul,Itaguaçu,casa,venda,6250.0,4610.7,7694.4,130,4.76,dezembro/2026
+São Francisco do Sul,Itaguaçu,casa,aluguel,24.8,20.6,33.3,5,4.76,dezembro/2026
+São Francisco do Sul,Majorca,casa,venda,2812.5,2708.5,3246.9,6,,dezembro/2026
+São Francisco do Sul,Morro Grande,casa,venda,2383.4,2013.6,3541.8,7,,dezembro/2026
+São Francisco do Sul,Paulas,casa,venda,3477.3,2627.2,4712.5,84,6.63,dezembro/2026
+São Francisco do Sul,Paulas,casa,aluguel,19.2,16.3,24.0,6,6.63,dezembro/2026
+São Francisco do Sul,Praia Grande,casa,venda,5616.5,3952.6,7200.2,123,2.5,dezembro/2026
+São Francisco do Sul,Praia Grande,casa,aluguel,11.7,7.3,11.7,5,2.5,dezembro/2026
+São Francisco do Sul,Prainha,casa,venda,5912.7,4907.2,7761.9,39,,dezembro/2026
+São Francisco do Sul,Reta,casa,venda,4078.9,3287.0,5539.4,56,7.41,dezembro/2026
+São Francisco do Sul,Reta,casa,aluguel,25.2,23.2,30.1,8,7.41,dezembro/2026
+São Francisco do Sul,Rocio Grande,casa,venda,4247.7,2818.7,5488.9,120,7.4,dezembro/2026
+São Francisco do Sul,Rocio Grande,casa,aluguel,26.2,21.8,30.3,15,7.4,dezembro/2026
+São Francisco do Sul,Rocio Pequeno,casa,venda,3950.0,2301.3,5185.2,49,,dezembro/2026
+São Francisco do Sul,Sandra Regina,casa,venda,4130.4,2724.4,5140.4,39,,dezembro/2026
+São Francisco do Sul,São Francisco do Sul,casa,venda,2500.0,2321.7,8666.7,5,,dezembro/2026
+São Francisco do Sul,São José do Acaraí,casa,venda,4117.6,2658.9,5241.8,43,,dezembro/2026
+São Francisco do Sul,Ubatuba,casa,venda,4838.7,3358.5,6537.9,493,5.48,dezembro/2026
+São Francisco do Sul,Ubatuba,casa,aluguel,22.1,13.0,28.1,28,5.48,dezembro/2026
+São Francisco do Sul,Vila da Glória,casa,venda,3333.3,2846.0,4412.5,26,,dezembro/2026
+São Francisco do Sul,Água Branca,apartamento,venda,5506.1,4734.7,6422.3,19,,dezembro/2026
+São Francisco do Sul,Centro,apartamento,venda,7279.2,5375.5,9994.3,26,4.75,dezembro/2026
+São Francisco do Sul,Centro,apartamento,aluguel,28.8,24.5,32.1,10,4.75,dezembro/2026
+São Francisco do Sul,Enseada,apartamento,venda,6681.6,5371.8,7590.9,40,4.94,dezembro/2026
+São Francisco do Sul,Enseada,apartamento,aluguel,27.5,19.4,35.7,26,4.94,dezembro/2026
+São Francisco do Sul,Ervino,apartamento,venda,6020.8,5418.5,6375.0,8,,dezembro/2026
+São Francisco do Sul,Itaguaçu,apartamento,venda,9296.4,7167.2,10891.7,46,4.2,dezembro/2026
+São Francisco do Sul,Itaguaçu,apartamento,aluguel,32.5,29.6,42.5,8,4.2,dezembro/2026
+São Francisco do Sul,Paulas,apartamento,venda,4110.3,3805.1,4532.6,6,,dezembro/2026
+São Francisco do Sul,Praia Grande,apartamento,venda,7272.7,6785.7,7754.4,9,,dezembro/2026
+São Francisco do Sul,Prainha,apartamento,venda,9700.0,8955.8,10411.0,9,,dezembro/2026
+São Francisco do Sul,Rocio Grande,apartamento,venda,5594.5,5152.6,7415.7,22,,dezembro/2026
+São Francisco do Sul,Rocio Pequeno,apartamento,venda,6000.0,4615.4,6480.2,13,,dezembro/2026
+São Francisco do Sul,São José do Acaraí,apartamento,venda,5143.0,4513.3,6083.3,8,3.99,dezembro/2026
+São Francisco do Sul,São José do Acaraí,apartamento,aluguel,17.1,16.7,20.3,5,3.99,dezembro/2026
+São Francisco do Sul,Ubatuba,apartamento,venda,7617.0,6058.1,9450.1,62,3.88,dezembro/2026
+São Francisco do Sul,Ubatuba,apartamento,aluguel,24.6,22.0,30.1,18,3.88,dezembro/2026
+São Francisco do Sul,Acaraí,terreno,venda,502.7,301.2,707.2,29,,dezembro/2026
+São Francisco do Sul,Água Branca,terreno,venda,576.9,324.7,780.2,31,,dezembro/2026
+São Francisco do Sul,Capri,terreno,venda,690.5,671.2,722.6,12,,dezembro/2026
+São Francisco do Sul,Centro,terreno,venda,789.6,498.6,1208.3,79,,dezembro/2026
+São Francisco do Sul,Enseada,terreno,venda,1116.8,707.0,1627.0,30,,dezembro/2026
+São Francisco do Sul,Ervino,terreno,venda,441.9,295.0,653.2,202,,dezembro/2026
+São Francisco do Sul,Forte,terreno,venda,779.8,645.1,933.9,6,,dezembro/2026
+São Francisco do Sul,Gamboa,terreno,venda,168.0,96.0,460.6,7,,dezembro/2026
+São Francisco do Sul,Iperoba,terreno,venda,619.2,404.2,775.0,73,,dezembro/2026
+São Francisco do Sul,Itaguaçu,terreno,venda,1034.0,768.3,1527.8,37,,dezembro/2026
+São Francisco do Sul,Laranjeiras,terreno,venda,202.7,83.7,298.5,6,,dezembro/2026
+São Francisco do Sul,Majorca,terreno,venda,500.0,411.1,573.5,9,,dezembro/2026
+São Francisco do Sul,Morro Grande,terreno,venda,268.3,167.6,583.9,6,,dezembro/2026
+São Francisco do Sul,Paulas,terreno,venda,630.7,425.6,879.3,30,,dezembro/2026
+São Francisco do Sul,Praia Grande,terreno,venda,1321.9,904.2,1518.1,18,,dezembro/2026
+São Francisco do Sul,Reta,terreno,venda,411.6,308.3,595.8,55,,dezembro/2026
+São Francisco do Sul,Rocio Grande,terreno,venda,397.3,256.8,783.0,63,,dezembro/2026
+São Francisco do Sul,Rocio Pequeno,terreno,venda,499.3,372.9,666.7,33,,dezembro/2026
+São Francisco do Sul,Sandra Regina,terreno,venda,458.5,333.3,645.8,32,,dezembro/2026
+São Francisco do Sul,São Francisco do Sul,terreno,venda,340.9,249.6,405.2,5,,dezembro/2026
+São Francisco do Sul,São José do Acaraí,terreno,venda,516.3,347.5,712.1,31,,dezembro/2026
+São Francisco do Sul,Tapera,terreno,venda,193.5,176.5,194.4,5,,dezembro/2026
+São Francisco do Sul,Ubatuba,terreno,venda,719.9,508.2,1014.2,146,,dezembro/2026
+São Francisco do Sul,Vila da Glória,terreno,venda,375.0,296.0,431.9,33,,dezembro/2026
+São Francisco do Sul,Centro,sala,aluguel,40.4,27.1,49.1,22,,dezembro/2026
+São Francisco do Sul,Enseada,sala,aluguel,48.9,32.5,51.4,5,,dezembro/2026
+São Francisco do Sul,Rocio Pequeno,sala,aluguel,43.4,40.1,58.1,6,,dezembro/2026
+São Francisco do Sul,São José do Acaraí,sala,aluguel,40.0,28.6,44.4,5,,dezembro/2026
+São Francisco do Sul,Ubatuba,sala,aluguel,25.7,21.2,40.6,8,,dezembro/2026

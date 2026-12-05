@@ -1,0 +1,22 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Schroeder,Bracinho,casa,venda,4444.4,4023.7,5794.9,15,,dezembro/2026
+Schroeder,Braço do Sul,casa,venda,4333.3,2304.3,6081.7,11,,dezembro/2026
+Schroeder,Centro,casa,venda,5122.0,3393.7,6087.0,75,,dezembro/2026
+Schroeder,Centro Leste,casa,venda,5538.5,4591.8,6247.1,9,,dezembro/2026
+Schroeder,Centro Norte,casa,venda,4121.2,3259.9,5944.4,38,6.14,dezembro/2026
+Schroeder,Centro Norte,casa,aluguel,21.1,19.5,28.6,5,6.14,dezembro/2026
+Schroeder,Itoupava-Açu,casa,venda,3221.5,3019.2,4514.3,7,,dezembro/2026
+Schroeder,Rio Hern,casa,venda,5217.4,2926.8,5675.7,37,,dezembro/2026
+Schroeder,Schroeder I,casa,venda,5538.5,4941.8,6302.0,11,,dezembro/2026
+Schroeder,Sossego,casa,venda,4549.0,1625.7,5726.9,10,,dezembro/2026
+Schroeder,Centro,apartamento,venda,4710.4,4300.0,5304.1,12,,dezembro/2026
+Schroeder,Rio Hern,apartamento,venda,4879.5,4165.2,5386.4,6,,dezembro/2026
+Schroeder,Bracinho,terreno,venda,358.6,91.4,426.8,23,,dezembro/2026
+Schroeder,Centro,terreno,venda,625.0,429.2,679.9,71,,dezembro/2026
+Schroeder,Centro Leste,terreno,venda,453.1,435.9,475.8,12,,dezembro/2026
+Schroeder,Centro Norte,terreno,venda,565.3,291.6,623.3,40,,dezembro/2026
+Schroeder,Centro Sul,terreno,venda,664.5,584.8,766.2,9,,dezembro/2026
+Schroeder,Itoupava-Açu,terreno,venda,240.7,110.8,308.4,6,,dezembro/2026
+Schroeder,Rio Hern,terreno,venda,597.7,420.0,636.3,17,,dezembro/2026
+Schroeder,Schroeder I,terreno,venda,488.9,435.5,572.7,25,,dezembro/2026
+Schroeder,Sossego,terreno,venda,424.8,377.8,514.2,6,,dezembro/2026

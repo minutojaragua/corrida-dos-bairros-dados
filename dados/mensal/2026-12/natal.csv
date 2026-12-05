@@ -1,0 +1,94 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Natal,Alecrim,casa,venda,1712.7,1329.4,2474.5,34,,dezembro/2026
+Natal,Barro Vermelho,casa,venda,1928.6,1695.5,2500.0,53,7.47,dezembro/2026
+Natal,Barro Vermelho,casa,aluguel,12.0,10.5,15.0,5,7.47,dezembro/2026
+Natal,Candelária,casa,venda,3196.6,2333.3,5705.8,110,9.38,dezembro/2026
+Natal,Candelária,casa,aluguel,25.0,16.5,29.9,11,9.38,dezembro/2026
+Natal,Capim Macio,casa,venda,3000.0,2250.0,3958.3,89,7.84,dezembro/2026
+Natal,Capim Macio,casa,aluguel,19.6,17.5,25.0,5,7.84,dezembro/2026
+Natal,Cidade Alta,casa,venda,1775.9,1577.0,1987.1,12,,dezembro/2026
+Natal,Cidade da Esperança,casa,venda,2187.5,1608.3,2745.7,7,,dezembro/2026
+Natal,Dix-Sept Rosado,casa,venda,2242.4,1500.0,2953.4,5,,dezembro/2026
+Natal,Felipe Camarão,casa,venda,1591.7,1089.2,2794.9,6,,dezembro/2026
+Natal,Igapó,casa,venda,1333.3,1214.6,1785.7,5,,dezembro/2026
+Natal,Lagoa Azul,casa,venda,1166.8,1004.9,1751.2,18,,dezembro/2026
+Natal,Lagoa Nova,casa,venda,2635.1,2094.3,3569.4,127,10.2,dezembro/2026
+Natal,Lagoa Nova,casa,aluguel,22.4,16.3,31.6,19,10.2,dezembro/2026
+Natal,Lagoa Seca,casa,venda,2281.4,1685.4,3585.3,12,,dezembro/2026
+Natal,Neópolis,casa,venda,2611.7,1831.2,4648.2,52,12.13,dezembro/2026
+Natal,Neópolis,casa,aluguel,26.4,23.0,27.8,5,12.13,dezembro/2026
+Natal,Nossa Senhora da Apresentação,casa,venda,1214.1,1024.2,1481.7,20,,dezembro/2026
+Natal,Nossa Senhora de Nazaré,casa,venda,2090.9,1483.3,2687.4,19,,dezembro/2026
+Natal,Nova Descoberta,casa,venda,3333.3,2958.3,3733.1,7,,dezembro/2026
+Natal,Pajuçara,casa,venda,1571.1,1289.3,2140.9,26,,dezembro/2026
+Natal,Petrópolis,casa,venda,2900.9,2069.4,5124.2,24,,dezembro/2026
+Natal,Pitimbu,casa,venda,3269.2,1909.1,4878.0,69,,dezembro/2026
+Natal,Planalto,casa,venda,1774.2,1248.6,2638.9,19,,dezembro/2026
+Natal,Ponta Negra,casa,venda,3526.0,2612.0,5292.5,94,5.38,dezembro/2026
+Natal,Ponta Negra,casa,aluguel,15.8,12.2,26.3,14,5.38,dezembro/2026
+Natal,Potengi,casa,venda,1630.4,1123.0,2044.4,53,6.99,dezembro/2026
+Natal,Potengi,casa,aluguel,9.5,7.8,15.5,5,6.99,dezembro/2026
+Natal,Quintas,casa,venda,1800.0,1562.5,2746.1,5,,dezembro/2026
+Natal,Redinha,casa,venda,1587.1,1200.9,1989.5,10,,dezembro/2026
+Natal,Tirol,casa,venda,3333.3,2727.3,4225.4,41,7.74,dezembro/2026
+Natal,Tirol,casa,aluguel,21.5,19.7,23.5,8,7.74,dezembro/2026
+Natal,Alecrim,apartamento,venda,5076.9,4310.3,6588.2,5,,dezembro/2026
+Natal,Areia Preta,apartamento,venda,8037.2,5988.1,11184.1,52,8.03,dezembro/2026
+Natal,Areia Preta,apartamento,aluguel,53.8,47.5,60.6,6,8.03,dezembro/2026
+Natal,Barro Vermelho,apartamento,venda,5333.3,4213.5,6620.4,73,,dezembro/2026
+Natal,Candelária,apartamento,venda,6000.0,4096.9,8727.1,117,6.0,dezembro/2026
+Natal,Candelária,apartamento,aluguel,30.0,20.4,38.8,13,6.0,dezembro/2026
+Natal,Capim Macio,apartamento,venda,7976.1,5819.2,10250.1,192,7.67,dezembro/2026
+Natal,Capim Macio,apartamento,aluguel,51.0,33.7,62.2,26,7.67,dezembro/2026
+Natal,Cidade Alta,apartamento,venda,4347.8,2982.1,5767.8,15,,dezembro/2026
+Natal,Cidade da Esperança,apartamento,venda,5244.7,4500.0,6061.0,17,,dezembro/2026
+Natal,Dix-Sept Rosado,apartamento,venda,6016.9,3396.4,6773.5,11,,dezembro/2026
+Natal,Lagoa Nova,apartamento,venda,6939.1,4622.1,8515.7,244,6.62,dezembro/2026
+Natal,Lagoa Nova,apartamento,aluguel,38.3,29.4,45.7,24,6.62,dezembro/2026
+Natal,Lagoa Seca,apartamento,venda,6363.6,5122.0,6825.4,13,,dezembro/2026
+Natal,Neópolis,apartamento,venda,6295.0,4906.9,6806.7,60,4.16,dezembro/2026
+Natal,Neópolis,apartamento,aluguel,21.8,17.4,30.5,9,4.16,dezembro/2026
+Natal,Nossa Senhora de Nazaré,apartamento,venda,7289.4,6779.5,9662.3,16,,dezembro/2026
+Natal,Nova Descoberta,apartamento,venda,4565.8,2584.0,5384.6,13,,dezembro/2026
+Natal,Pajuçara,apartamento,venda,2867.9,2278.5,4021.3,32,,dezembro/2026
+Natal,Petrópolis,apartamento,venda,6500.0,4428.1,9314.8,151,7.7,dezembro/2026
+Natal,Petrópolis,apartamento,aluguel,41.7,29.3,73.1,13,7.7,dezembro/2026
+Natal,Pitimbu,apartamento,venda,5440.2,4110.9,6065.3,38,7.87,dezembro/2026
+Natal,Pitimbu,apartamento,aluguel,35.7,33.7,39.6,9,7.87,dezembro/2026
+Natal,Planalto,apartamento,venda,2596.3,2177.9,3101.9,22,,dezembro/2026
+Natal,Ponta Negra,apartamento,venda,7069.7,5370.5,9479.2,240,9.01,dezembro/2026
+Natal,Ponta Negra,apartamento,aluguel,53.1,45.0,71.2,57,9.01,dezembro/2026
+Natal,Potengi,apartamento,venda,5179.2,3655.8,5931.9,12,,dezembro/2026
+Natal,Praia do Meio,apartamento,venda,3913.0,3333.3,4833.3,13,,dezembro/2026
+Natal,Redinha,apartamento,venda,3271.6,2331.2,5106.0,12,,dezembro/2026
+Natal,Ribeira,apartamento,venda,6537.7,4987.9,7383.8,18,,dezembro/2026
+Natal,Tirol,apartamento,venda,7589.3,4337.5,9670.4,247,9.19,dezembro/2026
+Natal,Tirol,apartamento,aluguel,58.1,41.6,72.7,28,9.19,dezembro/2026
+Natal,Vila de Ponta Negra,apartamento,venda,5765.3,3620.7,9821.4,5,,dezembro/2026
+Natal,Alecrim,terreno,venda,1592.4,944.7,2106.1,5,,dezembro/2026
+Natal,Candelária,terreno,venda,500.0,375.0,850.0,21,,dezembro/2026
+Natal,Capim Macio,terreno,venda,1667.2,1064.5,2139.6,9,,dezembro/2026
+Natal,Igapó,terreno,venda,1352.7,1057.1,1541.7,5,,dezembro/2026
+Natal,Lagoa Nova,terreno,venda,1639.3,1090.1,1888.3,15,,dezembro/2026
+Natal,Neópolis,terreno,venda,1087.5,774.8,1673.1,6,,dezembro/2026
+Natal,Nossa Senhora da Apresentação,terreno,venda,196.6,133.8,355.2,8,,dezembro/2026
+Natal,Pajuçara,terreno,venda,399.4,342.9,491.7,7,,dezembro/2026
+Natal,Pitimbu,terreno,venda,1447.1,1008.3,1671.5,18,,dezembro/2026
+Natal,Planalto,terreno,venda,350.0,195.8,750.0,11,,dezembro/2026
+Natal,Ponta Negra,terreno,venda,932.5,613.0,1274.4,56,,dezembro/2026
+Natal,Redinha,terreno,venda,250.0,120.0,269.2,5,,dezembro/2026
+Natal,Tirol,terreno,venda,1818.5,1088.8,1884.1,7,,dezembro/2026
+Natal,Barro Vermelho,sala,aluguel,55.6,52.6,57.9,5,,dezembro/2026
+Natal,Candelária,sala,venda,4968.5,4808.3,6075.9,6,18.48,dezembro/2026
+Natal,Candelária,sala,aluguel,76.5,62.6,117.9,15,18.48,dezembro/2026
+Natal,Capim Macio,sala,aluguel,46.2,40.3,87.5,6,,dezembro/2026
+Natal,Lagoa Nova,sala,venda,8619.1,5228.8,11457.3,22,8.42,dezembro/2026
+Natal,Lagoa Nova,sala,aluguel,60.5,46.8,89.4,24,8.42,dezembro/2026
+Natal,Lagoa Seca,sala,aluguel,80.0,39.1,105.3,5,,dezembro/2026
+Natal,Petrópolis,sala,venda,5936.4,3852.3,7650.5,20,12.35,dezembro/2026
+Natal,Petrópolis,sala,aluguel,61.1,44.7,72.4,11,12.35,dezembro/2026
+Natal,Ponta Negra,sala,aluguel,57.5,44.6,74.3,12,,dezembro/2026
+Natal,Tirol,sala,venda,11048.0,8652.2,12000.0,21,8.79,dezembro/2026
+Natal,Tirol,sala,aluguel,80.9,50.0,116.7,17,8.79,dezembro/2026
+Natal,Alecrim,galpao,aluguel,21.5,13.0,25.9,5,,dezembro/2026
+Natal,Candelária,galpao,aluguel,16.8,12.0,18.8,5,,dezembro/2026

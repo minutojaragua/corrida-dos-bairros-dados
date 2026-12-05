@@ -1,0 +1,33 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Nova Santa Rita,Berto Círio,casa,venda,3679.6,2641.7,5134.3,114,8.02,dezembro/2026
+Nova Santa Rita,Berto Círio,casa,aluguel,24.6,21.6,25.5,10,8.02,dezembro/2026
+Nova Santa Rita,Caju,casa,venda,2944.4,2382.4,3878.0,53,,dezembro/2026
+Nova Santa Rita,California,casa,venda,4225.0,2825.5,5564.5,74,7.75,dezembro/2026
+Nova Santa Rita,California,casa,aluguel,27.3,23.3,27.5,5,7.75,dezembro/2026
+Nova Santa Rita,Centro,casa,venda,4865.3,3428.0,6552.3,172,9.1,dezembro/2026
+Nova Santa Rita,Centro,casa,aluguel,36.9,25.9,42.3,11,9.1,dezembro/2026
+Nova Santa Rita,Cidade,casa,venda,8139.5,6794.9,9699.2,21,,dezembro/2026
+Nova Santa Rita,Floresta,casa,venda,5391.8,2487.7,6485.3,24,,dezembro/2026
+Nova Santa Rita,Jardins Parque Residencial,casa,venda,6196.4,6080.5,6818.2,9,,dezembro/2026
+Nova Santa Rita,Legano Bairro Cidade,casa,venda,9775.0,8922.6,10076.7,9,,dezembro/2026
+Nova Santa Rita,Morretes,casa,venda,1937.6,1461.5,2210.2,10,,dezembro/2026
+Nova Santa Rita,Pedreira,casa,venda,4157.7,2473.3,4746.0,17,,dezembro/2026
+Nova Santa Rita,Recanto da Quinta,casa,venda,6019.8,5232.1,6740.9,6,,dezembro/2026
+Nova Santa Rita,Reservas do Lago,casa,venda,7284.0,6949.3,7751.1,6,,dezembro/2026
+Nova Santa Rita,Sanga Funda,casa,venda,7003.9,4904.8,8260.4,61,,dezembro/2026
+Nova Santa Rita,Centro,apartamento,aluguel,32.0,23.8,44.0,5,,dezembro/2026
+Nova Santa Rita,Berto Círio,terreno,venda,425.6,306.7,585.1,78,,dezembro/2026
+Nova Santa Rita,Br 386,terreno,venda,921.4,850.2,961.3,5,,dezembro/2026
+Nova Santa Rita,Caju,terreno,venda,233.9,151.6,317.2,31,,dezembro/2026
+Nova Santa Rita,California,terreno,venda,389.5,159.7,499.5,66,,dezembro/2026
+Nova Santa Rita,Centro,terreno,venda,645.2,539.5,883.3,171,,dezembro/2026
+Nova Santa Rita,Floresta,terreno,venda,595.5,381.9,716.3,12,,dezembro/2026
+Nova Santa Rita,Jardim Santa Rita,terreno,venda,582.8,472.8,663.6,6,,dezembro/2026
+Nova Santa Rita,Jardins Parque Residencial,terreno,venda,492.8,453.0,542.7,7,,dezembro/2026
+Nova Santa Rita,Legano,terreno,venda,845.1,824.8,1197.0,8,,dezembro/2026
+Nova Santa Rita,Legano Bairro Cidade,terreno,venda,800.5,765.8,955.3,19,,dezembro/2026
+Nova Santa Rita,Legano Reserva,terreno,venda,1023.2,1010.7,1060.4,5,,dezembro/2026
+Nova Santa Rita,Pedreira,terreno,venda,100.0,92.3,190.0,7,,dezembro/2026
+Nova Santa Rita,Reservas do Lago,terreno,venda,731.9,664.8,843.7,7,,dezembro/2026
+Nova Santa Rita,Sanga Funda,terreno,venda,785.5,670.2,881.9,59,,dezembro/2026
+Nova Santa Rita,Centro,sala,aluguel,42.1,38.0,48.6,13,,dezembro/2026

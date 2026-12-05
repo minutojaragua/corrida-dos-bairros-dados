@@ -1,0 +1,205 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Joinville,Adhemar Garcia,apartamento,venda,4520.6,3236.4,5650.7,18,7.54,dezembro/2026
+Joinville,Adhemar Garcia,apartamento,aluguel,28.4,26.0,32.8,7,7.54,dezembro/2026
+Joinville,América,apartamento,venda,8965.6,6912.3,11826.2,829,4.93,dezembro/2026
+Joinville,América,apartamento,aluguel,36.8,29.1,46.7,114,4.93,dezembro/2026
+Joinville,Anita Garibaldi,apartamento,venda,7666.7,5989.8,9952.0,649,6.35,dezembro/2026
+Joinville,Anita Garibaldi,apartamento,aluguel,40.6,31.0,49.7,82,6.35,dezembro/2026
+Joinville,Atiradores,apartamento,venda,9053.6,6935.2,11328.1,513,4.9,dezembro/2026
+Joinville,Atiradores,apartamento,aluguel,37.0,28.6,45.8,54,4.9,dezembro/2026
+Joinville,Aventureiro,apartamento,venda,5289.2,4785.2,5984.4,58,6.4,dezembro/2026
+Joinville,Aventureiro,apartamento,aluguel,28.2,24.7,34.4,25,6.4,dezembro/2026
+Joinville,Bairro Gloria,apartamento,venda,8805.4,8637.7,9160.0,6,,dezembro/2026
+Joinville,Boa Vista,apartamento,venda,6185.7,4444.4,8422.5,45,6.09,dezembro/2026
+Joinville,Boa Vista,apartamento,aluguel,31.4,27.3,35.2,17,6.09,dezembro/2026
+Joinville,Boehmerwald,apartamento,venda,4524.9,3866.4,5373.9,18,8.51,dezembro/2026
+Joinville,Boehmerwald,apartamento,aluguel,32.1,24.8,37.4,19,8.51,dezembro/2026
+Joinville,Bom Retiro,apartamento,venda,6568.5,5364.0,7959.4,170,5.96,dezembro/2026
+Joinville,Bom Retiro,apartamento,aluguel,32.6,28.1,38.9,51,5.96,dezembro/2026
+Joinville,Bucarein,apartamento,venda,6097.6,4721.0,7777.8,141,6.93,dezembro/2026
+Joinville,Bucarein,apartamento,aluguel,35.2,27.7,45.1,46,6.93,dezembro/2026
+Joinville,Centro,apartamento,venda,8503.5,6619.0,11215.8,346,5.38,dezembro/2026
+Joinville,Centro,apartamento,aluguel,38.1,28.6,48.3,79,5.38,dezembro/2026
+Joinville,Comasa,apartamento,venda,5128.6,4255.3,6088.1,19,7.07,dezembro/2026
+Joinville,Comasa,apartamento,aluguel,30.2,28.0,32.3,8,7.07,dezembro/2026
+Joinville,Costa e Silva,apartamento,venda,6250.7,5102.8,7670.3,402,6.32,dezembro/2026
+Joinville,Costa e Silva,apartamento,aluguel,32.9,25.6,43.1,79,6.32,dezembro/2026
+Joinville,Espinheiros,apartamento,venda,5340.6,4562.2,6453.4,20,9.64,dezembro/2026
+Joinville,Espinheiros,apartamento,aluguel,42.9,38.6,45.7,5,9.64,dezembro/2026
+Joinville,Fátima,apartamento,venda,5254.2,4570.7,6532.5,23,6.28,dezembro/2026
+Joinville,Fátima,apartamento,aluguel,27.5,27.3,34.8,5,6.28,dezembro/2026
+Joinville,Floresta,apartamento,venda,5434.8,4487.2,6970.9,189,6.62,dezembro/2026
+Joinville,Floresta,apartamento,aluguel,30.0,26.1,36.0,46,6.62,dezembro/2026
+Joinville,Glória,apartamento,venda,7840.2,5961.8,10030.5,294,5.98,dezembro/2026
+Joinville,Glória,apartamento,aluguel,39.1,31.0,53.4,51,5.98,dezembro/2026
+Joinville,Guanabara,apartamento,venda,5853.3,4929.3,6945.4,51,6.03,dezembro/2026
+Joinville,Guanabara,apartamento,aluguel,29.4,26.8,35.3,9,6.03,dezembro/2026
+Joinville,Iririú,apartamento,venda,5379.7,4537.7,6965.3,123,7.09,dezembro/2026
+Joinville,Iririú,apartamento,aluguel,31.8,25.0,39.2,29,7.09,dezembro/2026
+Joinville,Itaum,apartamento,venda,5460.2,4380.7,6453.9,64,6.94,dezembro/2026
+Joinville,Itaum,apartamento,aluguel,31.6,27.3,34.4,13,6.94,dezembro/2026
+Joinville,Jardim Iririú,apartamento,venda,4894.2,4302.9,5318.0,24,7.01,dezembro/2026
+Joinville,Jardim Iririú,apartamento,aluguel,28.6,22.8,31.6,9,7.01,dezembro/2026
+Joinville,Jardim Paraíso,apartamento,venda,3926.0,3403.3,4347.8,7,,dezembro/2026
+Joinville,Jardim Sofia,apartamento,venda,5657.5,4762.0,6465.7,20,,dezembro/2026
+Joinville,Jarivatuba,apartamento,venda,4847.4,4446.0,5576.5,14,6.54,dezembro/2026
+Joinville,Jarivatuba,apartamento,aluguel,26.4,22.9,31.3,11,6.54,dezembro/2026
+Joinville,João Costa,apartamento,venda,4680.9,3891.3,5476.2,39,7.0,dezembro/2026
+Joinville,João Costa,apartamento,aluguel,27.3,24.3,31.7,9,7.0,dezembro/2026
+Joinville,Nova Brasília,apartamento,venda,5833.3,4535.5,6747.5,19,7.24,dezembro/2026
+Joinville,Nova Brasília,apartamento,aluguel,35.2,28.7,42.4,6,7.24,dezembro/2026
+Joinville,Paranaguamirim,apartamento,venda,4961.4,4044.3,5666.2,18,6.53,dezembro/2026
+Joinville,Paranaguamirim,apartamento,aluguel,27.0,22.0,29.8,9,6.53,dezembro/2026
+Joinville,Parque Guarani,apartamento,venda,4790.9,4508.7,5055.4,14,6.86,dezembro/2026
+Joinville,Parque Guarani,apartamento,aluguel,27.4,25.7,30.9,11,6.86,dezembro/2026
+Joinville,Petrópolis,apartamento,venda,5348.8,4483.3,6019.1,21,6.82,dezembro/2026
+Joinville,Petrópolis,apartamento,aluguel,30.4,25.2,32.7,7,6.82,dezembro/2026
+Joinville,Pirabeiraba,apartamento,venda,6087.0,5125.0,7141.7,25,5.84,dezembro/2026
+Joinville,Pirabeiraba,apartamento,aluguel,29.6,26.4,31.4,11,5.84,dezembro/2026
+Joinville,Pirabeiraba (Pirabeiraba),apartamento,venda,7183.9,6487.2,9605.7,14,,dezembro/2026
+Joinville,Saguaçu,apartamento,venda,7285.0,5655.8,8895.3,442,5.44,dezembro/2026
+Joinville,Saguaçu,apartamento,aluguel,33.0,28.6,41.1,44,5.44,dezembro/2026
+Joinville,Santa Catarina,apartamento,venda,5072.7,4386.4,6060.9,23,7.1,dezembro/2026
+Joinville,Santa Catarina,apartamento,aluguel,30.0,28.0,31.9,8,7.1,dezembro/2026
+Joinville,Santo Antônio,apartamento,venda,7361.1,5661.9,9771.5,456,5.58,dezembro/2026
+Joinville,Santo Antônio,apartamento,aluguel,34.2,28.3,43.3,69,5.58,dezembro/2026
+Joinville,São Marcos,apartamento,venda,5587.3,4855.7,6840.2,32,6.14,dezembro/2026
+Joinville,São Marcos,apartamento,aluguel,28.6,22.7,30.9,18,6.14,dezembro/2026
+Joinville,Vila Nova,apartamento,venda,5120.0,4395.8,6443.8,107,6.59,dezembro/2026
+Joinville,Vila Nova,apartamento,aluguel,28.1,22.9,32.5,24,6.59,dezembro/2026
+Joinville,Zona Industrial Norte,apartamento,venda,6121.4,4727.3,6588.9,13,6.39,dezembro/2026
+Joinville,Zona Industrial Norte,apartamento,aluguel,32.6,25.8,41.7,6,6.39,dezembro/2026
+Joinville,Adhemar Garcia,casa,venda,4635.2,3682.6,5271.3,46,,dezembro/2026
+Joinville,América,casa,venda,7718.4,6527.8,9334.7,208,5.38,dezembro/2026
+Joinville,América,casa,aluguel,34.6,25.3,54.8,13,5.38,dezembro/2026
+Joinville,Anita Garibaldi,casa,venda,5842.6,4635.6,7051.8,138,6.7,dezembro/2026
+Joinville,Anita Garibaldi,casa,aluguel,32.6,23.3,37.1,13,6.7,dezembro/2026
+Joinville,Atiradores,casa,venda,6988.9,5208.3,8783.3,39,,dezembro/2026
+Joinville,Aventureiro,casa,venda,5151.3,3506.4,6361.6,126,6.99,dezembro/2026
+Joinville,Aventureiro,casa,aluguel,30.0,26.7,36.3,11,6.99,dezembro/2026
+Joinville,Boa Vista,casa,venda,5643.5,4546.4,6624.9,135,5.95,dezembro/2026
+Joinville,Boa Vista,casa,aluguel,28.0,25.2,34.9,10,5.95,dezembro/2026
+Joinville,Boehmerwald,casa,venda,4389.0,3063.0,5401.8,94,6.84,dezembro/2026
+Joinville,Boehmerwald,casa,aluguel,25.0,22.5,29.3,8,6.84,dezembro/2026
+Joinville,Bom Retiro,casa,venda,6044.9,5254.6,7007.3,191,7.21,dezembro/2026
+Joinville,Bom Retiro,casa,aluguel,36.3,30.8,41.2,18,7.21,dezembro/2026
+Joinville,Bucarein,casa,venda,4800.3,3983.5,6107.6,42,,dezembro/2026
+Joinville,Centro,casa,venda,6032.0,4701.1,7099.6,18,,dezembro/2026
+Joinville,Centro (Pirabeiraba),casa,venda,6571.7,4918.4,7656.7,14,,dezembro/2026
+Joinville,Comasa,casa,venda,4920.4,3744.0,5794.6,70,,dezembro/2026
+Joinville,Costa e Silva,casa,venda,5697.6,4936.0,6531.4,220,6.44,dezembro/2026
+Joinville,Costa e Silva,casa,aluguel,30.6,27.6,33.1,9,6.44,dezembro/2026
+Joinville,Dona Francisca (Pirabeiraba),casa,venda,4884.4,4600.0,6060.6,5,,dezembro/2026
+Joinville,Espinheiros,casa,venda,5517.3,4599.5,6346.4,39,,dezembro/2026
+Joinville,Fátima,casa,venda,4140.1,2727.3,5247.5,33,,dezembro/2026
+Joinville,Floresta,casa,venda,5217.0,4179.5,6337.5,239,6.46,dezembro/2026
+Joinville,Floresta,casa,aluguel,28.1,24.1,36.4,17,6.46,dezembro/2026
+Joinville,Glória,casa,venda,7272.7,5898.3,8675.9,283,5.46,dezembro/2026
+Joinville,Glória,casa,aluguel,33.1,29.7,51.2,10,5.46,dezembro/2026
+Joinville,Guanabara,casa,venda,5051.8,3839.5,5976.6,88,8.62,dezembro/2026
+Joinville,Guanabara,casa,aluguel,36.3,35.0,39.4,6,8.62,dezembro/2026
+Joinville,Iririú,casa,venda,5426.8,4425.9,6327.5,174,6.52,dezembro/2026
+Joinville,Iririú,casa,aluguel,29.5,24.3,38.5,10,6.52,dezembro/2026
+Joinville,Itaum,casa,venda,5098.0,3778.2,5810.9,84,,dezembro/2026
+Joinville,Itinga,casa,venda,3940.0,3191.8,5423.0,32,,dezembro/2026
+Joinville,Jardim Iririú,casa,venda,5278.5,4259.9,5840.8,72,,dezembro/2026
+Joinville,Jardim Paraíso,casa,venda,5129.0,3417.2,5848.0,38,5.52,dezembro/2026
+Joinville,Jardim Paraíso,casa,aluguel,23.6,20.8,27.6,6,5.52,dezembro/2026
+Joinville,Jardim Sofia,casa,venda,6017.2,5182.5,7016.3,47,,dezembro/2026
+Joinville,Jarivatuba,casa,venda,4487.2,3599.3,5396.8,41,7.09,dezembro/2026
+Joinville,Jarivatuba,casa,aluguel,26.5,25.8,30.9,6,7.09,dezembro/2026
+Joinville,João Costa,casa,venda,4347.8,3382.7,5409.1,66,6.43,dezembro/2026
+Joinville,João Costa,casa,aluguel,23.3,22.9,31.7,5,6.43,dezembro/2026
+Joinville,Morro do Meio,casa,venda,3783.8,3072.9,5256.2,35,,dezembro/2026
+Joinville,Nova Brasília,casa,venda,4944.4,3987.8,5845.5,95,7.09,dezembro/2026
+Joinville,Nova Brasília,casa,aluguel,29.2,25.0,33.6,9,7.09,dezembro/2026
+Joinville,Paranaguamirim,casa,venda,4410.3,2808.4,5181.3,59,5.99,dezembro/2026
+Joinville,Paranaguamirim,casa,aluguel,22.0,16.4,26.2,8,5.99,dezembro/2026
+Joinville,Parque Guarani,casa,venda,4175.0,3299.0,5198.0,36,8.31,dezembro/2026
+Joinville,Parque Guarani,casa,aluguel,28.9,27.3,32.9,7,8.31,dezembro/2026
+Joinville,Petrópolis,casa,venda,4848.5,3670.3,5603.8,75,7.05,dezembro/2026
+Joinville,Petrópolis,casa,aluguel,28.5,26.0,30.8,12,7.05,dezembro/2026
+Joinville,Pirabeiraba,casa,venda,7862.5,5929.9,9052.1,30,,dezembro/2026
+Joinville,Pirabeiraba (Pirabeiraba),casa,venda,5935.4,4647.5,8583.9,24,,dezembro/2026
+Joinville,Profipo,casa,venda,3729.3,3642.9,4333.3,5,,dezembro/2026
+Joinville,Saguaçu,casa,venda,6449.3,5621.0,7389.5,218,5.06,dezembro/2026
+Joinville,Saguaçu,casa,aluguel,27.2,26.5,32.8,8,5.06,dezembro/2026
+Joinville,Santa Catarina,casa,venda,4890.0,4200.0,5493.0,45,7.95,dezembro/2026
+Joinville,Santa Catarina,casa,aluguel,32.4,29.0,33.9,7,7.95,dezembro/2026
+Joinville,Santo Antônio,casa,venda,6092.2,4925.9,7247.1,92,,dezembro/2026
+Joinville,São Marcos,casa,venda,5876.0,4870.5,6919.4,60,,dezembro/2026
+Joinville,Ulisses Guimarães,casa,venda,4668.1,3271.6,5133.9,6,,dezembro/2026
+Joinville,Ulysses Guimarães,casa,venda,4754.1,3196.9,5326.0,12,,dezembro/2026
+Joinville,Vila Nova,casa,venda,5454.5,4540.9,6753.5,253,6.4,dezembro/2026
+Joinville,Vila Nova,casa,aluguel,29.1,21.4,38.0,18,6.4,dezembro/2026
+Joinville,Zona Industrial Norte,casa,venda,5409.9,4375.0,5673.3,9,,dezembro/2026
+Joinville,América,terreno,venda,1957.3,1469.0,2676.8,67,,dezembro/2026
+Joinville,Anita Garibaldi,terreno,venda,1351.4,1056.9,1896.6,69,,dezembro/2026
+Joinville,Atiradores,terreno,venda,1923.1,1332.2,2550.8,23,,dezembro/2026
+Joinville,Aventureiro,terreno,venda,1107.6,991.1,1199.2,14,,dezembro/2026
+Joinville,Boa Vista,terreno,venda,1111.7,756.5,1403.1,29,,dezembro/2026
+Joinville,Boehmerwald,terreno,venda,744.4,604.8,946.4,27,,dezembro/2026
+Joinville,Bom Retiro,terreno,venda,1000.0,713.1,1239.5,35,,dezembro/2026
+Joinville,Bucarein,terreno,venda,1733.3,1267.4,2144.7,23,,dezembro/2026
+Joinville,Centro,terreno,venda,2227.3,1511.6,3211.1,14,,dezembro/2026
+Joinville,Centro (Pirabeiraba),terreno,venda,954.5,669.9,1244.2,9,,dezembro/2026
+Joinville,Costa e Silva,terreno,venda,1248.8,964.8,1696.0,39,,dezembro/2026
+Joinville,Espinheiros,terreno,venda,1513.8,1393.4,1617.8,19,,dezembro/2026
+Joinville,Fátima,terreno,venda,675.0,571.6,759.4,6,,dezembro/2026
+Joinville,Floresta,terreno,venda,953.2,757.8,1154.9,70,,dezembro/2026
+Joinville,Glória,terreno,venda,1191.5,940.8,1751.3,62,,dezembro/2026
+Joinville,Guanabara,terreno,venda,1441.7,1081.5,1643.5,12,,dezembro/2026
+Joinville,Iririú,terreno,venda,1022.3,823.4,1305.6,35,,dezembro/2026
+Joinville,Itaum,terreno,venda,830.3,556.4,979.7,30,,dezembro/2026
+Joinville,Itinga,terreno,venda,667.6,312.2,759.4,24,,dezembro/2026
+Joinville,Jardim Iririú,terreno,venda,1111.2,1052.0,1328.3,6,,dezembro/2026
+Joinville,Jardim Paraíso,terreno,venda,859.0,811.4,890.5,6,,dezembro/2026
+Joinville,Jarivatuba,terreno,venda,877.3,714.0,1183.7,14,,dezembro/2026
+Joinville,João Costa,terreno,venda,600.3,465.0,722.2,13,,dezembro/2026
+Joinville,Nova Brasília,terreno,venda,699.8,551.3,879.6,33,,dezembro/2026
+Joinville,Paranaguamirim,terreno,venda,616.1,431.1,708.2,18,,dezembro/2026
+Joinville,Parque Guarani,terreno,venda,642.9,499.3,739.5,8,,dezembro/2026
+Joinville,Petrópolis,terreno,venda,588.9,519.9,971.1,13,,dezembro/2026
+Joinville,Pirabeiraba,terreno,venda,452.5,200.6,1302.7,18,,dezembro/2026
+Joinville,Pirabeiraba (Pirabeiraba),terreno,venda,824.4,549.6,1302.7,14,,dezembro/2026
+Joinville,Profipo,terreno,venda,711.9,627.5,717.9,9,,dezembro/2026
+Joinville,Rio Bonito (Pirabeiraba),terreno,venda,382.0,368.2,446.5,11,,dezembro/2026
+Joinville,Saguaçu,terreno,venda,1512.1,1101.9,1851.9,37,,dezembro/2026
+Joinville,Santa Catarina,terreno,venda,768.4,525.0,855.4,19,,dezembro/2026
+Joinville,Santo Antônio,terreno,venda,1423.8,1295.3,2257.3,15,,dezembro/2026
+Joinville,São Marcos,terreno,venda,551.3,474.1,893.4,12,,dezembro/2026
+Joinville,Vila Nova,terreno,venda,984.7,796.2,1625.0,92,,dezembro/2026
+Joinville,Zona Industrial Norte,terreno,venda,832.5,671.7,1232.0,12,,dezembro/2026
+Joinville,América,sala,venda,10940.8,9392.1,12792.9,14,7.02,dezembro/2026
+Joinville,América,sala,aluguel,64.0,43.0,72.7,49,7.02,dezembro/2026
+Joinville,Anita Garibaldi,sala,venda,8503.4,5170.1,12777.3,5,7.38,dezembro/2026
+Joinville,Anita Garibaldi,sala,aluguel,52.3,39.0,79.3,38,7.38,dezembro/2026
+Joinville,Atiradores,sala,venda,12681.7,11139.9,14501.7,8,5.32,dezembro/2026
+Joinville,Atiradores,sala,aluguel,56.2,50.2,80.8,8,5.32,dezembro/2026
+Joinville,Aventureiro,sala,aluguel,27.0,25.1,30.3,7,,dezembro/2026
+Joinville,Boa Vista,sala,aluguel,40.0,28.8,48.9,13,,dezembro/2026
+Joinville,Boehmerwald,sala,aluguel,40.0,32.3,59.3,9,,dezembro/2026
+Joinville,Bom Retiro,sala,aluguel,56.3,48.4,70.0,15,,dezembro/2026
+Joinville,Bucarein,sala,aluguel,42.6,31.8,50.1,14,,dezembro/2026
+Joinville,Centro,sala,venda,5595.3,4653.0,7524.8,39,7.7,dezembro/2026
+Joinville,Centro,sala,aluguel,35.9,26.7,49.3,93,7.7,dezembro/2026
+Joinville,Costa e Silva,sala,aluguel,48.6,44.1,58.6,17,,dezembro/2026
+Joinville,Fátima,sala,aluguel,34.9,30.2,43.8,6,,dezembro/2026
+Joinville,Floresta,sala,aluguel,35.8,30.3,47.0,16,,dezembro/2026
+Joinville,Glória,sala,venda,13288.4,11254.7,14457.8,7,4.31,dezembro/2026
+Joinville,Glória,sala,aluguel,47.7,34.7,95.1,10,4.31,dezembro/2026
+Joinville,Guanabara,sala,aluguel,30.6,27.3,41.3,8,,dezembro/2026
+Joinville,Iririú,sala,aluguel,45.5,36.1,57.4,31,,dezembro/2026
+Joinville,Itaum,sala,aluguel,46.7,35.0,51.6,7,,dezembro/2026
+Joinville,Jardim Iririú,sala,aluguel,24.5,22.9,30.0,5,,dezembro/2026
+Joinville,Saguaçu,sala,aluguel,34.9,28.9,47.8,16,,dezembro/2026
+Joinville,Santo Antônio,sala,aluguel,60.0,36.8,64.5,11,,dezembro/2026
+Joinville,Vila Nova,sala,aluguel,36.0,33.3,54.5,9,,dezembro/2026
+Joinville,Bom Retiro,galpao,aluguel,34.0,29.4,35.0,7,,dezembro/2026
+Joinville,Costa e Silva,galpao,aluguel,30.0,25.4,30.0,5,,dezembro/2026
+Joinville,Itinga,galpao,aluguel,23.9,23.8,27.2,5,,dezembro/2026
+Joinville,Paranaguamirim,galpao,aluguel,19.2,17.4,20.3,6,,dezembro/2026
+Joinville,Pirabeiraba,galpao,aluguel,23.1,5.4,30.0,11,,dezembro/2026
+Joinville,Santa Catarina,galpao,aluguel,29.1,14.8,41.4,8,,dezembro/2026
+Joinville,Vila Nova,galpao,aluguel,27.6,24.9,30.0,13,,dezembro/2026
+Joinville,Zona Industrial Norte,galpao,aluguel,25.0,23.3,26.3,11,,dezembro/2026

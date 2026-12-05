@@ -1,0 +1,311 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Gravataí,Águas Mortas,casa,venda,4425.9,3984.1,4879.4,15,,dezembro/2026
+Gravataí,Alphaville,casa,venda,9614.9,8264.0,10951.8,198,8.4,dezembro/2026
+Gravataí,Alphaville,casa,aluguel,67.3,56.5,84.7,77,8.4,dezembro/2026
+Gravataí,Altaville,casa,venda,4900.0,3492.1,5465.1,17,,dezembro/2026
+Gravataí,Auxiliadora,casa,venda,3710.0,2833.3,4907.7,73,,dezembro/2026
+Gravataí,Barnabé,casa,venda,4186.2,3198.6,5449.6,96,8.0,dezembro/2026
+Gravataí,Barnabé,casa,aluguel,27.9,19.1,45.9,18,8.0,dezembro/2026
+Gravataí,Barro Vermelho,casa,venda,8333.3,6428.1,10219.0,31,,dezembro/2026
+Gravataí,Bela Vista,casa,venda,5230.8,3927.2,6383.3,131,9.31,dezembro/2026
+Gravataí,Bela Vista,casa,aluguel,40.6,34.0,53.8,16,9.31,dezembro/2026
+Gravataí,Bom Princípio,casa,venda,4083.3,2911.2,5032.4,39,,dezembro/2026
+Gravataí,Bom Sucesso,casa,venda,4060.5,2982.0,5388.0,132,6.94,dezembro/2026
+Gravataí,Bom Sucesso,casa,aluguel,23.5,19.4,31.7,16,6.94,dezembro/2026
+Gravataí,Bonsucesso,casa,venda,5197.9,3535.4,6084.7,7,,dezembro/2026
+Gravataí,Bosques do Sul,casa,venda,6167.9,5396.8,6746.8,14,,dezembro/2026
+Gravataí,Breno Garcia,casa,venda,3653.1,3394.3,4036.6,16,,dezembro/2026
+Gravataí,Caça e Pesca,casa,venda,4333.3,3766.6,6320.8,39,,dezembro/2026
+Gravataí,Cadiz,casa,venda,6069.8,5471.2,6896.7,36,,dezembro/2026
+Gravataí,Castelo Branco,casa,venda,3432.2,2484.4,4479.1,52,,dezembro/2026
+Gravataí,Central,casa,venda,3587.7,2796.1,5248.5,23,,dezembro/2026
+Gravataí,Central Square,casa,venda,8634.9,6091.2,8866.7,8,,dezembro/2026
+Gravataí,Centro,casa,venda,7194.8,4714.3,9561.0,431,5.5,dezembro/2026
+Gravataí,Centro,casa,aluguel,33.0,23.9,51.1,79,5.5,dezembro/2026
+Gravataí,Cidade,casa,venda,12974.1,12606.8,14975.0,13,,dezembro/2026
+Gravataí,Cohab A,casa,venda,3569.9,2612.2,4530.7,31,,dezembro/2026
+Gravataí,Cohab B,casa,venda,3721.8,2619.3,4787.5,44,,dezembro/2026
+Gravataí,Cohab C,casa,venda,3036.7,2374.6,4075.9,32,,dezembro/2026
+Gravataí,Cruzeiro,casa,venda,3987.5,2421.1,4950.0,25,,dezembro/2026
+Gravataí,Cyrela Landscape Seminario,casa,venda,9187.3,7975.3,10047.5,87,,dezembro/2026
+Gravataí,Diva Lessa de Jesus,casa,venda,4934.2,4074.8,6908.2,27,6.81,dezembro/2026
+Gravataí,Diva Lessa de Jesus,casa,aluguel,28.0,25.6,42.5,8,6.81,dezembro/2026
+Gravataí,Dom Feliciano,casa,venda,5145.8,3996.7,6393.8,254,6.41,dezembro/2026
+Gravataí,Dom Feliciano,casa,aluguel,27.5,22.2,36.2,59,6.41,dezembro/2026
+Gravataí,Dona Mercedes,casa,venda,4605.3,3921.4,5183.3,41,8.39,dezembro/2026
+Gravataí,Dona Mercedes,casa,aluguel,32.2,27.7,35.3,8,8.39,dezembro/2026
+Gravataí,Garden Ville,casa,venda,6249.5,5824.2,6722.8,38,,dezembro/2026
+Gravataí,Gardenville Bairro Planejado,casa,venda,6123.6,5841.0,6492.6,8,,dezembro/2026
+Gravataí,Girassol,casa,venda,4257.1,3441.2,4626.9,49,5.98,dezembro/2026
+Gravataí,Girassol,casa,aluguel,21.2,20.2,25.3,11,5.98,dezembro/2026
+Gravataí,Ibiza,casa,venda,4500.0,3365.8,5245.9,27,,dezembro/2026
+Gravataí,Itacolomi I (Itacolomi),casa,venda,4946.4,4680.8,5433.0,6,,dezembro/2026
+Gravataí,Jansen,casa,venda,5940.2,4006.1,6768.2,144,7.29,dezembro/2026
+Gravataí,Jansen,casa,aluguel,36.1,29.4,46.3,23,7.29,dezembro/2026
+Gravataí,Jardim do Cedro,casa,venda,3600.0,2726.6,4433.3,45,,dezembro/2026
+Gravataí,Landscape Seminario,casa,venda,10176.3,9402.7,11074.5,56,,dezembro/2026
+Gravataí,Loteamento Jardim Timbaúva,casa,venda,5990.0,4833.3,7007.7,183,7.79,dezembro/2026
+Gravataí,Loteamento Jardim Timbaúva,casa,aluguel,38.9,29.6,51.1,15,7.79,dezembro/2026
+Gravataí,Loteamento Rural Palermo,casa,venda,3555.6,2888.9,3926.5,7,,dezembro/2026
+Gravataí,Loteamento Vila Rica,casa,venda,3750.0,3241.0,4998.9,11,,dezembro/2026
+Gravataí,Marrocos,casa,venda,2663.3,2079.5,4492.7,28,12.66,dezembro/2026
+Gravataí,Marrocos,casa,aluguel,28.1,22.3,29.9,6,12.66,dezembro/2026
+Gravataí,Mato Alto,casa,venda,4380.6,3304.9,5182.2,32,8.63,dezembro/2026
+Gravataí,Mato Alto,casa,aluguel,31.5,29.8,36.5,6,8.63,dezembro/2026
+Gravataí,Mirá,casa,venda,7144.6,6692.1,7592.8,14,,dezembro/2026
+Gravataí,Monte Belo,casa,venda,4058.7,3042.2,5078.4,48,8.13,dezembro/2026
+Gravataí,Monte Belo,casa,aluguel,27.5,18.2,34.2,12,8.13,dezembro/2026
+Gravataí,Morada do Vale I,casa,venda,4884.4,3310.7,6034.8,130,6.07,dezembro/2026
+Gravataí,Morada do Vale I,casa,aluguel,24.7,21.1,28.5,6,6.07,dezembro/2026
+Gravataí,Morada do Vale II,casa,venda,4966.7,3786.4,6040.6,117,,dezembro/2026
+Gravataí,Morada do Vale III,casa,venda,3922.0,2555.6,4630.4,41,9.55,dezembro/2026
+Gravataí,Morada do Vale III,casa,aluguel,31.2,24.6,38.5,6,9.55,dezembro/2026
+Gravataí,Morada Gaúcha,casa,venda,8800.0,4725.0,12333.3,69,,dezembro/2026
+Gravataí,Moradas do Sobrado,casa,venda,4666.7,3817.2,5574.3,103,5.89,dezembro/2026
+Gravataí,Moradas do Sobrado,casa,aluguel,22.9,21.8,51.2,7,5.89,dezembro/2026
+Gravataí,Morungava,casa,venda,2884.6,2458.6,3318.2,7,,dezembro/2026
+Gravataí,Natal,casa,venda,4000.0,2925.5,5507.5,53,,dezembro/2026
+Gravataí,Neópolis,casa,venda,4521.9,3493.1,6242.9,152,7.3,dezembro/2026
+Gravataí,Neópolis,casa,aluguel,27.5,22.1,45.2,19,7.3,dezembro/2026
+Gravataí,Nossa Chácara,casa,venda,4018.3,2471.0,4824.2,60,,dezembro/2026
+Gravataí,Novo Mundo,casa,venda,3515.9,2694.0,4382.2,15,,dezembro/2026
+Gravataí,Oriço,casa,venda,4791.7,3561.6,6127.5,117,7.51,dezembro/2026
+Gravataí,Oriço,casa,aluguel,30.0,26.0,45.0,9,7.51,dezembro/2026
+Gravataí,Padre Réus,casa,venda,3336.2,2383.4,3642.2,10,,dezembro/2026
+Gravataí,Palermo,casa,venda,6540.7,6302.1,6971.4,6,,dezembro/2026
+Gravataí,Paradiso,casa,venda,5000.0,3729.0,6195.7,54,6.29,dezembro/2026
+Gravataí,Paradiso,casa,aluguel,26.2,24.9,32.0,6,6.29,dezembro/2026
+Gravataí,Paragem dos Verdes Campos,casa,venda,8354.4,6678.1,10072.1,144,4.31,dezembro/2026
+Gravataí,Paragem dos Verdes Campos,casa,aluguel,30.0,28.5,34.9,15,4.31,dezembro/2026
+Gravataí,Parque da Matriz,casa,venda,6009.0,5202.8,7313.7,52,,dezembro/2026
+Gravataí,Parque do Itatiaia,casa,venda,4272.7,3730.6,4895.6,16,,dezembro/2026
+Gravataí,Parque dos Anjos,casa,venda,3961.2,3168.8,5000.0,172,,dezembro/2026
+Gravataí,Parque dos Búzios,casa,venda,4823.2,3181.8,5090.8,5,,dezembro/2026
+Gravataí,Parque dos Eucalíptos,casa,venda,3931.0,2916.7,4927.5,49,,dezembro/2026
+Gravataí,Parque Florido,casa,venda,3476.9,2685.9,4742.0,36,,dezembro/2026
+Gravataí,Parque Ipiranga,casa,venda,4400.0,3285.7,5762.9,69,,dezembro/2026
+Gravataí,Parque Itacolomi,casa,venda,4783.6,3805.2,5726.4,30,,dezembro/2026
+Gravataí,Parque Olinda,casa,venda,4089.3,3187.5,4669.0,55,9.07,dezembro/2026
+Gravataí,Parque Olinda,casa,aluguel,30.9,27.0,37.7,7,9.07,dezembro/2026
+Gravataí,Passo das Pedras,casa,venda,6419.8,5599.4,7517.1,64,4.39,dezembro/2026
+Gravataí,Passo das Pedras,casa,aluguel,23.5,17.8,28.3,21,4.39,dezembro/2026
+Gravataí,Passos dos Ferreiros,casa,venda,3819.4,3194.6,4695.7,48,7.79,dezembro/2026
+Gravataí,Passos dos Ferreiros,casa,aluguel,24.8,20.4,25.3,5,7.79,dezembro/2026
+Gravataí,Prado,casa,venda,11122.1,9841.2,12666.4,44,,dezembro/2026
+Gravataí,Prado Bairro Cidade,casa,venda,12250.0,10884.4,13277.2,41,,dezembro/2026
+Gravataí,Prado Bairro-Cidade (Barro Vermelho),casa,venda,11569.9,10310.3,12833.3,13,,dezembro/2026
+Gravataí,Prado Los Alamos,casa,venda,12240.8,11427.2,12849.6,26,,dezembro/2026
+Gravataí,Primavera,casa,venda,6594.1,6097.6,7051.3,37,,dezembro/2026
+Gravataí,Recanto Corcunda,casa,venda,7087.3,4586.4,7830.7,24,,dezembro/2026
+Gravataí,Renascença,casa,venda,5524.5,4785.7,6500.0,69,,dezembro/2026
+Gravataí,Reserva Bela Vista,casa,venda,6300.0,5608.1,7276.2,85,,dezembro/2026
+Gravataí,Reserva do Arvoredo,casa,venda,6270.8,5671.9,7279.1,46,,dezembro/2026
+Gravataí,Reserva Dom Feliciano,casa,venda,6241.0,5452.0,6793.6,48,,dezembro/2026
+Gravataí,Residence Park,casa,venda,3875.0,2702.2,6210.0,14,,dezembro/2026
+Gravataí,Residencial Giardino (Barro Vermelho),casa,venda,9662.9,9085.0,10344.1,5,,dezembro/2026
+Gravataí,Residencial Jaqueline,casa,venda,7333.3,6683.1,7437.5,5,,dezembro/2026
+Gravataí,Residencial Terra Nova,casa,venda,6883.8,5829.6,7318.1,8,,dezembro/2026
+Gravataí,Rincão da Madalena,casa,venda,4000.4,3297.8,4977.6,38,7.5,dezembro/2026
+Gravataí,Rincão da Madalena,casa,aluguel,25.0,21.2,28.0,6,7.5,dezembro/2026
+Gravataí,Rosa Maria,casa,venda,4422.2,1756.2,5234.6,7,,dezembro/2026
+Gravataí,Sagrada Família,casa,venda,5044.5,2477.8,6717.3,10,,dezembro/2026
+Gravataí,Salgado Filho,casa,venda,4615.4,3268.3,5935.0,117,6.94,dezembro/2026
+Gravataí,Salgado Filho,casa,aluguel,26.7,20.4,34.6,23,6.94,dezembro/2026
+Gravataí,Santa Cruz,casa,venda,4889.0,3562.8,5994.5,176,6.09,dezembro/2026
+Gravataí,Santa Cruz,casa,aluguel,24.8,21.2,31.1,22,6.09,dezembro/2026
+Gravataí,Santa Fé,casa,venda,4000.0,3152.6,4905.7,45,,dezembro/2026
+Gravataí,Santo Antônio,casa,venda,3737.8,3592.3,5458.5,7,,dezembro/2026
+Gravataí,São Geraldo,casa,venda,3839.6,3335.0,4655.6,14,,dezembro/2026
+Gravataí,São Jerônimo,casa,venda,4391.8,2907.9,5495.2,74,,dezembro/2026
+Gravataí,São Judas Tadeu,casa,venda,2998.3,2133.1,3523.8,18,,dezembro/2026
+Gravataí,São Luiz,casa,venda,4994.9,4149.3,5613.8,46,,dezembro/2026
+Gravataí,São Vicente,casa,venda,8111.6,4414.3,10000.0,241,6.95,dezembro/2026
+Gravataí,São Vicente,casa,aluguel,47.0,31.1,62.1,43,6.95,dezembro/2026
+Gravataí,São Vicente - Alphaville,casa,venda,7500.0,5322.5,9318.8,7,,dezembro/2026
+Gravataí,Sítio Gaúcho,casa,venda,3882.3,3173.4,4492.4,26,,dezembro/2026
+Gravataí,Sítio Sobrado,casa,venda,5107.1,4281.2,5459.7,10,,dezembro/2026
+Gravataí,Terranova,casa,venda,6025.7,5753.4,6650.3,56,,dezembro/2026
+Gravataí,Terranova Bairro Planejado,casa,venda,6350.3,5519.5,6580.8,6,,dezembro/2026
+Gravataí,Terras Alpha,casa,venda,8213.6,7645.3,9006.7,51,7.3,dezembro/2026
+Gravataí,Terras Alpha,casa,aluguel,50.0,50.0,55.1,5,7.3,dezembro/2026
+Gravataí,Vale Ville,casa,venda,6969.0,6087.3,8142.1,133,8.32,dezembro/2026
+Gravataí,Vale Ville,casa,aluguel,48.3,43.5,57.3,11,8.32,dezembro/2026
+Gravataí,Vera Cruz,casa,venda,3711.8,2500.0,4914.9,67,7.66,dezembro/2026
+Gravataí,Vera Cruz,casa,aluguel,23.7,17.0,28.7,8,7.66,dezembro/2026
+Gravataí,Vila Cledi,casa,venda,2362.6,2100.1,3789.5,11,,dezembro/2026
+Gravataí,Vila Imperial,casa,venda,4166.7,3405.5,5971.8,51,,dezembro/2026
+Gravataí,Vila Morada Gaúcha,casa,venda,6581.3,4609.1,9483.9,34,,dezembro/2026
+Gravataí,Villa Lucchesi,casa,venda,7239.7,6215.0,8515.8,102,9.66,dezembro/2026
+Gravataí,Villa Lucchesi,casa,aluguel,58.3,51.1,66.9,12,9.66,dezembro/2026
+Gravataí,Villagio Palermo,casa,venda,6094.7,5324.1,6770.2,23,,dezembro/2026
+Gravataí,Alphaville,apartamento,venda,10100.0,7682.9,12036.5,21,,dezembro/2026
+Gravataí,Barnabé,apartamento,venda,4142.2,3602.1,4746.5,52,7.13,dezembro/2026
+Gravataí,Barnabé,apartamento,aluguel,24.6,21.8,29.5,22,7.13,dezembro/2026
+Gravataí,Bom Princípio,apartamento,venda,3846.2,3332.8,4076.4,19,,dezembro/2026
+Gravataí,Bom Sucesso,apartamento,venda,3712.4,3191.7,4357.1,41,9.05,dezembro/2026
+Gravataí,Bom Sucesso,apartamento,aluguel,28.0,25.4,30.7,13,9.05,dezembro/2026
+Gravataí,Caça e Pesca,apartamento,venda,3836.2,3361.7,4454.3,21,,dezembro/2026
+Gravataí,Central,apartamento,venda,4283.0,3431.0,5243.9,9,,dezembro/2026
+Gravataí,Centro,apartamento,venda,5944.1,4384.2,7801.2,286,5.87,dezembro/2026
+Gravataí,Centro,apartamento,aluguel,29.1,22.1,38.2,95,5.87,dezembro/2026
+Gravataí,Cohab A,apartamento,venda,3953.5,3661.2,4813.0,13,,dezembro/2026
+Gravataí,Cohab B,apartamento,venda,4411.8,4069.8,5222.2,9,,dezembro/2026
+Gravataí,Cohab C,apartamento,venda,4321.0,3829.3,4743.9,13,7.89,dezembro/2026
+Gravataí,Cohab C,apartamento,aluguel,28.4,22.9,33.2,7,7.89,dezembro/2026
+Gravataí,Cruzeiro,apartamento,venda,3461.5,2997.5,3754.7,5,,dezembro/2026
+Gravataí,Dom Feliciano,apartamento,venda,7448.9,5213.0,8762.0,104,8.38,dezembro/2026
+Gravataí,Dom Feliciano,apartamento,aluguel,52.0,33.1,64.1,20,8.38,dezembro/2026
+Gravataí,Dona Mercedes,apartamento,venda,4130.4,3610.0,4656.2,23,,dezembro/2026
+Gravataí,Jansen,apartamento,venda,4992.4,4095.9,5833.3,109,6.47,dezembro/2026
+Gravataí,Jansen,apartamento,aluguel,26.9,21.4,35.6,38,6.47,dezembro/2026
+Gravataí,Marrocos,apartamento,venda,3738.1,3468.5,3978.7,6,,dezembro/2026
+Gravataí,Monte Belo,apartamento,venda,4522.7,4197.6,5053.2,19,,dezembro/2026
+Gravataí,Morada do Vale I,apartamento,venda,3833.3,3516.7,4419.6,19,6.29,dezembro/2026
+Gravataí,Morada do Vale I,apartamento,aluguel,20.1,16.5,30.5,8,6.29,dezembro/2026
+Gravataí,Morada do Vale II,apartamento,venda,4416.7,4373.1,5818.2,5,,dezembro/2026
+Gravataí,Morada do Vale III,apartamento,venda,3465.7,3250.5,4346.2,12,,dezembro/2026
+Gravataí,Morada Gaúcha,apartamento,venda,3737.9,3475.0,4549.7,6,,dezembro/2026
+Gravataí,Moradas do Sobrado,apartamento,venda,4706.3,3822.0,5019.5,24,,dezembro/2026
+Gravataí,Natal,apartamento,venda,4840.9,3946.1,5338.1,19,,dezembro/2026
+Gravataí,Neópolis,apartamento,venda,3243.1,2923.1,5544.7,6,,dezembro/2026
+Gravataí,Nossa Chácara,apartamento,venda,4359.6,3666.7,4929.8,11,,dezembro/2026
+Gravataí,Novo Mundo,apartamento,venda,3961.7,3292.9,4046.4,7,,dezembro/2026
+Gravataí,Oriço,apartamento,venda,5175.4,4484.0,7557.1,61,7.72,dezembro/2026
+Gravataí,Oriço,apartamento,aluguel,33.3,29.2,36.8,11,7.72,dezembro/2026
+Gravataí,Parque dos Anjos,apartamento,venda,3916.7,3500.0,4800.0,45,7.54,dezembro/2026
+Gravataí,Parque dos Anjos,apartamento,aluguel,24.6,20.8,28.6,20,7.54,dezembro/2026
+Gravataí,Parque Florido,apartamento,venda,4032.3,3754.1,4211.5,5,,dezembro/2026
+Gravataí,Parque Olinda,apartamento,venda,3793.1,3275.9,4300.0,37,9.3,dezembro/2026
+Gravataí,Parque Olinda,apartamento,aluguel,29.4,22.2,32.6,8,9.3,dezembro/2026
+Gravataí,Passo das Pedras,apartamento,venda,5161.9,4080.1,6217.7,124,6.67,dezembro/2026
+Gravataí,Passo das Pedras,apartamento,aluguel,28.7,24.2,36.2,34,6.67,dezembro/2026
+Gravataí,Passos dos Ferreiros,apartamento,venda,4176.9,3667.4,5020.5,27,5.75,dezembro/2026
+Gravataí,Passos dos Ferreiros,apartamento,aluguel,20.0,16.4,25.5,13,5.75,dezembro/2026
+Gravataí,Renascença,apartamento,venda,5932.2,5015.4,7428.6,45,,dezembro/2026
+Gravataí,Reserva do Arvoredo,apartamento,venda,5982.1,5758.6,6500.0,5,,dezembro/2026
+Gravataí,Residencial Jaqueline,apartamento,venda,5100.3,4886.8,5499.6,7,,dezembro/2026
+Gravataí,Salgado Filho,apartamento,venda,5444.4,4596.3,8216.7,115,6.88,dezembro/2026
+Gravataí,Salgado Filho,apartamento,aluguel,31.2,24.9,43.7,32,6.88,dezembro/2026
+Gravataí,Santa Cruz,apartamento,venda,3956.3,3451.6,5068.2,50,7.19,dezembro/2026
+Gravataí,Santa Cruz,apartamento,aluguel,23.7,22.3,28.8,18,7.19,dezembro/2026
+Gravataí,Santa Fé,apartamento,venda,3782.2,3313.0,4334.7,67,8.63,dezembro/2026
+Gravataí,Santa Fé,apartamento,aluguel,27.2,24.3,30.5,14,8.63,dezembro/2026
+Gravataí,São Geraldo,apartamento,venda,4021.3,3135.7,4593.0,7,,dezembro/2026
+Gravataí,São Jerônimo,apartamento,venda,3852.5,3375.2,4505.3,35,8.1,dezembro/2026
+Gravataí,São Jerônimo,apartamento,aluguel,26.0,25.0,30.0,5,8.1,dezembro/2026
+Gravataí,São Judas Tadeu,apartamento,venda,2796.1,2566.6,2979.2,8,,dezembro/2026
+Gravataí,São Luiz,apartamento,venda,4528.3,3931.6,4890.3,31,8.85,dezembro/2026
+Gravataí,São Luiz,apartamento,aluguel,33.4,24.7,38.4,6,8.85,dezembro/2026
+Gravataí,São Vicente,apartamento,venda,5135.7,4138.1,9612.6,56,6.29,dezembro/2026
+Gravataí,São Vicente,apartamento,aluguel,26.9,24.6,28.8,9,6.29,dezembro/2026
+Gravataí,Sítio Gaúcho,apartamento,venda,4974.2,4697.4,5248.1,8,,dezembro/2026
+Gravataí,Vera Cruz,apartamento,venda,3951.3,3442.4,4457.0,30,9.35,dezembro/2026
+Gravataí,Vera Cruz,apartamento,aluguel,30.8,18.7,34.3,9,9.35,dezembro/2026
+Gravataí,Vila Elisa,apartamento,venda,4261.4,3898.3,4347.0,5,,dezembro/2026
+Gravataí,Alphaville,terreno,venda,2362.8,1517.6,2625.5,23,,dezembro/2026
+Gravataí,Auxiliadora,terreno,venda,651.1,559.8,765.3,16,,dezembro/2026
+Gravataí,Barnabé,terreno,venda,720.0,500.0,1040.0,93,,dezembro/2026
+Gravataí,Barro Vermelho,terreno,venda,831.7,510.8,1156.9,14,,dezembro/2026
+Gravataí,Bela Vista,terreno,venda,895.0,805.4,981.1,11,,dezembro/2026
+Gravataí,Bom Princípio,terreno,venda,1050.0,852.5,2096.0,16,,dezembro/2026
+Gravataí,Bom Sucesso,terreno,venda,666.7,521.1,821.7,29,,dezembro/2026
+Gravataí,Bosques do Sul,terreno,venda,155.0,103.5,192.0,10,,dezembro/2026
+Gravataí,Caça e Pesca,terreno,venda,818.5,644.4,944.0,29,,dezembro/2026
+Gravataí,Cadiz,terreno,venda,890.2,393.1,956.5,15,,dezembro/2026
+Gravataí,Castelo Branco,terreno,venda,710.0,488.9,839.5,7,,dezembro/2026
+Gravataí,Central Square,terreno,venda,1484.4,1430.5,1605.5,7,,dezembro/2026
+Gravataí,Centro,terreno,venda,1432.7,1188.1,1762.9,223,,dezembro/2026
+Gravataí,Cidade,terreno,venda,1518.5,1499.5,1691.3,34,,dezembro/2026
+Gravataí,Cohab A,terreno,venda,1893.7,1714.6,2021.1,12,,dezembro/2026
+Gravataí,Cohab C,terreno,venda,976.1,844.6,1503.7,11,,dezembro/2026
+Gravataí,Cruzeiro,terreno,venda,633.3,531.9,706.7,5,,dezembro/2026
+Gravataí,Cyrela Landscape Seminario,terreno,venda,1472.0,1403.1,1622.6,25,,dezembro/2026
+Gravataí,Diva Lessa de Jesus,terreno,venda,958.7,700.0,1521.0,5,,dezembro/2026
+Gravataí,Dom Feliciano,terreno,venda,954.8,856.3,1089.5,53,,dezembro/2026
+Gravataí,Dona Mercedes,terreno,venda,756.9,567.1,1254.9,26,,dezembro/2026
+Gravataí,Garden Ville,terreno,venda,845.0,746.7,952.3,30,,dezembro/2026
+Gravataí,Gardenville Bairro Planejado,terreno,venda,862.2,813.6,907.2,8,,dezembro/2026
+Gravataí,Giardino,terreno,venda,533.3,516.7,581.7,9,,dezembro/2026
+Gravataí,Girassol,terreno,venda,921.2,725.0,970.4,15,,dezembro/2026
+Gravataí,Jansen,terreno,venda,1109.4,905.0,1370.6,39,,dezembro/2026
+Gravataí,Jardim do Cedro,terreno,venda,289.7,240.0,600.0,13,,dezembro/2026
+Gravataí,Landscape Seminario,terreno,venda,1470.3,1327.4,1626.5,16,,dezembro/2026
+Gravataí,Loteamento Jardim Timbaúva,terreno,venda,913.5,793.5,1051.6,52,,dezembro/2026
+Gravataí,Loteamento Rural Palermo,terreno,venda,138.3,75.7,144.4,9,,dezembro/2026
+Gravataí,Marrocos,terreno,venda,600.0,578.1,684.4,7,,dezembro/2026
+Gravataí,Mato Alto,terreno,venda,333.3,213.3,616.7,17,,dezembro/2026
+Gravataí,Mirá,terreno,venda,1525.0,1475.0,1612.2,21,,dezembro/2026
+Gravataí,Monet,terreno,venda,1448.6,1408.8,1455.2,9,,dezembro/2026
+Gravataí,Monet Residence,terreno,venda,1312.3,1191.1,1365.1,16,,dezembro/2026
+Gravataí,Monte Belo,terreno,venda,752.3,554.7,1131.4,14,,dezembro/2026
+Gravataí,Morada do Vale I,terreno,venda,891.3,718.1,1101.9,27,,dezembro/2026
+Gravataí,Morada do Vale II,terreno,venda,1000.0,880.2,1177.8,17,,dezembro/2026
+Gravataí,Morada do Vale III,terreno,venda,890.5,781.2,1105.2,6,,dezembro/2026
+Gravataí,Morada Gaúcha,terreno,venda,1385.4,1150.0,1500.5,93,,dezembro/2026
+Gravataí,Moradas do Sobrado,terreno,venda,583.5,486.6,708.7,23,,dezembro/2026
+Gravataí,Morungava,terreno,venda,173.7,144.4,193.3,8,,dezembro/2026
+Gravataí,Natal,terreno,venda,370.4,216.0,876.7,22,,dezembro/2026
+Gravataí,Neópolis,terreno,venda,579.6,350.6,848.5,80,,dezembro/2026
+Gravataí,Nossa Chácara,terreno,venda,460.7,305.0,823.9,14,,dezembro/2026
+Gravataí,Novo Mundo,terreno,venda,330.0,259.3,370.2,7,,dezembro/2026
+Gravataí,Oriço,terreno,venda,886.1,763.0,1143.0,55,,dezembro/2026
+Gravataí,Paradiso,terreno,venda,1628.2,1455.9,1764.7,31,,dezembro/2026
+Gravataí,Paragem dos Verdes Campos,terreno,venda,665.3,509.0,907.4,40,,dezembro/2026
+Gravataí,Parque da Matriz,terreno,venda,1196.9,1064.0,1250.0,5,,dezembro/2026
+Gravataí,Parque dos Anjos,terreno,venda,820.0,640.9,940.3,86,,dezembro/2026
+Gravataí,Parque dos Eucalíptos,terreno,venda,708.0,578.4,891.4,6,,dezembro/2026
+Gravataí,Parque Ipiranga,terreno,venda,811.6,663.5,1005.6,16,,dezembro/2026
+Gravataí,Parque Itacolomi,terreno,venda,337.3,187.2,466.0,14,,dezembro/2026
+Gravataí,Parque Olinda,terreno,venda,637.7,545.8,944.2,20,,dezembro/2026
+Gravataí,Paseo,terreno,venda,988.2,905.7,1124.4,7,,dezembro/2026
+Gravataí,Passo das Pedras,terreno,venda,1219.5,813.8,1455.7,61,,dezembro/2026
+Gravataí,Passos dos Ferreiros,terreno,venda,887.0,759.7,1416.4,22,,dezembro/2026
+Gravataí,Prado,terreno,venda,1500.0,1399.7,1511.3,27,,dezembro/2026
+Gravataí,Prado Bairro Cidade,terreno,venda,1499.6,1387.7,1871.5,63,,dezembro/2026
+Gravataí,Prado Los Alamos,terreno,venda,1421.4,1252.5,1500.0,15,,dezembro/2026
+Gravataí,Primavera,terreno,venda,1226.3,1102.2,1361.5,8,,dezembro/2026
+Gravataí,Recanto Corcunda,terreno,venda,359.7,215.2,531.1,17,,dezembro/2026
+Gravataí,Renascença,terreno,venda,756.5,630.7,880.8,24,,dezembro/2026
+Gravataí,Reserva Bela Vista,terreno,venda,1034.4,945.2,1110.1,22,,dezembro/2026
+Gravataí,Reserva do Arvoredo,terreno,venda,1021.6,926.6,1099.4,14,,dezembro/2026
+Gravataí,Reserva Dom Feliciano,terreno,venda,900.4,839.3,987.8,14,,dezembro/2026
+Gravataí,Rincão da Madalena,terreno,venda,713.0,609.4,796.6,8,,dezembro/2026
+Gravataí,Salgado Filho,terreno,venda,994.5,877.2,1462.7,49,,dezembro/2026
+Gravataí,Santa Cruz,terreno,venda,1333.3,888.6,1542.6,159,,dezembro/2026
+Gravataí,Santa Fé,terreno,venda,426.3,353.3,566.0,17,,dezembro/2026
+Gravataí,Santo Antônio,terreno,venda,569.5,523.9,615.7,8,,dezembro/2026
+Gravataí,São Geraldo,terreno,venda,763.4,580.5,1132.1,8,,dezembro/2026
+Gravataí,São Jerônimo,terreno,venda,1521.6,730.7,2290.2,16,,dezembro/2026
+Gravataí,São Judas Tadeu,terreno,venda,400.0,351.2,955.7,7,,dezembro/2026
+Gravataí,São Luiz,terreno,venda,405.9,284.2,535.5,12,,dezembro/2026
+Gravataí,São Vicente,terreno,venda,1312.2,880.1,1633.1,104,,dezembro/2026
+Gravataí,Sítio Gaúcho,terreno,venda,638.3,379.6,920.5,16,,dezembro/2026
+Gravataí,Terranova,terreno,venda,938.9,827.8,1009.0,9,,dezembro/2026
+Gravataí,Terras Alpha,terreno,venda,1396.8,1314.6,1490.2,27,,dezembro/2026
+Gravataí,Vale Ville,terreno,venda,1166.7,1085.3,1372.4,15,,dezembro/2026
+Gravataí,Vera Cruz,terreno,venda,749.3,492.8,984.4,34,,dezembro/2026
+Gravataí,Vila Branca,terreno,venda,830.9,703.6,951.2,6,,dezembro/2026
+Gravataí,Vila Cledi,terreno,venda,428.4,397.3,456.7,7,,dezembro/2026
+Gravataí,Vila Imperial,terreno,venda,242.5,158.9,451.1,14,,dezembro/2026
+Gravataí,Vila Morada Gaúcha,terreno,venda,512.9,386.5,969.5,22,,dezembro/2026
+Gravataí,Villa Lucchesi,terreno,venda,826.1,741.8,943.4,41,,dezembro/2026
+Gravataí,Villagio Palermo,terreno,venda,844.1,695.5,937.5,29,,dezembro/2026
+Gravataí,Zait,terreno,venda,1583.3,1516.9,1737.1,7,,dezembro/2026
+Gravataí,Barnabé,sala,aluguel,39.2,34.4,41.9,16,,dezembro/2026
+Gravataí,Bom Sucesso,sala,aluguel,50.7,41.9,53.8,11,,dezembro/2026
+Gravataí,Centro,sala,venda,6511.7,4472.4,8353.1,134,6.47,dezembro/2026
+Gravataí,Centro,sala,aluguel,35.1,24.5,51.7,214,6.47,dezembro/2026
+Gravataí,Cohab C,sala,aluguel,26.0,23.4,29.9,21,,dezembro/2026
+Gravataí,Jansen,sala,aluguel,40.0,32.0,44.1,7,,dezembro/2026
+Gravataí,Morada do Vale I,sala,aluguel,35.9,27.1,41.8,8,,dezembro/2026
+Gravataí,Neópolis,sala,aluguel,35.4,26.4,43.6,6,,dezembro/2026
+Gravataí,Parque dos Anjos,sala,aluguel,38.0,31.8,44.7,27,,dezembro/2026
+Gravataí,Passo das Pedras,sala,venda,6957.0,6442.3,7722.5,12,7.99,dezembro/2026
+Gravataí,Passo das Pedras,sala,aluguel,46.3,40.2,53.5,16,7.99,dezembro/2026
+Gravataí,Salgado Filho,sala,aluguel,27.5,24.2,30.7,15,,dezembro/2026
+Gravataí,Santa Cruz,sala,aluguel,40.8,33.9,43.5,6,,dezembro/2026
+Gravataí,São Jerônimo,sala,aluguel,35.8,34.4,38.3,8,,dezembro/2026
+Gravataí,São Vicente,sala,aluguel,37.4,29.9,44.5,8,,dezembro/2026
+Gravataí,Vera Cruz,sala,aluguel,33.5,28.6,40.2,6,,dezembro/2026
+Gravataí,São Vicente,galpao,aluguel,18.2,15.2,28.8,5,,dezembro/2026
+Gravataí,Vera Cruz,galpao,aluguel,29.3,25.2,31.1,5,,dezembro/2026

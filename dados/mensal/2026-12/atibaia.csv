@@ -1,0 +1,44 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Atibaia,Alpes,casa,venda,10000.0,5527.8,10571.4,5,,dezembro/2026
+Atibaia,Alvinópolis,casa,venda,6379.3,6315.8,6557.4,5,,dezembro/2026
+Atibaia,Atibaia,casa,venda,6255.1,4173.1,8270.8,16,,dezembro/2026
+Atibaia,Caetetuba,casa,venda,6868.1,5843.1,7000.0,5,,dezembro/2026
+Atibaia,Campos,casa,venda,7862.5,5769.2,8737.5,5,,dezembro/2026
+Atibaia,Centro,casa,venda,5626.8,4768.5,7289.7,7,,dezembro/2026
+Atibaia,Chácaras Maringá,casa,venda,6548.2,5625.0,7944.4,13,,dezembro/2026
+Atibaia,Figueira Garden,casa,venda,9333.3,9087.9,9665.6,13,,dezembro/2026
+Atibaia,Guaxinduva,casa,venda,10000.0,6271.2,10958.9,5,,dezembro/2026
+Atibaia,Itapetinga,casa,venda,8386.0,6166.4,9512.9,7,,dezembro/2026
+Atibaia,Jardim Alvinópolis,casa,venda,5177.8,3425.5,6211.8,7,,dezembro/2026
+Atibaia,Jardim Colonial,casa,venda,4942.5,4252.9,7375.0,9,,dezembro/2026
+Atibaia,Jardim das Cerejeiras,casa,venda,4241.5,3424.5,4787.8,10,,dezembro/2026
+Atibaia,Jardim do Lago,casa,venda,7834.2,7276.3,8207.3,10,,dezembro/2026
+Atibaia,Jardim dos Pinheiros,casa,venda,5769.2,4911.8,8173.6,15,,dezembro/2026
+Atibaia,Jardim Estância Brasil,casa,venda,5753.0,4334.8,7046.4,24,,dezembro/2026
+Atibaia,Jardim Jaraguá,casa,venda,7227.3,6646.1,7950.4,7,,dezembro/2026
+Atibaia,Jardim Maristela,casa,venda,6901.6,5737.6,8241.1,10,,dezembro/2026
+Atibaia,Jardim Paraíso da Usina,casa,venda,6756.1,6133.2,8144.6,8,,dezembro/2026
+Atibaia,Jardim Paulista,casa,venda,5649.5,4725.0,8039.6,25,,dezembro/2026
+Atibaia,Jardim Santo Antônio,casa,venda,6150.0,6087.7,7165.6,6,,dezembro/2026
+Atibaia,Jardim Suely,casa,venda,6719.5,5826.0,7665.0,7,,dezembro/2026
+Atibaia,Nova Atibaia,casa,venda,5800.0,4687.5,6054.4,5,,dezembro/2026
+Atibaia,Nova Cerejeira,casa,venda,5319.1,3406.4,6584.6,15,,dezembro/2026
+Atibaia,Nova Gardênia,casa,venda,8887.5,7274.2,9562.5,16,,dezembro/2026
+Atibaia,Portal Lamis,casa,venda,9378.4,8593.8,10890.2,7,,dezembro/2026
+Atibaia,Rio Abaixo,casa,venda,6760.0,5419.3,7397.9,15,,dezembro/2026
+Atibaia,Tanque,casa,venda,8483.8,5404.4,9444.5,23,,dezembro/2026
+Atibaia,Usina,casa,venda,5518.5,4381.5,7864.6,11,,dezembro/2026
+Atibaia,Vila Esperia Ou Giglio,casa,venda,8368.9,5692.5,9379.0,11,,dezembro/2026
+Atibaia,Vila Petrópolis,casa,venda,6875.0,4444.4,7272.7,5,,dezembro/2026
+Atibaia,Vila Santista,casa,venda,4972.4,4148.5,7054.7,7,,dezembro/2026
+Atibaia,Alvinópolis,apartamento,venda,11350.7,5692.3,12204.8,8,,dezembro/2026
+Atibaia,Caetetuba,apartamento,venda,10500.0,9500.0,11500.0,9,,dezembro/2026
+Atibaia,Centro,apartamento,venda,8769.8,8560.6,9198.8,7,,dezembro/2026
+Atibaia,Atibaia Belvedere,terreno,venda,239.0,238.3,280.2,13,,dezembro/2026
+Atibaia,Jardim dos Pinheiros,terreno,venda,1012.5,1000.0,1047.4,5,,dezembro/2026
+Atibaia,Jardim Estância Brasil,terreno,venda,231.0,151.4,300.0,23,,dezembro/2026
+Atibaia,Jardim Paulista,terreno,venda,904.5,784.4,1032.8,8,,dezembro/2026
+Atibaia,Loteamento Elementum,terreno,venda,1025.0,1002.8,1044.4,5,,dezembro/2026
+Atibaia,Portão,terreno,venda,168.1,115.8,225.7,6,,dezembro/2026
+Atibaia,Rio Abaixo,terreno,venda,320.7,143.9,941.1,7,,dezembro/2026
+Atibaia,Ponte Alta,galpao,aluguel,21.0,21.0,22.0,7,,dezembro/2026

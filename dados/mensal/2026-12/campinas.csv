@@ -1,0 +1,789 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Campinas,Alphaville,apartamento,venda,9841.5,8664.6,12008.9,24,5.83,dezembro/2026
+Campinas,Alphaville,apartamento,aluguel,47.8,43.5,59.1,16,5.83,dezembro/2026
+Campinas,Bairro das Palmeiras,apartamento,venda,12307.0,10093.2,14422.5,19,6.53,dezembro/2026
+Campinas,Bairro das Palmeiras,apartamento,aluguel,67.0,62.8,72.2,8,6.53,dezembro/2026
+Campinas,Barão Geraldo,apartamento,venda,11623.0,10117.7,12754.2,7,6.0,dezembro/2026
+Campinas,Barão Geraldo,apartamento,aluguel,58.1,33.8,68.6,12,6.0,dezembro/2026
+Campinas,Bonfim,apartamento,venda,7343.8,5483.3,9296.9,129,7.91,dezembro/2026
+Campinas,Bonfim,apartamento,aluguel,48.4,41.7,57.9,70,7.91,dezembro/2026
+Campinas,Bosque,apartamento,venda,5933.0,4762.5,7516.7,130,11.89,dezembro/2026
+Campinas,Bosque,apartamento,aluguel,58.8,35.2,76.6,104,11.89,dezembro/2026
+Campinas,Botafogo,apartamento,venda,5773.2,4404.3,8871.0,161,9.85,dezembro/2026
+Campinas,Botafogo,apartamento,aluguel,47.4,33.8,72.3,82,9.85,dezembro/2026
+Campinas,Cambuí,apartamento,venda,9748.1,7076.9,14225.1,912,7.02,dezembro/2026
+Campinas,Cambuí,apartamento,aluguel,57.0,36.8,86.6,680,7.02,dezembro/2026
+Campinas,Centro,apartamento,venda,5000.0,3611.8,6862.7,451,9.79,dezembro/2026
+Campinas,Centro,apartamento,aluguel,40.8,27.2,63.0,241,9.79,dezembro/2026
+Campinas,Chácara Bela Vista,apartamento,venda,10454.5,10131.5,11295.3,7,6.58,dezembro/2026
+Campinas,Chácara Bela Vista,apartamento,aluguel,57.3,54.8,64.8,8,6.58,dezembro/2026
+Campinas,Chácara da Barra,apartamento,venda,10000.0,5527.8,13170.3,68,4.84,dezembro/2026
+Campinas,Chácara da Barra,apartamento,aluguel,40.3,30.4,49.5,14,4.84,dezembro/2026
+Campinas,Chácara Primavera,apartamento,venda,8461.5,7750.8,9505.7,47,6.48,dezembro/2026
+Campinas,Chácara Primavera,apartamento,aluguel,45.7,41.4,56.5,25,6.48,dezembro/2026
+Campinas,Chácaras Campos Elíseos,apartamento,venda,3915.0,3897.1,4596.2,5,,dezembro/2026
+Campinas,Cidade Jardim,apartamento,venda,3625.0,2828.6,6064.1,15,,dezembro/2026
+Campinas,Cidade Satélite Íris,apartamento,venda,5000.0,4124.9,7131.4,32,9.41,dezembro/2026
+Campinas,Cidade Satélite Íris,apartamento,aluguel,39.2,33.3,45.9,22,9.41,dezembro/2026
+Campinas,Cidade Universitária,apartamento,aluguel,53.9,45.5,71.8,48,,dezembro/2026
+Campinas,Conjunto Habitacional Edivaldo Antônio Orsi,apartamento,venda,2919.6,2685.9,3199.0,12,,dezembro/2026
+Campinas,Conjunto Habitacional Padre Anchieta,apartamento,venda,4800.0,4391.3,5000.0,7,,dezembro/2026
+Campinas,Conjunto Residencial Parque Bandeirantes,apartamento,venda,3801.6,3419.6,4050.3,10,,dezembro/2026
+Campinas,Conjunto Residencial Souza Queiroz,apartamento,venda,3355.1,3235.7,3627.3,16,,dezembro/2026
+Campinas,Dae,apartamento,venda,13703.7,12433.9,15343.9,5,,dezembro/2026
+Campinas,Dic I (Conjunto Habitacional Monsenhor Luiz Fernando Abreu),apartamento,venda,3125.0,3043.5,3761.0,5,,dezembro/2026
+Campinas,Dic II (Conj Habitacional Doutor Antônio Mendonça de Barros),apartamento,venda,3303.4,3041.9,3559.8,10,,dezembro/2026
+Campinas,Dic IV (Conjunto Habitacional Lech Walesa),apartamento,venda,3155.6,2958.7,3264.4,6,,dezembro/2026
+Campinas,Fazenda Santa Cândida,apartamento,venda,11355.5,9545.5,14012.6,28,6.25,dezembro/2026
+Campinas,Fazenda Santa Cândida,apartamento,aluguel,59.1,46.8,65.0,5,6.25,dezembro/2026
+Campinas,Fazenda São Quirino,apartamento,venda,15510.2,11922.5,16943.8,51,6.44,dezembro/2026
+Campinas,Fazenda São Quirino,apartamento,aluguel,83.2,75.0,101.7,28,6.44,dezembro/2026
+Campinas,Fundação da Casa Popular,apartamento,venda,7674.4,7091.8,8077.2,19,8.96,dezembro/2026
+Campinas,Fundação da Casa Popular,apartamento,aluguel,57.3,51.2,64.4,8,8.96,dezembro/2026
+Campinas,Galleria,apartamento,venda,12866.4,8437.6,13964.6,5,,dezembro/2026
+Campinas,Guanabara,apartamento,venda,11085.1,10679.8,12242.0,6,,dezembro/2026
+Campinas,Jardim Aero Continental,apartamento,venda,5729.4,5268.1,6331.7,14,,dezembro/2026
+Campinas,Jardim Amazonas,apartamento,venda,5384.6,4109.6,6458.2,23,,dezembro/2026
+Campinas,Jardim Anchieta,apartamento,venda,3852.2,3473.8,4203.8,18,,dezembro/2026
+Campinas,Jardim Andorinhas,apartamento,venda,4140.6,3897.5,4583.3,31,,dezembro/2026
+Campinas,Jardim Antonio Von Zuben,apartamento,venda,5822.8,5400.1,6336.3,39,7.69,dezembro/2026
+Campinas,Jardim Antonio Von Zuben,apartamento,aluguel,37.3,35.4,40.2,12,7.69,dezembro/2026
+Campinas,Jardim Aparecida,apartamento,venda,6560.9,6300.0,6719.6,7,,dezembro/2026
+Campinas,Jardim Aurélia,apartamento,venda,8807.8,7100.2,10337.5,48,6.61,dezembro/2026
+Campinas,Jardim Aurélia,apartamento,aluguel,48.5,41.2,56.8,34,6.61,dezembro/2026
+Campinas,Jardim Baronesa,apartamento,venda,8090.9,5428.6,8936.2,37,8.34,dezembro/2026
+Campinas,Jardim Baronesa,apartamento,aluguel,56.2,50.0,56.4,5,8.34,dezembro/2026
+Campinas,Jardim Bela Vista,apartamento,venda,5978.4,4302.1,9135.6,10,7.11,dezembro/2026
+Campinas,Jardim Bela Vista,apartamento,aluguel,35.4,30.6,39.5,6,7.11,dezembro/2026
+Campinas,Jardim Belo Horizonte,apartamento,venda,15126.1,13193.3,16867.5,25,5.29,dezembro/2026
+Campinas,Jardim Belo Horizonte,apartamento,aluguel,66.7,60.7,79.6,15,5.29,dezembro/2026
+Campinas,Jardim Boa Esperança,apartamento,venda,6333.3,5531.9,6914.9,9,8.53,dezembro/2026
+Campinas,Jardim Boa Esperança,apartamento,aluguel,45.0,39.8,52.2,11,8.53,dezembro/2026
+Campinas,Jardim Bom Sucesso,apartamento,venda,5295.6,5180.6,5824.3,10,,dezembro/2026
+Campinas,Jardim Brasil,apartamento,venda,11827.0,7567.8,13905.1,44,6.1,dezembro/2026
+Campinas,Jardim Brasil,apartamento,aluguel,60.1,53.9,66.6,20,6.1,dezembro/2026
+Campinas,Jardim Campos Elíseos,apartamento,venda,5450.0,3857.1,8214.3,49,10.57,dezembro/2026
+Campinas,Jardim Campos Elíseos,apartamento,aluguel,48.0,26.9,58.4,24,10.57,dezembro/2026
+Campinas,Jardim Capivari,apartamento,venda,5266.4,3886.5,5888.9,48,7.09,dezembro/2026
+Campinas,Jardim Capivari,apartamento,aluguel,31.1,26.5,37.1,6,7.09,dezembro/2026
+Campinas,Jardim Centenário,apartamento,venda,6111.1,5166.7,6357.7,7,,dezembro/2026
+Campinas,Jardim Chapadão,apartamento,venda,6408.6,4821.2,9452.3,52,7.85,dezembro/2026
+Campinas,Jardim Chapadão,apartamento,aluguel,41.9,29.2,50.0,30,7.85,dezembro/2026
+Campinas,Jardim Cristina,apartamento,venda,4174.2,3954.8,4354.0,18,,dezembro/2026
+Campinas,Jardim das Bandeiras,apartamento,venda,3857.1,3461.1,5173.9,35,8.96,dezembro/2026
+Campinas,Jardim das Bandeiras,apartamento,aluguel,28.8,26.4,34.6,16,8.96,dezembro/2026
+Campinas,Jardim das Cerejeiras,apartamento,venda,7925.7,6951.3,8900.0,12,7.42,dezembro/2026
+Campinas,Jardim das Cerejeiras,apartamento,aluguel,49.0,44.2,52.8,12,7.42,dezembro/2026
+Campinas,Jardim das Paineiras,apartamento,venda,9334.8,7067.6,13951.8,47,5.98,dezembro/2026
+Campinas,Jardim das Paineiras,apartamento,aluguel,46.5,42.2,55.7,9,5.98,dezembro/2026
+Campinas,Jardim das Palmeiras,apartamento,venda,12758.6,10657.7,13968.9,7,,dezembro/2026
+Campinas,Jardim do Lago,apartamento,venda,5781.2,5084.7,6730.8,45,6.97,dezembro/2026
+Campinas,Jardim do Lago,apartamento,aluguel,33.6,30.6,36.7,20,6.97,dezembro/2026
+Campinas,Jardim do Lago Continuação,apartamento,venda,4990.0,4416.3,5669.2,30,8.18,dezembro/2026
+Campinas,Jardim do Lago Continuação,apartamento,aluguel,34.0,28.2,40.0,7,8.18,dezembro/2026
+Campinas,Jardim do Lago II,apartamento,venda,5346.4,4585.1,5896.6,28,,dezembro/2026
+Campinas,Jardim do Trevo,apartamento,venda,4187.5,3350.2,4883.3,8,13.5,dezembro/2026
+Campinas,Jardim do Trevo,apartamento,aluguel,47.1,36.7,52.6,6,13.5,dezembro/2026
+Campinas,Jardim do Vovô,apartamento,venda,4010.5,3671.1,4214.7,10,,dezembro/2026
+Campinas,Jardim Dom Bosco,apartamento,aluguel,42.6,40.7,43.9,6,,dezembro/2026
+Campinas,Jardim Dom Vieira,apartamento,venda,5925.9,4950.6,6110.0,11,7.8,dezembro/2026
+Campinas,Jardim Dom Vieira,apartamento,aluguel,38.5,34.3,46.7,7,7.8,dezembro/2026
+Campinas,Jardim dos Oliveiras,apartamento,venda,4893.6,4372.5,7673.5,23,7.82,dezembro/2026
+Campinas,Jardim dos Oliveiras,apartamento,aluguel,31.9,29.8,42.3,5,7.82,dezembro/2026
+Campinas,Jardim Esmeraldina,apartamento,venda,5487.8,5000.0,5911.1,29,,dezembro/2026
+Campinas,Jardim Eulina,apartamento,venda,8596.5,7157.9,10217.4,5,,dezembro/2026
+Campinas,Jardim Flamboyant,apartamento,venda,5864.3,4897.5,8413.2,90,9.02,dezembro/2026
+Campinas,Jardim Flamboyant,apartamento,aluguel,44.1,32.4,54.2,30,9.02,dezembro/2026
+Campinas,Jardim García,apartamento,venda,5764.0,4276.9,7747.7,26,,dezembro/2026
+Campinas,Jardim Guanabara,apartamento,venda,11041.0,7563.4,13187.6,94,7.5,dezembro/2026
+Campinas,Jardim Guanabara,apartamento,aluguel,69.0,54.9,83.3,89,7.5,dezembro/2026
+Campinas,Jardim Guarani,apartamento,venda,6626.5,5400.6,8275.4,35,9.29,dezembro/2026
+Campinas,Jardim Guarani,apartamento,aluguel,51.3,45.6,54.2,6,9.29,dezembro/2026
+Campinas,Jardim Ibirapuera,apartamento,venda,8139.5,6892.6,8989.9,23,8.92,dezembro/2026
+Campinas,Jardim Ibirapuera,apartamento,aluguel,60.5,50.8,68.6,37,8.92,dezembro/2026
+Campinas,Jardim Icaraí,apartamento,venda,5000.0,5000.0,5454.5,5,,dezembro/2026
+Campinas,Jardim Interlagos,apartamento,venda,3957.8,3691.7,4391.5,34,,dezembro/2026
+Campinas,Jardim Ipaussurama,apartamento,venda,6083.3,5384.4,7411.0,32,8.94,dezembro/2026
+Campinas,Jardim Ipaussurama,apartamento,aluguel,45.3,37.1,56.2,26,8.94,dezembro/2026
+Campinas,Jardim Itamarati,apartamento,venda,15306.6,14374.5,16457.7,12,6.8,dezembro/2026
+Campinas,Jardim Itamarati,apartamento,aluguel,86.8,78.9,105.2,9,6.8,dezembro/2026
+Campinas,Jardim Itatiaia,apartamento,venda,6186.0,5353.5,7509.1,5,,dezembro/2026
+Campinas,Jardim Itayu,apartamento,venda,4400.0,3921.6,4700.0,5,,dezembro/2026
+Campinas,Jardim Madalena,apartamento,venda,13506.5,12062.9,16008.5,47,6.66,dezembro/2026
+Campinas,Jardim Madalena,apartamento,aluguel,75.0,50.0,93.9,25,6.66,dezembro/2026
+Campinas,Jardim Márcia,apartamento,venda,4678.9,4343.9,5240.5,42,,dezembro/2026
+Campinas,Jardim Margarida,apartamento,venda,6842.1,6600.0,8120.0,5,,dezembro/2026
+Campinas,Jardim Mercedes,apartamento,venda,6145.8,6104.3,6170.2,5,,dezembro/2026
+Campinas,Jardim Miranda,apartamento,venda,5062.4,4484.1,5566.7,12,6.92,dezembro/2026
+Campinas,Jardim Miranda,apartamento,aluguel,29.2,26.9,31.0,5,6.92,dezembro/2026
+Campinas,Jardim Mirassol,apartamento,venda,4339.6,3846.2,4740.0,13,,dezembro/2026
+Campinas,Jardim Monte Alto,apartamento,venda,4529.7,4147.7,4828.0,12,,dezembro/2026
+Campinas,Jardim Myrian Moreira da Costa,apartamento,venda,7490.6,6443.2,8193.0,11,6.81,dezembro/2026
+Campinas,Jardim Myrian Moreira da Costa,apartamento,aluguel,42.5,36.1,44.7,13,6.81,dezembro/2026
+Campinas,Jardim Nossa Senhora Auxiliadora,apartamento,venda,7967.7,5782.8,10603.5,16,10.05,dezembro/2026
+Campinas,Jardim Nossa Senhora Auxiliadora,apartamento,aluguel,66.7,60.0,67.9,5,10.05,dezembro/2026
+Campinas,Jardim Nova Europa,apartamento,venda,6719.6,5682.6,8572.3,120,8.55,dezembro/2026
+Campinas,Jardim Nova Europa,apartamento,aluguel,47.9,40.9,56.2,69,8.55,dezembro/2026
+Campinas,Jardim Nova Mercedes,apartamento,venda,4000.0,3448.3,4180.0,5,,dezembro/2026
+Campinas,Jardim Novo Campos Elíseos,apartamento,venda,3709.7,3333.3,5185.2,9,,dezembro/2026
+Campinas,Jardim Novo Maracanã,apartamento,venda,4260.3,3757.6,5098.2,16,10.03,dezembro/2026
+Campinas,Jardim Novo Maracanã,apartamento,aluguel,35.6,28.8,38.3,5,10.03,dezembro/2026
+Campinas,Jardim Pacaembu,apartamento,venda,4032.3,3687.4,4360.0,39,,dezembro/2026
+Campinas,Jardim Paraíso,apartamento,venda,5664.1,5131.6,6686.6,35,6.19,dezembro/2026
+Campinas,Jardim Paraíso,apartamento,aluguel,29.2,27.1,42.3,16,6.19,dezembro/2026
+Campinas,Jardim Paranapanema,apartamento,venda,6750.0,6185.6,7747.6,33,,dezembro/2026
+Campinas,Jardim Paulicéia,apartamento,venda,4312.9,3761.8,5332.1,63,7.15,dezembro/2026
+Campinas,Jardim Paulicéia,apartamento,aluguel,25.7,22.8,30.8,12,7.15,dezembro/2026
+Campinas,Jardim Paulistano,apartamento,aluguel,27.9,25.9,44.5,6,,dezembro/2026
+Campinas,Jardim Planalto,apartamento,venda,9589.0,7068.2,12790.1,41,7.93,dezembro/2026
+Campinas,Jardim Planalto,apartamento,aluguel,63.4,46.5,89.3,14,7.93,dezembro/2026
+Campinas,Jardim Primavera,apartamento,venda,7142.9,6611.1,8752.9,25,,dezembro/2026
+Campinas,Jardim Proença,apartamento,venda,6000.0,5226.3,7476.7,108,7.58,dezembro/2026
+Campinas,Jardim Proença,apartamento,aluguel,37.9,25.7,49.6,26,7.58,dezembro/2026
+Campinas,Jardim Proença I,apartamento,venda,6200.0,5295.3,6751.7,11,,dezembro/2026
+Campinas,Jardim Rossin,apartamento,venda,4653.8,3890.1,4916.0,10,,dezembro/2026
+Campinas,Jardim Samambaia,apartamento,venda,5600.0,5173.1,6363.6,33,7.82,dezembro/2026
+Campinas,Jardim Samambaia,apartamento,aluguel,36.5,30.7,41.9,11,7.82,dezembro/2026
+Campinas,Jardim San Diego,apartamento,venda,4372.9,3897.7,4769.8,19,,dezembro/2026
+Campinas,Jardim Santa Cruz,apartamento,venda,3636.4,2540.0,4166.7,13,,dezembro/2026
+Campinas,Jardim Santa Genebra,apartamento,venda,8166.7,6823.5,11132.9,13,4.89,dezembro/2026
+Campinas,Jardim Santa Genebra,apartamento,aluguel,33.3,28.2,39.8,5,4.89,dezembro/2026
+Campinas,Jardim Santa Genebra II (Barão Geraldo),apartamento,venda,8000.0,7857.1,9425.9,5,10.2,dezembro/2026
+Campinas,Jardim Santa Genebra II (Barão Geraldo),apartamento,aluguel,68.0,49.1,81.5,6,10.2,dezembro/2026
+Campinas,Jardim Santa Lúcia,apartamento,venda,3642.1,3259.8,4911.7,10,,dezembro/2026
+Campinas,Jardim Santa Marcelina,apartamento,venda,6333.3,5986.4,6697.7,10,,dezembro/2026
+Campinas,Jardim São Carlos,apartamento,venda,13983.1,13544.0,15254.2,9,,dezembro/2026
+Campinas,Jardim São Gabriel,apartamento,venda,6037.4,5125.0,6494.9,24,,dezembro/2026
+Campinas,Jardim São José,apartamento,venda,4680.9,4305.6,5320.2,15,,dezembro/2026
+Campinas,Jardim São Rafael,apartamento,venda,7000.0,6860.7,7382.0,7,,dezembro/2026
+Campinas,Jardim São Vicente,apartamento,venda,7128.5,4979.2,8912.7,26,8.1,dezembro/2026
+Campinas,Jardim São Vicente,apartamento,aluguel,48.1,41.0,52.0,28,8.1,dezembro/2026
+Campinas,Jardim Uruguai,apartamento,venda,5306.1,4081.6,5595.2,9,5.93,dezembro/2026
+Campinas,Jardim Uruguai,apartamento,aluguel,26.2,25.3,30.7,5,5.93,dezembro/2026
+Campinas,Jardim Yeda,apartamento,venda,6976.7,5116.4,7209.6,7,7.33,dezembro/2026
+Campinas,Jardim Yeda,apartamento,aluguel,42.6,40.2,49.9,6,7.33,dezembro/2026
+Campinas,Loteamento Center Santa Genebra,apartamento,venda,8078.9,6612.2,8513.2,6,7.68,dezembro/2026
+Campinas,Loteamento Center Santa Genebra,apartamento,aluguel,51.7,46.0,64.4,8,7.68,dezembro/2026
+Campinas,Loteamento Chácara Prado,apartamento,venda,8838.1,8518.5,9321.1,8,6.79,dezembro/2026
+Campinas,Loteamento Chácara Prado,apartamento,aluguel,50.0,46.1,55.7,6,6.79,dezembro/2026
+Campinas,Loteamento Country Ville,apartamento,venda,3535.7,3441.4,3790.7,8,,dezembro/2026
+Campinas,Loteamento Parque das Águas,apartamento,venda,5234.0,4711.1,6172.3,23,9.1,dezembro/2026
+Campinas,Loteamento Parque das Águas,apartamento,aluguel,39.7,35.9,45.8,14,9.1,dezembro/2026
+Campinas,Loteamento Parque São Martinho,apartamento,venda,5777.8,4936.6,6965.7,51,8.62,dezembro/2026
+Campinas,Loteamento Parque São Martinho,apartamento,aluguel,41.5,34.5,55.7,23,8.62,dezembro/2026
+Campinas,Loteamento Residencial Parque dos Cantos,apartamento,venda,5238.1,5004.7,5565.9,11,8.68,dezembro/2026
+Campinas,Loteamento Residencial Parque dos Cantos,apartamento,aluguel,37.9,36.5,42.0,6,8.68,dezembro/2026
+Campinas,Loteamento Residencial Vila Bella,apartamento,venda,10364.0,9092.5,11764.7,42,6.19,dezembro/2026
+Campinas,Loteamento Residencial Vila Bella,apartamento,aluguel,53.5,47.4,58.1,16,6.19,dezembro/2026
+Campinas,Loteamento Residencial Vila Bella Dom Pedro,apartamento,venda,11602.2,10135.6,12900.0,13,6.59,dezembro/2026
+Campinas,Loteamento Residencial Vila Bella Dom Pedro,apartamento,aluguel,63.7,55.5,72.7,8,6.59,dezembro/2026
+Campinas,Mansões Santo Antônio,apartamento,venda,9697.0,7894.7,11333.3,193,6.73,dezembro/2026
+Campinas,Mansões Santo Antônio,apartamento,aluguel,54.4,42.9,64.4,170,6.73,dezembro/2026
+Campinas,Notre Dame,apartamento,venda,10043.4,8736.8,11079.5,18,7.11,dezembro/2026
+Campinas,Notre Dame,apartamento,aluguel,59.5,46.0,68.8,20,7.11,dezembro/2026
+Campinas,Nova Campinas,apartamento,venda,14470.3,11044.2,17647.7,168,8.23,dezembro/2026
+Campinas,Nova Campinas,apartamento,aluguel,99.2,82.5,119.1,87,8.23,dezembro/2026
+Campinas,Parque Alto Taquaral,apartamento,venda,10147.1,10000.0,11397.1,6,6.32,dezembro/2026
+Campinas,Parque Alto Taquaral,apartamento,aluguel,53.4,53.3,55.4,5,6.32,dezembro/2026
+Campinas,Parque Brasília,apartamento,venda,7446.9,6116.9,8917.4,36,4.72,dezembro/2026
+Campinas,Parque Brasília,apartamento,aluguel,29.3,26.8,35.8,15,4.72,dezembro/2026
+Campinas,Parque Camélias,apartamento,venda,4830.5,4355.0,5219.3,7,,dezembro/2026
+Campinas,Parque da Figueira,apartamento,venda,7200.6,5096.1,7776.0,6,,dezembro/2026
+Campinas,Parque da Hípica,apartamento,venda,9966.7,8484.7,10989.0,17,,dezembro/2026
+Campinas,Parque das Cachoeiras,apartamento,venda,6043.3,5588.5,6619.3,46,,dezembro/2026
+Campinas,Parque das Constelações,apartamento,venda,4782.5,3565.9,5000.0,12,,dezembro/2026
+Campinas,Parque das Flores,apartamento,venda,10277.8,9401.7,12400.0,25,6.98,dezembro/2026
+Campinas,Parque das Flores,apartamento,aluguel,59.8,53.0,63.3,19,6.98,dezembro/2026
+Campinas,Parque Dom Pedro II,apartamento,venda,4894.7,3397.9,5459.2,11,,dezembro/2026
+Campinas,Parque Fazendinha,apartamento,venda,5411.8,5029.3,5990.5,18,7.18,dezembro/2026
+Campinas,Parque Fazendinha,apartamento,aluguel,32.4,30.0,35.4,10,7.18,dezembro/2026
+Campinas,Parque Industrial,apartamento,venda,7941.2,6519.3,9363.6,91,8.16,dezembro/2026
+Campinas,Parque Industrial,apartamento,aluguel,54.0,44.8,66.7,77,8.16,dezembro/2026
+Campinas,Parque Itália,apartamento,venda,6000.0,5000.0,9859.2,41,6.56,dezembro/2026
+Campinas,Parque Itália,apartamento,aluguel,32.8,27.2,43.0,18,6.56,dezembro/2026
+Campinas,Parque Jambeiro,apartamento,venda,6557.7,5995.5,7255.7,6,,dezembro/2026
+Campinas,Parque Nova,apartamento,venda,10829.6,9057.2,12668.0,22,7.53,dezembro/2026
+Campinas,Parque Nova,apartamento,aluguel,68.0,61.1,87.5,5,7.53,dezembro/2026
+Campinas,Parque Prado,apartamento,venda,9384.0,7253.3,11020.3,135,6.48,dezembro/2026
+Campinas,Parque Prado,apartamento,aluguel,50.7,44.0,58.3,77,6.48,dezembro/2026
+Campinas,Parque Residencial Vila União,apartamento,venda,3625.2,3402.8,4000.0,16,10.43,dezembro/2026
+Campinas,Parque Residencial Vila União,apartamento,aluguel,31.5,25.3,39.3,12,10.43,dezembro/2026
+Campinas,Parque Rural Fazenda Santa Cândida,apartamento,venda,11109.1,9192.6,12918.9,47,7.33,dezembro/2026
+Campinas,Parque Rural Fazenda Santa Cândida,apartamento,aluguel,67.9,42.0,76.2,35,7.33,dezembro/2026
+Campinas,Parque São Jorge,apartamento,venda,4406.8,4030.6,4559.6,19,7.24,dezembro/2026
+Campinas,Parque São Jorge,apartamento,aluguel,26.6,24.8,28.9,10,7.24,dezembro/2026
+Campinas,Parque Sao Martinho,apartamento,venda,4777.8,4710.5,5434.8,5,,dezembro/2026
+Campinas,Parque Taquaral,apartamento,venda,8214.3,6829.5,11584.1,12,5.8,dezembro/2026
+Campinas,Parque Taquaral,apartamento,aluguel,39.7,33.5,58.8,6,5.8,dezembro/2026
+Campinas,Parque Universitário de Viracopos,apartamento,venda,5115.4,4173.9,5952.4,9,,dezembro/2026
+Campinas,Parque Valença I,apartamento,venda,4021.7,3800.0,4398.0,25,,dezembro/2026
+Campinas,Ponte Preta,apartamento,venda,6146.8,4703.7,9365.6,102,8.71,dezembro/2026
+Campinas,Ponte Preta,apartamento,aluguel,44.6,33.6,56.6,58,8.71,dezembro/2026
+Campinas,Recanto do Sol I,apartamento,venda,4166.7,3726.0,5079.8,46,7.03,dezembro/2026
+Campinas,Recanto do Sol I,apartamento,aluguel,24.4,21.2,28.5,6,7.03,dezembro/2026
+Campinas,Recanto Fortuna,apartamento,venda,5113.6,4180.5,5728.5,18,,dezembro/2026
+Campinas,Residencial Bela Aliança,apartamento,venda,6923.1,6153.8,7403.8,5,,dezembro/2026
+Campinas,Residencial Cosmos,apartamento,venda,3938.8,3659.2,4513.8,18,9.14,dezembro/2026
+Campinas,Residencial Cosmos,apartamento,aluguel,30.0,24.8,30.9,11,9.14,dezembro/2026
+Campinas,Residencial Fazenda Lagoa,apartamento,venda,5190.5,4765.1,5899.3,24,,dezembro/2026
+Campinas,Residencial Moradas do Valle,apartamento,venda,4416.3,2370.2,5176.7,17,,dezembro/2026
+Campinas,Residencial Novo Tempo,apartamento,venda,5319.1,5212.8,5510.6,5,,dezembro/2026
+Campinas,Residencial Parque da Fazenda,apartamento,venda,7066.7,6363.6,8548.4,33,9.29,dezembro/2026
+Campinas,Residencial Parque da Fazenda,apartamento,aluguel,54.7,45.6,72.0,34,9.29,dezembro/2026
+Campinas,Residencial Sírius,apartamento,venda,3452.4,2960.6,4485.9,26,,dezembro/2026
+Campinas,Residencial Vila Park,apartamento,venda,4401.6,3926.1,4774.5,28,,dezembro/2026
+Campinas,Residencial Villa Garden,apartamento,aluguel,50.6,49.3,53.9,6,,dezembro/2026
+Campinas,Santa Cândida,apartamento,venda,10994.7,10904.6,12011.4,6,,dezembro/2026
+Campinas,São Bernardo,apartamento,venda,5245.7,4356.4,7773.3,122,8.88,dezembro/2026
+Campinas,São Bernardo,apartamento,aluguel,38.8,29.9,49.2,56,8.88,dezembro/2026
+Campinas,Swift,apartamento,venda,8734.4,7892.5,9289.2,44,6.73,dezembro/2026
+Campinas,Swift,apartamento,aluguel,49.0,42.0,54.0,71,6.73,dezembro/2026
+Campinas,Swiss Park,apartamento,venda,12664.3,10386.0,14068.9,72,7.17,dezembro/2026
+Campinas,Swiss Park,apartamento,aluguel,75.7,67.5,85.9,75,7.17,dezembro/2026
+Campinas,Taquaral,apartamento,venda,10555.6,7886.9,13574.9,219,7.0,dezembro/2026
+Campinas,Taquaral,apartamento,aluguel,61.6,44.5,75.8,162,7.0,dezembro/2026
+Campinas,Vila Abaeté,apartamento,venda,4247.2,3617.0,4725.1,9,,dezembro/2026
+Campinas,Vila Anhangüera,apartamento,venda,6918.6,6269.1,8990.2,14,8.83,dezembro/2026
+Campinas,Vila Anhangüera,apartamento,aluguel,50.9,40.9,60.9,5,8.83,dezembro/2026
+Campinas,Vila Aurocan,apartamento,venda,7552.1,7115.6,8429.6,8,,dezembro/2026
+Campinas,Vila Brandina,apartamento,venda,10288.5,8646.2,12816.1,51,6.94,dezembro/2026
+Campinas,Vila Brandina,apartamento,aluguel,59.5,44.8,68.1,57,6.94,dezembro/2026
+Campinas,Vila Campos Sales,apartamento,venda,5222.2,4900.0,5795.5,17,,dezembro/2026
+Campinas,Vila Carminha,apartamento,venda,5000.0,4633.3,5577.8,43,,dezembro/2026
+Campinas,Vila Castelo Branco,apartamento,venda,3500.0,3225.8,3846.2,5,,dezembro/2026
+Campinas,Vila Eliza,apartamento,venda,12714.3,11896.6,13333.3,5,7.34,dezembro/2026
+Campinas,Vila Eliza,apartamento,aluguel,77.8,70.0,85.5,7,7.34,dezembro/2026
+Campinas,Vila Estanislau,apartamento,venda,7025.0,6523.2,7931.8,18,,dezembro/2026
+Campinas,Vila Georgina,apartamento,venda,5311.1,4526.3,6000.0,5,,dezembro/2026
+Campinas,Vila Industrial,apartamento,venda,5601.0,4548.4,7550.3,112,8.31,dezembro/2026
+Campinas,Vila Industrial,apartamento,aluguel,38.8,30.2,49.2,59,8.31,dezembro/2026
+Campinas,Vila Ipê,apartamento,venda,7000.0,5611.9,8073.0,43,5.59,dezembro/2026
+Campinas,Vila Ipê,apartamento,aluguel,32.6,31.5,35.5,9,5.59,dezembro/2026
+Campinas,Vila Itália,apartamento,venda,4315.2,4139.4,4840.6,12,,dezembro/2026
+Campinas,Vila Itapura,apartamento,venda,7011.7,5201.2,10880.0,159,10.7,dezembro/2026
+Campinas,Vila Itapura,apartamento,aluguel,62.5,39.2,82.0,91,10.7,dezembro/2026
+Campinas,Vila Jequitibás,apartamento,venda,4995.4,4415.8,5701.1,10,,dezembro/2026
+Campinas,Vila João Jorge,apartamento,venda,6111.1,4531.5,7793.9,51,7.01,dezembro/2026
+Campinas,Vila João Jorge,apartamento,aluguel,35.7,26.0,47.7,23,7.01,dezembro/2026
+Campinas,Vila Joaquim Inácio,apartamento,venda,4114.4,3534.6,4305.8,14,,dezembro/2026
+Campinas,Vila Lemos,apartamento,venda,5773.6,4621.1,6399.2,8,,dezembro/2026
+Campinas,Vila Lídia,apartamento,venda,10943.1,9526.0,13478.3,18,8.34,dezembro/2026
+Campinas,Vila Lídia,apartamento,aluguel,76.1,57.7,89.2,28,8.34,dezembro/2026
+Campinas,Vila Marieta,apartamento,venda,5781.2,4491.7,7237.4,32,8.63,dezembro/2026
+Campinas,Vila Marieta,apartamento,aluguel,41.6,33.1,46.6,19,8.63,dezembro/2026
+Campinas,Vila Miguel Vicente Cury,apartamento,venda,8666.7,7777.8,9347.8,25,,dezembro/2026
+Campinas,Vila Mimosa,apartamento,venda,4476.2,3709.2,6448.9,28,10.78,dezembro/2026
+Campinas,Vila Mimosa,apartamento,aluguel,40.2,33.8,44.5,14,10.78,dezembro/2026
+Campinas,Vila Nova,apartamento,venda,8270.7,7157.1,9900.0,49,7.05,dezembro/2026
+Campinas,Vila Nova,apartamento,aluguel,48.6,41.3,54.1,43,7.05,dezembro/2026
+Campinas,Vila Nova Teixeira,apartamento,venda,4975.0,4758.3,5442.5,8,9.43,dezembro/2026
+Campinas,Vila Nova Teixeira,apartamento,aluguel,39.1,32.9,41.2,6,9.43,dezembro/2026
+Campinas,Vila Orozimbo Maia,apartamento,venda,4326.9,4218.8,4642.9,5,,dezembro/2026
+Campinas,Vila Padre Manoel de Nóbrega,apartamento,venda,3600.0,3125.8,3985.3,11,,dezembro/2026
+Campinas,Vila Palácios,apartamento,venda,6193.2,4677.9,7642.6,34,6.47,dezembro/2026
+Campinas,Vila Palácios,apartamento,aluguel,33.4,28.6,37.0,8,6.47,dezembro/2026
+Campinas,Vila Paraíso,apartamento,venda,6294.4,5346.0,7187.5,16,,dezembro/2026
+Campinas,Vila Pompéia,apartamento,venda,4359.4,3900.0,4933.3,13,,dezembro/2026
+Campinas,Vila Progresso,apartamento,venda,8181.8,5845.6,8973.5,23,7.86,dezembro/2026
+Campinas,Vila Progresso,apartamento,aluguel,53.6,48.3,57.9,24,7.86,dezembro/2026
+Campinas,Vila Proost de Souza,apartamento,venda,4750.0,4041.1,9036.1,61,11.04,dezembro/2026
+Campinas,Vila Proost de Souza,apartamento,aluguel,43.7,32.3,58.2,17,11.04,dezembro/2026
+Campinas,Vila Rossi,apartamento,venda,7174.3,5738.6,8631.0,7,,dezembro/2026
+Campinas,Vila Rossi Borghi e Siqueira,apartamento,venda,5607.1,4312.1,7237.9,36,,dezembro/2026
+Campinas,Vila San Martin,apartamento,venda,3200.0,2604.2,3385.7,7,,dezembro/2026
+Campinas,Vila Santana,apartamento,venda,5128.7,4404.7,5223.5,8,,dezembro/2026
+Campinas,Vila São Bento,apartamento,venda,6400.0,5431.4,7877.0,47,8.89,dezembro/2026
+Campinas,Vila São Bento,apartamento,aluguel,47.4,33.7,50.7,7,8.89,dezembro/2026
+Campinas,Vila São Jorge,apartamento,aluguel,44.6,34.1,46.8,12,,dezembro/2026
+Campinas,Vila Satúrnia,apartamento,venda,8502.2,7680.7,8974.1,24,8.41,dezembro/2026
+Campinas,Vila Satúrnia,apartamento,aluguel,59.6,46.5,62.9,12,8.41,dezembro/2026
+Campinas,Vila Teixeira,apartamento,venda,6619.0,5921.1,7142.9,5,,dezembro/2026
+Campinas,Vila Trinta e Um de Março,apartamento,venda,7981.2,6444.4,10425.5,9,9.07,dezembro/2026
+Campinas,Vila Trinta e Um de Março,apartamento,aluguel,60.3,57.0,64.8,8,9.07,dezembro/2026
+Campinas,Alphaville,casa,venda,9317.6,8138.5,10831.5,126,5.77,dezembro/2026
+Campinas,Alphaville,casa,aluguel,44.8,34.3,49.7,42,5.77,dezembro/2026
+Campinas,Alphaville Dom Pedro,casa,venda,10825.4,9665.0,11730.0,38,,dezembro/2026
+Campinas,Alphaville Dom Pedro 2,casa,venda,12548.9,11930.9,13429.2,8,,dezembro/2026
+Campinas,Alphaville Dom Pedro 3,casa,venda,11571.4,11443.2,13184.3,19,,dezembro/2026
+Campinas,Alto Taquaral,casa,venda,5780.8,5269.4,6580.3,17,,dezembro/2026
+Campinas,Arborais,casa,venda,10688.7,10467.5,11205.2,8,,dezembro/2026
+Campinas,Bairro das Palmeiras,casa,venda,7873.0,6505.7,10738.3,60,6.34,dezembro/2026
+Campinas,Bairro das Palmeiras,casa,aluguel,41.6,32.3,51.1,12,6.34,dezembro/2026
+Campinas,Barão Geraldo,casa,venda,6276.4,4797.4,8398.5,146,6.52,dezembro/2026
+Campinas,Barão Geraldo,casa,aluguel,34.1,26.3,43.0,12,6.52,dezembro/2026
+Campinas,Barão Geraldo - Centro,casa,venda,3868.8,3750.8,4780.0,6,,dezembro/2026
+Campinas,Bonfim,casa,venda,4874.6,3823.3,6083.1,22,,dezembro/2026
+Campinas,Bosque,casa,venda,4356.4,3388.6,5475.6,24,9.97,dezembro/2026
+Campinas,Bosque,casa,aluguel,36.2,26.8,45.9,19,9.97,dezembro/2026
+Campinas,Bosque das Palmeiras,casa,venda,4701.8,3622.5,6865.2,42,,dezembro/2026
+Campinas,Bosque de Barão Geraldo,casa,venda,4669.6,3873.8,5831.5,16,,dezembro/2026
+Campinas,Botafogo,casa,venda,4500.0,3670.7,5189.2,23,9.15,dezembro/2026
+Campinas,Botafogo,casa,aluguel,34.3,26.9,40.9,7,9.15,dezembro/2026
+Campinas,Cambuí,casa,venda,7938.8,5447.5,11842.1,41,6.89,dezembro/2026
+Campinas,Cambuí,casa,aluguel,45.6,34.2,53.8,55,6.89,dezembro/2026
+Campinas,Caminhos de San Conrado,casa,venda,6054.5,4661.5,6998.7,11,,dezembro/2026
+Campinas,Centro,casa,venda,4666.7,3152.8,6450.2,23,6.87,dezembro/2026
+Campinas,Centro,casa,aluguel,26.7,18.6,36.3,30,6.87,dezembro/2026
+Campinas,Chácara da Barra,casa,venda,4381.4,3485.5,5432.0,35,8.19,dezembro/2026
+Campinas,Chácara da Barra,casa,aluguel,29.9,23.6,38.3,12,8.19,dezembro/2026
+Campinas,Chácara Primavera,casa,venda,8297.7,6000.9,9649.1,80,5.61,dezembro/2026
+Campinas,Chácara Primavera,casa,aluguel,38.8,31.7,51.0,35,5.61,dezembro/2026
+Campinas,Chácara Santa Letícia,casa,venda,3061.2,2480.6,3151.3,5,,dezembro/2026
+Campinas,Chácara Santa Margarida,casa,venda,5833.3,3777.8,6684.1,29,,dezembro/2026
+Campinas,Chácara São Rafael,casa,venda,9000.0,7200.0,10235.3,45,,dezembro/2026
+Campinas,Cidade Jardim,casa,venda,3634.6,2888.0,4726.5,55,,dezembro/2026
+Campinas,Cidade Satélite Íris,casa,venda,2954.5,2333.3,4629.6,13,,dezembro/2026
+Campinas,Cidade Universitária,casa,venda,4375.0,3700.0,5683.0,107,7.24,dezembro/2026
+Campinas,Cidade Universitária,casa,aluguel,26.4,20.6,35.0,28,7.24,dezembro/2026
+Campinas,Cidade Universitária I,casa,venda,4729.8,4206.2,5136.4,10,,dezembro/2026
+Campinas,Cidade Universitária II,casa,venda,4552.5,3639.6,5655.8,24,,dezembro/2026
+Campinas,Colinas do Ermitage (Sousas),casa,venda,7250.0,5409.1,7865.2,9,,dezembro/2026
+Campinas,Conjunto Habitacional Parque da Floresta,casa,venda,2649.0,2206.7,3157.7,19,,dezembro/2026
+Campinas,Conjunto Habitacional Vida Nova,casa,venda,5000.0,2373.0,6423.8,5,,dezembro/2026
+Campinas,Conjunto Mauro Marcondes,casa,venda,2426.6,1934.3,3198.9,12,,dezembro/2026
+Campinas,Conjunto Residencial Parque São Bento,casa,venda,4247.3,2583.3,5345.2,15,,dezembro/2026
+Campinas,Dic II (Conj Habitacional Doutor Antônio Mendonça de Barros),casa,venda,2863.1,2280.6,3458.3,9,,dezembro/2026
+Campinas,Dic V (Conjunto Habitacional Chico Mendes),casa,venda,2666.7,1437.5,3545.5,9,,dezembro/2026
+Campinas,Dic VI (Conjunto Habitacional Santo Dias Silva),casa,venda,2761.1,2061.5,3609.7,6,,dezembro/2026
+Campinas,Fazenda Santa Cândida,casa,venda,8771.5,7128.0,10329.0,44,,dezembro/2026
+Campinas,Fazenda Santana (Sousas),casa,venda,11313.2,10169.5,12331.2,23,,dezembro/2026
+Campinas,Fazenda São Quirino,casa,venda,7300.6,5669.2,8338.7,19,,dezembro/2026
+Campinas,Gramado,casa,venda,9838.7,7649.3,12556.0,22,5.15,dezembro/2026
+Campinas,Gramado,casa,aluguel,42.2,34.9,51.8,8,5.15,dezembro/2026
+Campinas,Guará,casa,venda,3643.4,2209.0,5701.0,6,,dezembro/2026
+Campinas,Hipica,casa,venda,7171.4,7100.0,10600.0,5,,dezembro/2026
+Campinas,Jardim Aero Continental,casa,venda,4096.8,2855.4,5000.7,16,,dezembro/2026
+Campinas,Jardim Alto da Barra,casa,venda,3813.6,3548.1,4131.0,7,,dezembro/2026
+Campinas,Jardim Alto da Cidade Universitária,casa,venda,4516.0,3668.8,5268.2,10,,dezembro/2026
+Campinas,Jardim Amazonas,casa,venda,3004.9,2561.1,3198.2,6,,dezembro/2026
+Campinas,Jardim América,casa,venda,3827.8,3540.7,4961.3,20,,dezembro/2026
+Campinas,Jardim Amoreiras,casa,venda,4323.8,2829.2,5020.8,6,,dezembro/2026
+Campinas,Jardim Anchieta,casa,venda,3295.0,2609.0,3846.4,22,,dezembro/2026
+Campinas,Jardim Andorinhas,casa,venda,3521.0,2519.5,4491.0,14,,dezembro/2026
+Campinas,Jardim Antonio Von Zuben,casa,venda,3174.0,2631.1,3909.8,12,,dezembro/2026
+Campinas,Jardim Aurélia,casa,venda,4539.2,3510.1,5519.5,21,5.29,dezembro/2026
+Campinas,Jardim Aurélia,casa,aluguel,20.0,18.2,25.8,11,5.29,dezembro/2026
+Campinas,Jardim Baronesa,casa,venda,3445.5,2584.3,4205.4,30,,dezembro/2026
+Campinas,Jardim Bela Vista,casa,venda,4228.9,3297.3,5271.4,24,9.19,dezembro/2026
+Campinas,Jardim Bela Vista,casa,aluguel,32.4,27.9,35.5,10,9.19,dezembro/2026
+Campinas,Jardim Boa Esperança,casa,venda,4540.8,3570.8,6062.5,20,6.77,dezembro/2026
+Campinas,Jardim Boa Esperança,casa,aluguel,25.6,21.5,31.9,19,6.77,dezembro/2026
+Campinas,Jardim Bom Retiro,casa,aluguel,30.2,22.2,34.4,5,,dezembro/2026
+Campinas,Jardim Bonfim,casa,venda,3163.0,2883.3,4518.9,6,,dezembro/2026
+Campinas,Jardim Botânico (Sousas),casa,venda,5233.0,4819.4,6417.0,10,,dezembro/2026
+Campinas,Jardim Campos Elíseos,casa,venda,3318.6,2532.6,4071.5,75,7.52,dezembro/2026
+Campinas,Jardim Campos Elíseos,casa,aluguel,20.8,20.8,34.1,5,7.52,dezembro/2026
+Campinas,Jardim Capivari,casa,venda,2699.8,2560.2,2925.5,13,,dezembro/2026
+Campinas,Jardim Carlos Lourenço,casa,venda,2897.2,2486.9,4568.6,16,,dezembro/2026
+Campinas,Jardim Chapadão,casa,venda,4242.1,3625.0,5363.0,133,6.85,dezembro/2026
+Campinas,Jardim Chapadão,casa,aluguel,24.2,19.0,28.4,55,6.85,dezembro/2026
+Campinas,Jardim Conceição,casa,venda,5374.4,3750.0,6537.5,21,7.26,dezembro/2026
+Campinas,Jardim Conceição,casa,aluguel,32.5,20.9,45.4,19,7.26,dezembro/2026
+Campinas,Jardim Cristina,casa,venda,3724.7,3066.7,4869.8,12,,dezembro/2026
+Campinas,Jardim Cura d'Ars,casa,venda,3349.3,2584.4,4168.8,19,,dezembro/2026
+Campinas,Jardim das Bandeiras,casa,aluguel,25.3,21.8,27.6,7,,dezembro/2026
+Campinas,Jardim das Paineiras,casa,venda,6285.7,4289.7,12105.4,31,6.09,dezembro/2026
+Campinas,Jardim das Paineiras,casa,aluguel,31.9,23.0,45.6,11,6.09,dezembro/2026
+Campinas,Jardim das Palmeiras,casa,venda,6273.7,4380.7,9751.1,10,,dezembro/2026
+Campinas,Jardim do Lago,casa,venda,3958.3,3243.0,7443.9,8,4.79,dezembro/2026
+Campinas,Jardim do Lago,casa,aluguel,15.8,12.3,26.0,6,4.79,dezembro/2026
+Campinas,Jardim do Lago II,casa,venda,3707.3,2941.2,5037.0,5,,dezembro/2026
+Campinas,Jardim do Sol,casa,venda,5091.8,3685.8,5712.2,14,,dezembro/2026
+Campinas,Jardim do Trevo,casa,venda,3700.0,3200.0,4938.3,13,9.96,dezembro/2026
+Campinas,Jardim do Trevo,casa,aluguel,30.7,30.6,34.8,5,9.96,dezembro/2026
+Campinas,Jardim do Vovô,casa,venda,4681.0,4489.2,5125.7,6,,dezembro/2026
+Campinas,Jardim Dom Bosco,casa,venda,5321.1,5108.0,7302.9,7,7.31,dezembro/2026
+Campinas,Jardim Dom Bosco,casa,aluguel,32.4,28.1,34.6,7,7.31,dezembro/2026
+Campinas,Jardim dos Oliveiras,casa,venda,3223.3,2793.1,4654.5,26,11.39,dezembro/2026
+Campinas,Jardim dos Oliveiras,casa,aluguel,30.6,20.6,36.8,17,11.39,dezembro/2026
+Campinas,Jardim Esmeraldina,casa,venda,3672.9,3394.7,3894.7,8,,dezembro/2026
+Campinas,Jardim Esplanada,casa,venda,2518.0,2142.9,3200.0,13,,dezembro/2026
+Campinas,Jardim Estoril,casa,venda,3370.4,3164.2,3688.5,13,,dezembro/2026
+Campinas,Jardim Eulina,casa,venda,3465.3,2825.7,4340.1,96,,dezembro/2026
+Campinas,Jardim Fernanda,casa,venda,3072.6,2597.8,3333.3,11,,dezembro/2026
+Campinas,Jardim Flamboyant,casa,venda,4310.3,3512.7,5348.7,43,7.29,dezembro/2026
+Campinas,Jardim Flamboyant,casa,aluguel,26.2,23.0,34.7,17,7.29,dezembro/2026
+Campinas,Jardim Florence,casa,venda,3669.0,2125.0,4417.5,11,,dezembro/2026
+Campinas,Jardim García,casa,venda,3571.4,2578.9,3863.6,21,,dezembro/2026
+Campinas,Jardim Guanabara,casa,venda,4153.6,3282.0,5030.9,66,6.38,dezembro/2026
+Campinas,Jardim Guanabara,casa,aluguel,22.1,17.4,29.4,22,6.38,dezembro/2026
+Campinas,Jardim Guarani,casa,venda,3473.9,3062.2,4608.7,60,10.26,dezembro/2026
+Campinas,Jardim Guarani,casa,aluguel,29.7,21.8,36.6,8,10.26,dezembro/2026
+Campinas,Jardim Ibirapuera,casa,venda,6349.2,5863.6,6928.6,5,,dezembro/2026
+Campinas,Jardim Icaraí,casa,venda,4068.7,3218.2,4936.5,14,,dezembro/2026
+Campinas,Jardim Independência,casa,venda,3572.8,3149.6,4070.8,20,,dezembro/2026
+Campinas,Jardim Interlagos,casa,venda,3765.0,2470.1,4842.5,36,,dezembro/2026
+Campinas,Jardim Itamarati,casa,venda,7798.2,5666.2,8100.4,7,5.06,dezembro/2026
+Campinas,Jardim Itamarati,casa,aluguel,32.9,29.7,46.5,6,5.06,dezembro/2026
+Campinas,Jardim Leonor,casa,venda,4018.3,3132.9,4807.1,24,6.57,dezembro/2026
+Campinas,Jardim Leonor,casa,aluguel,22.0,19.5,25.6,11,6.57,dezembro/2026
+Campinas,Jardim Lisa,casa,venda,2181.4,1565.3,2400.2,11,,dezembro/2026
+Campinas,Jardim Londres,casa,venda,3631.4,2719.7,4558.0,25,,dezembro/2026
+Campinas,Jardim Madalena,casa,venda,7100.6,5000.0,11637.5,61,10.07,dezembro/2026
+Campinas,Jardim Madalena,casa,aluguel,59.6,39.2,67.8,18,10.07,dezembro/2026
+Campinas,Jardim Magnólia,casa,venda,3439.4,3220.6,3600.5,6,,dezembro/2026
+Campinas,Jardim Márcia,casa,venda,2688.1,2350.0,3706.0,8,,dezembro/2026
+Campinas,Jardim Margarida,casa,venda,4350.6,4190.6,4593.3,6,,dezembro/2026
+Campinas,Jardim Martinelli (Sousas),casa,venda,6755.7,4175.1,9484.1,8,,dezembro/2026
+Campinas,Jardim Melina I,casa,venda,2329.3,2113.9,4183.0,12,,dezembro/2026
+Campinas,Jardim Miranda,casa,venda,3880.0,3001.3,4703.0,7,,dezembro/2026
+Campinas,Jardim Mirassol,casa,venda,3170.6,2549.5,3686.4,24,,dezembro/2026
+Campinas,Jardim Myrian Moreira da Costa,casa,venda,4500.0,3096.0,5513.5,7,,dezembro/2026
+Campinas,Jardim New York,casa,venda,3520.0,3029.1,4275.4,27,,dezembro/2026
+Campinas,Jardim Nilópolis,casa,venda,3917.5,3239.1,4192.3,7,,dezembro/2026
+Campinas,Jardim Nossa Senhora Auxiliadora,casa,venda,4750.0,4020.1,5314.0,21,8.06,dezembro/2026
+Campinas,Jardim Nossa Senhora Auxiliadora,casa,aluguel,31.9,27.9,41.9,16,8.06,dezembro/2026
+Campinas,Jardim Nova Europa,casa,venda,4241.0,3784.9,5291.9,34,7.72,dezembro/2026
+Campinas,Jardim Nova Europa,casa,aluguel,27.3,23.2,29.8,19,7.72,dezembro/2026
+Campinas,Jardim Nova Mercedes,casa,venda,2838.5,1884.6,3333.3,5,,dezembro/2026
+Campinas,Jardim Novo Barão Geraldo,casa,venda,4683.5,3600.0,6025.6,9,,dezembro/2026
+Campinas,Jardim Novo Campos Elíseos,casa,venda,3655.2,2959.2,4279.2,35,6.57,dezembro/2026
+Campinas,Jardim Novo Campos Elíseos,casa,aluguel,20.0,17.9,21.8,5,6.57,dezembro/2026
+Campinas,Jardim Ouro Branco,casa,venda,5269.8,4814.8,5641.0,6,,dezembro/2026
+Campinas,Jardim Ouro Preto,casa,venda,2368.3,1806.8,2461.1,7,,dezembro/2026
+Campinas,Jardim Pacaembu,casa,venda,2675.4,2426.5,3067.7,8,,dezembro/2026
+Campinas,Jardim Paraíso,casa,venda,4225.4,3590.6,5046.6,23,6.7,dezembro/2026
+Campinas,Jardim Paraíso,casa,aluguel,23.6,21.3,32.4,18,6.7,dezembro/2026
+Campinas,Jardim Paraíso de Viracopos,casa,venda,3318.2,2744.3,3629.2,6,,dezembro/2026
+Campinas,Jardim Paranapanema,casa,venda,2956.8,1930.5,3629.4,28,,dezembro/2026
+Campinas,Jardim Paulicéia,casa,venda,3250.0,2382.9,4276.6,22,,dezembro/2026
+Campinas,Jardim Planalto,casa,venda,5008.5,3963.1,6614.6,42,8.24,dezembro/2026
+Campinas,Jardim Planalto,casa,aluguel,34.4,31.8,38.8,6,8.24,dezembro/2026
+Campinas,Jardim Planalto de Viracopos,casa,venda,2812.5,1758.1,3392.9,35,,dezembro/2026
+Campinas,Jardim Primavera,casa,venda,3418.9,2839.3,4680.7,26,8.42,dezembro/2026
+Campinas,Jardim Primavera,casa,aluguel,24.0,20.0,30.8,5,8.42,dezembro/2026
+Campinas,Jardim Proença,casa,venda,3722.1,3173.1,4808.4,58,8.99,dezembro/2026
+Campinas,Jardim Proença,casa,aluguel,27.9,20.2,41.3,12,8.99,dezembro/2026
+Campinas,Jardim Proença I,casa,venda,3935.2,3362.6,4911.8,45,,dezembro/2026
+Campinas,Jardim Quarto Centenário,casa,venda,3644.4,3248.2,4473.5,14,,dezembro/2026
+Campinas,Jardim Roseira,casa,venda,5000.0,2989.1,5128.2,5,,dezembro/2026
+Campinas,Jardim Samambaia,casa,venda,2969.7,1851.0,4380.3,16,,dezembro/2026
+Campinas,Jardim San Diego,casa,venda,4072.6,2902.5,5344.2,46,,dezembro/2026
+Campinas,Jardim Santa Amália,casa,venda,3363.5,2911.5,5380.8,6,,dezembro/2026
+Campinas,Jardim Santa Eudóxia,casa,venda,3450.0,3115.7,3750.0,5,,dezembro/2026
+Campinas,Jardim Santa Genebra,casa,venda,4061.9,3677.5,5244.3,24,,dezembro/2026
+Campinas,Jardim Santa Genebra II (Barão Geraldo),casa,venda,6150.0,5104.5,7417.9,40,5.76,dezembro/2026
+Campinas,Jardim Santa Genebra II (Barão Geraldo),casa,aluguel,29.5,27.0,36.5,8,5.76,dezembro/2026
+Campinas,Jardim Santa Judith,casa,venda,4431.8,4132.6,5227.3,15,,dezembro/2026
+Campinas,Jardim Santa Lúcia,casa,venda,3145.6,2514.2,3717.9,62,,dezembro/2026
+Campinas,Jardim Santa Marcelina,casa,venda,5031.8,3852.2,6995.4,67,5.72,dezembro/2026
+Campinas,Jardim Santa Marcelina,casa,aluguel,24.0,22.5,33.4,5,5.72,dezembro/2026
+Campinas,Jardim Santa Terezinha,casa,venda,3296.7,2866.7,3800.0,13,,dezembro/2026
+Campinas,Jardim Santana,casa,venda,3613.4,2943.8,4285.7,17,7.7,dezembro/2026
+Campinas,Jardim Santana,casa,aluguel,23.2,16.5,33.0,7,7.7,dezembro/2026
+Campinas,Jardim Santo Antonio,casa,venda,2000.0,1765.6,2079.9,7,,dezembro/2026
+Campinas,Jardim São Carlos,casa,venda,5189.8,4602.2,6657.7,28,6.47,dezembro/2026
+Campinas,Jardim São Carlos,casa,aluguel,28.0,23.5,36.4,12,6.47,dezembro/2026
+Campinas,Jardim São Cristóvão,casa,venda,3288.6,2008.3,4536.6,11,,dezembro/2026
+Campinas,Jardim São Gabriel,casa,venda,3362.0,2458.0,4418.2,26,,dezembro/2026
+Campinas,Jardim São Gonçalo,casa,venda,4392.4,3478.3,5956.4,21,,dezembro/2026
+Campinas,Jardim São Judas Tadeu,casa,venda,3454.5,2133.3,4585.7,35,,dezembro/2026
+Campinas,Jardim São Rafael,casa,venda,3729.1,3408.1,4386.2,8,,dezembro/2026
+Campinas,Jardim Stella,casa,venda,4821.0,3951.1,6346.4,6,,dezembro/2026
+Campinas,Jardim Yeda,casa,venda,3294.4,1633.3,3963.5,10,,dezembro/2026
+Campinas,Joaquim Egídio,casa,venda,6071.3,4714.3,8683.9,28,,dezembro/2026
+Campinas,Loteamento Arboreto dos Jequitibás (Sousas),casa,venda,7027.0,5570.6,7790.3,51,,dezembro/2026
+Campinas,Loteamento Caminhos de San Conrado (Sousas),casa,venda,5647.8,4559.0,7934.6,28,5.78,dezembro/2026
+Campinas,Loteamento Caminhos de San Conrado (Sousas),casa,aluguel,27.2,22.9,32.4,6,5.78,dezembro/2026
+Campinas,Loteamento Chácaras Gargantilhas,casa,venda,2695.7,2565.2,3478.3,5,,dezembro/2026
+Campinas,Loteamento Chácaras Vale das Garças,casa,venda,4000.0,3375.0,5019.9,7,,dezembro/2026
+Campinas,Loteamento Mont Blanc Residence,casa,venda,11450.4,9655.9,13380.3,65,,dezembro/2026
+Campinas,Loteamento Parque das Sapucaias,casa,venda,9397.7,8803.3,10151.9,8,6.38,dezembro/2026
+Campinas,Loteamento Parque das Sapucaias,casa,aluguel,50.0,48.6,51.2,5,6.38,dezembro/2026
+Campinas,Loteamento Parque dos Alecrins,casa,venda,9393.9,8717.2,10000.0,45,6.81,dezembro/2026
+Campinas,Loteamento Parque dos Alecrins,casa,aluguel,53.3,49.1,56.9,12,6.81,dezembro/2026
+Campinas,Loteamento Parque São Martinho,casa,venda,4368.1,3892.4,5510.5,6,,dezembro/2026
+Campinas,Loteamento Residencial Arborais,casa,venda,11111.1,10488.4,12055.6,61,8.08,dezembro/2026
+Campinas,Loteamento Residencial Arborais,casa,aluguel,74.8,66.6,82.0,6,8.08,dezembro/2026
+Campinas,Loteamento Residencial Barão do Café,casa,venda,5434.1,5313.1,7424.6,5,,dezembro/2026
+Campinas,Loteamento Residencial Entre Verdes (Sousas),casa,venda,16032.6,13687.5,16923.1,17,,dezembro/2026
+Campinas,Loteamento Residencial Novo Mundo,casa,venda,2320.5,2131.9,4265.8,8,,dezembro/2026
+Campinas,Loteamento Residencial Pedra Alta (Sousas),casa,venda,12994.3,11125.0,14851.2,42,,dezembro/2026
+Campinas,Loteamento Residencial Vila Bella,casa,venda,9892.9,8252.9,10647.7,20,,dezembro/2026
+Campinas,Loteamento Santa Ana do Atibaia (Sousas),casa,venda,12281.5,10885.5,12962.5,22,,dezembro/2026
+Campinas,Mansões Santo Antônio,casa,venda,7932.7,5898.6,10000.0,13,7.12,dezembro/2026
+Campinas,Mansões Santo Antônio,casa,aluguel,47.1,42.0,50.0,5,7.12,dezembro/2026
+Campinas,Mont Blanc Résidence,casa,venda,11983.3,10559.0,13412.3,5,,dezembro/2026
+Campinas,Nova Campinas,casa,venda,7660.5,5296.6,10000.0,61,6.85,dezembro/2026
+Campinas,Nova Campinas,casa,aluguel,43.7,26.5,68.6,70,6.85,dezembro/2026
+Campinas,Parque Alto Taquaral,casa,venda,5484.9,4832.5,7078.3,76,6.34,dezembro/2026
+Campinas,Parque Alto Taquaral,casa,aluguel,29.0,23.5,36.3,8,6.34,dezembro/2026
+Campinas,Parque Beatriz,casa,venda,4999.0,3593.9,7700.0,6,,dezembro/2026
+Campinas,Parque Brasília,casa,venda,4602.8,2539.9,10470.9,14,,dezembro/2026
+Campinas,Parque da Figueira,casa,venda,3434.3,2643.2,3920.0,11,,dezembro/2026
+Campinas,Parque da Hípica,casa,venda,6715.3,5750.0,7163.3,17,,dezembro/2026
+Campinas,Parque das Flores,casa,venda,6400.0,4633.5,8192.6,15,,dezembro/2026
+Campinas,Parque das Indústrias,casa,venda,2149.6,1932.8,3112.3,10,,dezembro/2026
+Campinas,Parque das Quaresmeiras,casa,venda,7962.0,7126.6,9721.2,30,8.59,dezembro/2026
+Campinas,Parque das Quaresmeiras,casa,aluguel,57.0,49.8,71.6,5,8.59,dezembro/2026
+Campinas,Parque das Universidades,casa,venda,4597.7,4035.1,5351.6,57,6.39,dezembro/2026
+Campinas,Parque das Universidades,casa,aluguel,24.5,24.1,25.0,5,6.39,dezembro/2026
+Campinas,Parque Dom Pedro II,casa,venda,2613.4,1763.9,3431.4,8,,dezembro/2026
+Campinas,Parque dos Pomares,casa,venda,4705.0,3697.9,5787.6,10,11.27,dezembro/2026
+Campinas,Parque dos Pomares,casa,aluguel,44.2,42.5,47.5,5,11.27,dezembro/2026
+Campinas,Parque Eldorado,casa,venda,4344.3,3561.8,5567.9,24,,dezembro/2026
+Campinas,Parque Fazendinha,casa,venda,3526.3,2954.5,4166.7,9,,dezembro/2026
+Campinas,Parque Imperador,casa,venda,7460.0,5812.5,8921.4,18,,dezembro/2026
+Campinas,Parque Industrial,casa,venda,4888.9,3490.0,5805.5,15,6.09,dezembro/2026
+Campinas,Parque Industrial,casa,aluguel,24.8,24.6,28.4,5,6.09,dezembro/2026
+Campinas,Parque Jambeiro,casa,venda,4769.3,3707.0,6345.5,68,,dezembro/2026
+Campinas,Parque Jatibaia (Sousas),casa,venda,4473.8,4000.0,4995.7,5,,dezembro/2026
+Campinas,Parque Luciamar,casa,venda,4072.1,3000.0,5561.8,26,,dezembro/2026
+Campinas,Parque Montreal,casa,venda,2278.6,2124.1,2311.8,7,,dezembro/2026
+Campinas,Parque Nova,casa,venda,6148.9,4746.2,7659.7,70,4.98,dezembro/2026
+Campinas,Parque Nova,casa,aluguel,25.5,20.0,30.6,21,4.98,dezembro/2026
+Campinas,Parque Prado,casa,venda,6910.1,5676.4,7284.5,5,,dezembro/2026
+Campinas,Parque Residencial Campina Grande,casa,venda,1770.8,1766.7,2133.3,5,,dezembro/2026
+Campinas,Parque Residencial Carvalho de Moura,casa,venda,2980.4,2620.3,3282.9,14,,dezembro/2026
+Campinas,Parque Residencial Vila União,casa,venda,3280.2,2935.9,4153.9,14,,dezembro/2026
+Campinas,Parque Rural Fazenda Santa Cândida,casa,venda,8598.1,6885.0,10145.4,38,6.0,dezembro/2026
+Campinas,Parque Rural Fazenda Santa Cândida,casa,aluguel,43.0,37.5,47.4,18,6.0,dezembro/2026
+Campinas,Parque Santa Bárbara,casa,venda,3095.5,2894.9,3352.4,18,8.3,dezembro/2026
+Campinas,Parque Santa Bárbara,casa,aluguel,21.4,18.9,23.3,9,8.3,dezembro/2026
+Campinas,Parque São Quirino,casa,venda,3770.9,3215.8,4177.7,34,,dezembro/2026
+Campinas,Parque Taquaral,casa,venda,6124.6,4299.9,9073.7,168,6.94,dezembro/2026
+Campinas,Parque Taquaral,casa,aluguel,35.4,26.8,41.4,43,6.94,dezembro/2026
+Campinas,Parque União da Vitória,casa,venda,3500.0,2000.0,4122.2,9,,dezembro/2026
+Campinas,Parque Universitário de Viracopos,casa,venda,2722.2,2036.2,3844.9,34,,dezembro/2026
+Campinas,Parque Valença I,casa,venda,3196.1,2362.0,3900.0,18,,dezembro/2026
+Campinas,Parque Via Norte,casa,venda,3582.5,2788.2,4404.0,72,,dezembro/2026
+Campinas,Parque Xangrilá,casa,venda,5888.2,3689.0,7320.6,20,,dezembro/2026
+Campinas,Ponte Preta,casa,venda,4230.6,3009.2,5086.2,10,5.9,dezembro/2026
+Campinas,Ponte Preta,casa,aluguel,20.8,20.0,25.0,9,5.9,dezembro/2026
+Campinas,Recanto do Sol II,casa,venda,3437.8,2052.2,3760.2,10,,dezembro/2026
+Campinas,Residencial Barão do Café,casa,venda,6632.4,5741.6,7706.4,30,5.28,dezembro/2026
+Campinas,Residencial Barão do Café,casa,aluguel,29.2,27.7,34.5,8,5.28,dezembro/2026
+Campinas,Residencial Burato,casa,venda,5895.5,4106.3,6616.7,5,,dezembro/2026
+Campinas,Residencial Cosmos,casa,venda,3783.6,3565.4,5738.6,8,,dezembro/2026
+Campinas,Residencial Estância Eudóxia,casa,venda,9844.2,8930.7,11529.4,14,,dezembro/2026
+Campinas,Residencial Estância Eudóxia (Barão Geraldo),casa,venda,9459.5,8604.7,10965.5,45,,dezembro/2026
+Campinas,Residencial Jatibela,casa,venda,12603.6,11757.2,13927.4,15,,dezembro/2026
+Campinas,Residencial Nova Bandeirante,casa,venda,4111.1,3516.7,4875.0,35,,dezembro/2026
+Campinas,Residencial Parque da Fazenda,casa,venda,4977.4,4453.8,6392.7,7,,dezembro/2026
+Campinas,Residencial Parque das Araucárias,casa,venda,11226.2,10091.9,12977.5,39,,dezembro/2026
+Campinas,Residencial Parque Rio das Pedras,casa,venda,7352.9,5384.3,8437.9,27,,dezembro/2026
+Campinas,Residencial Sainte Helene,casa,venda,11995.4,11173.1,12500.7,14,,dezembro/2026
+Campinas,Residencial São José,casa,venda,3083.3,2188.5,4372.9,28,,dezembro/2026
+Campinas,Residencial Terras do Barão,casa,venda,5928.6,4900.0,6875.0,49,,dezembro/2026
+Campinas,Residencial Vila Verde,casa,venda,6126.2,5752.8,7142.9,9,,dezembro/2026
+Campinas,São Bernardo,casa,venda,3471.1,2903.9,5183.5,28,,dezembro/2026
+Campinas,Sítios de Recreio Gramado,casa,venda,9593.4,7060.8,12129.0,30,4.53,dezembro/2026
+Campinas,Sítios de Recreio Gramado,casa,aluguel,36.2,29.3,39.7,5,4.53,dezembro/2026
+Campinas,Sousas,casa,venda,7633.3,5000.0,11548.4,97,4.5,dezembro/2026
+Campinas,Sousas,casa,aluguel,28.6,19.3,40.2,9,4.5,dezembro/2026
+Campinas,Swiss Park,casa,venda,9413.9,7957.7,10927.1,107,5.99,dezembro/2026
+Campinas,Swiss Park,casa,aluguel,47.0,37.4,53.2,25,5.99,dezembro/2026
+Campinas,Taquaral,casa,venda,4706.5,3695.7,6480.5,81,8.08,dezembro/2026
+Campinas,Taquaral,casa,aluguel,31.7,24.9,39.2,29,8.08,dezembro/2026
+Campinas,Tijuco das Telhas,casa,venda,4884.6,4665.6,5458.6,8,,dezembro/2026
+Campinas,Vila Aeroporto,casa,venda,2582.2,1805.6,3314.4,61,7.71,dezembro/2026
+Campinas,Vila Aeroporto,casa,aluguel,16.6,15.0,19.2,5,7.71,dezembro/2026
+Campinas,Vila Aeroporto I,casa,venda,3620.7,2411.5,4190.7,12,,dezembro/2026
+Campinas,Vila Anhangüera,casa,venda,4500.0,3057.9,5169.2,11,,dezembro/2026
+Campinas,Vila Brandina,casa,venda,3436.1,3066.8,3933.9,8,,dezembro/2026
+Campinas,Vila Campos Sales,casa,venda,4152.0,3060.0,7611.4,39,,dezembro/2026
+Campinas,Vila Carminha,casa,venda,3606.6,2243.3,4794.6,16,,dezembro/2026
+Campinas,Vila Castelo Branco,casa,venda,3625.9,3133.1,4656.3,42,,dezembro/2026
+Campinas,Vila Costa e Silva,casa,venda,6778.4,3621.0,7158.8,12,,dezembro/2026
+Campinas,Vila dos Plátanos,casa,venda,10277.8,8659.8,10841.0,15,,dezembro/2026
+Campinas,Vila Dutra,casa,venda,4009.2,3571.4,4117.6,5,,dezembro/2026
+Campinas,Vila Estanislau,casa,venda,5776.6,5528.1,6396.6,7,,dezembro/2026
+Campinas,Vila Fortuna,casa,venda,3198.9,2298.1,3320.5,7,,dezembro/2026
+Campinas,Vila Georgina,casa,venda,3296.7,2332.3,4450.4,8,7.9,dezembro/2026
+Campinas,Vila Georgina,casa,aluguel,21.7,17.9,28.0,7,7.9,dezembro/2026
+Campinas,Vila Hollândia,casa,venda,6798.9,5729.2,8536.6,49,,dezembro/2026
+Campinas,Vila Iapi,casa,venda,4209.4,3623.6,5116.7,14,,dezembro/2026
+Campinas,Vila Industrial,casa,venda,3263.9,2487.0,4687.5,45,8.57,dezembro/2026
+Campinas,Vila Industrial,casa,aluguel,23.3,22.0,27.0,13,8.57,dezembro/2026
+Campinas,Vila Ipê,casa,venda,4156.6,3611.1,6499.8,13,,dezembro/2026
+Campinas,Vila Itália,casa,venda,2339.2,2146.9,4583.3,13,,dezembro/2026
+Campinas,Vila Itapura,casa,venda,5733.2,4038.4,7155.0,14,5.61,dezembro/2026
+Campinas,Vila Itapura,casa,aluguel,26.8,22.6,41.8,12,5.61,dezembro/2026
+Campinas,Vila Jequitibás,casa,venda,3382.6,3269.2,4528.3,13,,dezembro/2026
+Campinas,Vila João Jorge,casa,venda,4626.2,3569.5,5470.2,12,,dezembro/2026
+Campinas,Vila Joaquim Inácio,casa,venda,3888.9,2961.7,4519.8,37,,dezembro/2026
+Campinas,Vila Lemos,casa,venda,4427.5,2892.9,5085.5,14,6.1,dezembro/2026
+Campinas,Vila Lemos,casa,aluguel,22.5,17.9,36.9,10,6.1,dezembro/2026
+Campinas,Vila Lunardi,casa,venda,3785.7,2822.2,4777.8,7,,dezembro/2026
+Campinas,Vila Manoel Ferreira,casa,venda,3907.4,3489.2,4192.8,6,,dezembro/2026
+Campinas,Vila Maria Eugênia,casa,venda,3462.3,3000.0,3847.0,5,,dezembro/2026
+Campinas,Vila Marieta,casa,venda,5541.2,4001.9,6287.9,7,,dezembro/2026
+Campinas,Vila Miguel Vicente Cury,casa,venda,4675.9,3241.1,6542.4,24,,dezembro/2026
+Campinas,Vila Nogueira,casa,venda,3974.4,3194.4,4580.2,81,5.62,dezembro/2026
+Campinas,Vila Nogueira,casa,aluguel,18.6,16.5,20.8,15,5.62,dezembro/2026
+Campinas,Vila Nova,casa,venda,4023.5,3320.5,4700.4,20,8.56,dezembro/2026
+Campinas,Vila Nova,casa,aluguel,28.7,19.3,31.0,7,8.56,dezembro/2026
+Campinas,Vila Nova São José,casa,venda,3393.8,2963.6,3934.8,28,,dezembro/2026
+Campinas,Vila Padre Manoel de Nóbrega,casa,venda,3585.0,3087.6,3842.3,8,,dezembro/2026
+Campinas,Vila Paraíso,casa,venda,3367.9,2725.5,4254.9,23,,dezembro/2026
+Campinas,Vila Pompéia,casa,venda,4437.4,4280.7,4631.5,6,6.49,dezembro/2026
+Campinas,Vila Pompéia,casa,aluguel,24.0,21.6,26.8,6,6.49,dezembro/2026
+Campinas,Vila Proost de Souza,casa,venda,4436.3,3618.8,5046.1,32,,dezembro/2026
+Campinas,Vila Rossi Borghi e Siqueira,casa,venda,3599.4,3126.4,4828.1,10,,dezembro/2026
+Campinas,Vila San Martin,casa,venda,4185.3,3071.4,4666.7,9,,dezembro/2026
+Campinas,Vila Santa Isabel,casa,venda,4333.3,3247.3,5827.4,13,9.03,dezembro/2026
+Campinas,Vila Santa Isabel,casa,aluguel,32.6,25.3,44.2,6,9.03,dezembro/2026
+Campinas,Vila São Bento,casa,venda,3953.5,3678.3,6054.0,10,,dezembro/2026
+Campinas,Vila Teixeira,casa,venda,3372.6,2788.3,3955.3,12,,dezembro/2026
+Campinas,Vila Tofanello,casa,venda,5260.9,4684.2,5322.6,5,,dezembro/2026
+Campinas,Village,casa,aluguel,22.7,12.0,34.8,5,,dezembro/2026
+Campinas,Ville Sainte Hélène,casa,venda,11401.8,10119.5,12309.3,16,,dezembro/2026
+Campinas,Alphaville,terreno,venda,1586.0,1432.3,1992.1,63,,dezembro/2026
+Campinas,Alphaville Dom Pedro,terreno,venda,2524.3,2273.9,2998.1,18,,dezembro/2026
+Campinas,Alphaville Dom Pedro 3,terreno,venda,2335.9,2192.7,2501.2,6,,dezembro/2026
+Campinas,Alphaville Dom Pedro Zero,terreno,venda,2430.1,2400.0,2588.9,9,,dezembro/2026
+Campinas,Alto Taquaral,terreno,venda,1971.4,1815.1,2000.0,6,,dezembro/2026
+Campinas,Bairro das Palmeiras,terreno,venda,2090.5,1746.1,2670.5,18,,dezembro/2026
+Campinas,Bananal,terreno,venda,259.3,192.8,326.6,8,,dezembro/2026
+Campinas,Barão Geraldo,terreno,venda,994.3,745.3,1396.4,62,,dezembro/2026
+Campinas,Bela Aliança,terreno,venda,1595.7,1309.8,1885.8,7,,dezembro/2026
+Campinas,Bosque,terreno,venda,1391.6,994.6,2494.0,10,,dezembro/2026
+Campinas,Bosque das Palmeiras,terreno,venda,709.2,615.3,1274.9,8,,dezembro/2026
+Campinas,Caminhos de San Conrado,terreno,venda,857.1,742.8,939.6,23,,dezembro/2026
+Campinas,Centro,terreno,venda,2704.7,574.7,3710.6,10,,dezembro/2026
+Campinas,Chácara Bela Vista,terreno,venda,454.6,335.0,571.9,12,,dezembro/2026
+Campinas,Chácara Belvedere,terreno,venda,472.2,295.5,611.1,5,,dezembro/2026
+Campinas,Chácara de Recreio Barão,terreno,venda,1130.1,1097.3,1190.0,6,,dezembro/2026
+Campinas,Chácara de Recreio Santa Fé,terreno,venda,210.2,126.4,396.0,10,,dezembro/2026
+Campinas,Chácara Santa Letícia,terreno,venda,1101.9,1016.7,1200.0,7,,dezembro/2026
+Campinas,Chácara Santa Margarida,terreno,venda,732.3,495.9,867.3,60,,dezembro/2026
+Campinas,Chácara São Rafael,terreno,venda,1525.1,1043.3,2094.6,17,,dezembro/2026
+Campinas,Chácaras Campos dos Amarais,terreno,venda,1073.9,747.9,1300.0,5,,dezembro/2026
+Campinas,Cidade Satélite Íris,terreno,venda,501.2,447.7,594.3,23,,dezembro/2026
+Campinas,Cidade Universitária,terreno,venda,1111.1,940.4,1290.8,11,,dezembro/2026
+Campinas,Colinas do Ermitage (Sousas),terreno,venda,551.2,514.8,660.1,6,,dezembro/2026
+Campinas,Conjunto Residencial Parque São Bento,terreno,venda,720.0,671.0,767.8,9,,dezembro/2026
+Campinas,Fazenda Pau d'Alho,terreno,venda,1587.0,1503.6,1673.6,32,,dezembro/2026
+Campinas,Fazenda Santa Cândida,terreno,venda,1175.6,1021.8,1375.5,12,,dezembro/2026
+Campinas,Guará,terreno,venda,571.6,527.0,737.5,14,,dezembro/2026
+Campinas,Jardim Aliança,terreno,venda,1048.7,991.5,1153.5,17,,dezembro/2026
+Campinas,Jardim Alto da Cidade Universitária,terreno,venda,242.6,137.9,392.5,5,,dezembro/2026
+Campinas,Jardim Andorinhas,terreno,venda,706.2,634.6,759.8,6,,dezembro/2026
+Campinas,Jardim Atibaia (Sousas),terreno,venda,818.0,586.8,964.3,6,,dezembro/2026
+Campinas,Jardim Bela Vista,terreno,venda,1632.6,1523.9,1899.1,8,,dezembro/2026
+Campinas,Jardim Campos Elíseos,terreno,venda,1207.5,1037.9,1282.1,6,,dezembro/2026
+Campinas,Jardim Chapadão,terreno,venda,1521.7,1312.3,1819.5,17,,dezembro/2026
+Campinas,Jardim Conceição,terreno,venda,2004.3,1844.1,2054.4,11,,dezembro/2026
+Campinas,Jardim Cura d'Ars,terreno,venda,1175.1,1120.5,1240.9,8,,dezembro/2026
+Campinas,Jardim do Lago Continuação,terreno,venda,690.5,556.3,777.8,13,,dezembro/2026
+Campinas,Jardim do Lago II,terreno,venda,707.2,662.5,763.2,12,,dezembro/2026
+Campinas,Jardim do Trevo,terreno,venda,1406.2,1219.5,1448.3,5,,dezembro/2026
+Campinas,Jardim Eulina,terreno,venda,1128.0,1067.3,1202.3,8,,dezembro/2026
+Campinas,Jardim Guanabara,terreno,venda,4243.1,3043.5,4272.4,5,,dezembro/2026
+Campinas,Jardim Guarani,terreno,venda,1277.8,1014.7,1521.5,23,,dezembro/2026
+Campinas,Jardim Ibirapuera,terreno,venda,1033.5,955.4,1205.3,11,,dezembro/2026
+Campinas,Jardim Icaraí,terreno,venda,992.7,977.7,999.5,8,,dezembro/2026
+Campinas,Jardim Ipaussurama,terreno,venda,1101.8,873.5,1202.5,7,,dezembro/2026
+Campinas,Jardim Irajá,terreno,venda,1050.0,1000.0,1052.6,5,,dezembro/2026
+Campinas,Jardim Madalena,terreno,venda,2310.9,2073.3,2483.9,15,,dezembro/2026
+Campinas,Jardim Marajó,terreno,venda,932.5,827.4,984.1,8,,dezembro/2026
+Campinas,Jardim Martinelli (Sousas),terreno,venda,129.7,121.9,141.8,20,,dezembro/2026
+Campinas,Jardim Myrian Moreira da Costa,terreno,venda,1401.1,1088.2,1550.0,9,,dezembro/2026
+Campinas,Jardim Nova Europa,terreno,venda,1422.7,1183.2,1916.0,8,,dezembro/2026
+Campinas,Jardim Novo Campos Elíseos,terreno,venda,803.8,570.0,1170.7,12,,dezembro/2026
+Campinas,Jardim Paraíso,terreno,venda,1072.0,942.0,1260.8,10,,dezembro/2026
+Campinas,Jardim Paranapanema,terreno,venda,853.7,787.9,997.0,11,,dezembro/2026
+Campinas,Jardim Planalto de Viracopos,terreno,venda,607.7,446.9,797.6,6,,dezembro/2026
+Campinas,Jardim Proença I,terreno,venda,1001.9,994.3,1135.6,6,,dezembro/2026
+Campinas,Jardim Santa Genebra,terreno,venda,2300.5,1714.6,2425.3,8,,dezembro/2026
+Campinas,Jardim Santa Genebra II (Barão Geraldo),terreno,venda,2000.0,1605.9,2523.8,15,,dezembro/2026
+Campinas,Jardim Santana,terreno,venda,1077.8,791.8,1255.0,7,,dezembro/2026
+Campinas,Jardim São Carlos,terreno,venda,3207.8,2976.8,3211.1,6,,dezembro/2026
+Campinas,Jardim São Gonçalo,terreno,venda,998.0,891.9,1115.4,6,,dezembro/2026
+Campinas,Jardim São Judas Tadeu,terreno,venda,588.2,500.0,706.7,33,,dezembro/2026
+Campinas,Jardim Sorirama (Sousas),terreno,venda,1071.4,947.4,1147.2,11,,dezembro/2026
+Campinas,Jardim Stella,terreno,venda,910.9,817.2,987.4,6,,dezembro/2026
+Campinas,Jatibela,terreno,venda,2152.1,2097.2,2248.6,8,,dezembro/2026
+Campinas,Joaquim Egídio,terreno,venda,331.4,251.0,772.7,58,,dezembro/2026
+Campinas,Loteamento Arboreto dos Jequitibás (Sousas),terreno,venda,949.9,826.7,1142.2,6,,dezembro/2026
+Campinas,Loteamento Artesano,terreno,venda,2112.3,1943.2,2242.4,10,,dezembro/2026
+Campinas,Loteamento Artesano Galleria,terreno,venda,2076.7,1969.2,2136.7,6,,dezembro/2026
+Campinas,Loteamento Chácaras Gargantilhas,terreno,venda,484.0,205.7,543.8,5,,dezembro/2026
+Campinas,Loteamento Chácaras Vale das Garças,terreno,venda,250.0,245.6,333.3,6,,dezembro/2026
+Campinas,Loteamento Mont Blanc Residence,terreno,venda,2268.9,2150.7,2332.2,10,,dezembro/2026
+Campinas,Loteamento Parque dos Alecrins,terreno,venda,1089.9,1020.0,1288.1,20,,dezembro/2026
+Campinas,Loteamento Residencial Arborais,terreno,venda,1692.5,1566.6,1812.4,39,,dezembro/2026
+Campinas,Loteamento Residencial Entre Verdes (Sousas),terreno,venda,1174.7,1033.3,1300.0,29,,dezembro/2026
+Campinas,Loteamento Residencial Pedra Alta (Sousas),terreno,venda,1033.2,983.1,1349.8,54,,dezembro/2026
+Campinas,Loteamento Serena,terreno,venda,1580.4,1498.7,1674.1,35,,dezembro/2026
+Campinas,Mansões Santo Antônio,terreno,venda,1605.8,1166.8,1985.5,7,,dezembro/2026
+Campinas,Nova Campinas,terreno,venda,3299.7,3286.0,3975.0,26,,dezembro/2026
+Campinas,Parque Alto Taquaral,terreno,venda,1641.9,1593.9,1680.2,8,,dezembro/2026
+Campinas,Parque Brasília,terreno,venda,1383.2,848.8,2006.4,5,,dezembro/2026
+Campinas,Parque das Quaresmeiras,terreno,venda,1362.3,1314.0,1666.7,9,,dezembro/2026
+Campinas,Parque das Universidades,terreno,venda,915.2,848.0,1101.4,24,,dezembro/2026
+Campinas,Parque dos Jacarandás,terreno,venda,940.0,866.7,1060.0,9,,dezembro/2026
+Campinas,Parque dos Pomares,terreno,venda,626.3,544.4,692.6,7,,dezembro/2026
+Campinas,Parque Imperador,terreno,venda,1115.1,1050.2,1336.9,6,,dezembro/2026
+Campinas,Parque Jambeiro,terreno,venda,1284.3,1122.7,1460.1,10,,dezembro/2026
+Campinas,Parque Rural Fazenda Santa Cândida,terreno,venda,1076.6,996.3,1220.0,31,,dezembro/2026
+Campinas,Parque Santa Bárbara,terreno,venda,814.3,620.0,945.5,7,,dezembro/2026
+Campinas,Parque São Quirino,terreno,venda,968.4,874.2,1368.3,16,,dezembro/2026
+Campinas,Parque Taquaral,terreno,venda,2000.0,1584.6,2162.2,16,,dezembro/2026
+Campinas,Parque Universitário de Viracopos,terreno,venda,746.7,674.3,800.6,6,,dezembro/2026
+Campinas,Parque Via Norte,terreno,venda,954.1,813.1,1084.8,11,,dezembro/2026
+Campinas,Parque Xangrilá,terreno,venda,967.4,881.7,995.1,9,,dezembro/2026
+Campinas,Ponte Preta,terreno,venda,1481.5,1346.2,1928.1,5,,dezembro/2026
+Campinas,Recanto dos Dourados,terreno,venda,380.0,350.0,418.0,5,,dezembro/2026
+Campinas,Recanto Fortuna,terreno,venda,425.0,400.0,522.4,10,,dezembro/2026
+Campinas,Residencial Bela Aliança,terreno,venda,1110.8,985.0,1203.4,14,,dezembro/2026
+Campinas,Residencial Campo Florido,terreno,venda,1298.3,1167.9,1346.8,12,,dezembro/2026
+Campinas,Residencial Cittá Di Firenze,terreno,venda,787.0,743.2,819.6,6,,dezembro/2026
+Campinas,Residencial Cittá Di Salerno,terreno,venda,690.0,625.0,905.0,5,,dezembro/2026
+Campinas,Residencial Jatibela,terreno,venda,2002.3,1727.8,2152.1,27,,dezembro/2026
+Campinas,Residencial Parque da Fazenda,terreno,venda,1009.6,940.7,1127.5,11,,dezembro/2026
+Campinas,Residencial Parque das Araucárias,terreno,venda,1928.6,1894.9,2128.6,5,,dezembro/2026
+Campinas,Residencial Terras do Barão,terreno,venda,1330.8,1201.9,1446.3,15,,dezembro/2026
+Campinas,San Conrado,terreno,venda,943.6,884.6,1011.2,8,,dezembro/2026
+Campinas,Santa Cândida,terreno,venda,1045.2,1000.0,1197.4,9,,dezembro/2026
+Campinas,Sítios de Recreio Gramado,terreno,venda,1541.9,1398.6,1748.3,5,,dezembro/2026
+Campinas,Sousas,terreno,venda,1159.4,778.2,1935.9,52,,dezembro/2026
+Campinas,Swiss Park,terreno,venda,2238.8,1851.1,2537.5,23,,dezembro/2026
+Campinas,Taquaral,terreno,venda,2461.5,1864.7,2758.3,7,,dezembro/2026
+Campinas,Techno Park,terreno,venda,1482.9,1000.6,1636.2,5,,dezembro/2026
+Campinas,Vila Aeroporto,terreno,venda,911.8,718.1,1374.3,6,,dezembro/2026
+Campinas,Vila Aeroporto I,terreno,venda,774.3,749.5,798.6,8,,dezembro/2026
+Campinas,Vila Hollândia,terreno,venda,975.0,949.1,1138.1,7,,dezembro/2026
+Campinas,Vila Industrial,terreno,venda,1209.6,1125.0,1383.8,13,,dezembro/2026
+Campinas,Vila Ipê,terreno,venda,555.9,419.1,677.0,9,,dezembro/2026
+Campinas,Vila Nogueira,terreno,venda,1116.1,1072.5,1254.9,5,,dezembro/2026
+Campinas,Vila Paraíso,terreno,venda,1732.0,1496.1,1780.3,8,,dezembro/2026
+Campinas,Vila San Martin,terreno,venda,817.9,748.3,936.9,10,,dezembro/2026
+Campinas,Vila São Bento,terreno,venda,1182.8,1085.6,1373.4,14,,dezembro/2026
+Campinas,Village,terreno,venda,316.8,284.8,970.5,8,,dezembro/2026
+Campinas,Alphaville,sala,aluguel,82.4,65.7,90.3,14,,dezembro/2026
+Campinas,Barão Geraldo,sala,aluguel,56.2,43.4,66.7,7,,dezembro/2026
+Campinas,Bonfim,sala,aluguel,43.7,21.4,47.2,5,,dezembro/2026
+Campinas,Bosque,sala,venda,6525.5,5069.5,9320.5,8,,dezembro/2026
+Campinas,Botafogo,sala,venda,8638.9,5398.9,19298.2,12,4.78,dezembro/2026
+Campinas,Botafogo,sala,aluguel,34.4,17.4,137.5,9,4.78,dezembro/2026
+Campinas,Cambuí,sala,venda,10428.9,6923.1,11818.2,29,7.85,dezembro/2026
+Campinas,Cambuí,sala,aluguel,68.2,47.1,86.7,37,7.85,dezembro/2026
+Campinas,Centro,sala,venda,3066.9,2295.7,4559.4,86,7.83,dezembro/2026
+Campinas,Centro,sala,aluguel,20.0,13.1,31.5,139,7.83,dezembro/2026
+Campinas,Cidade Universitária,sala,aluguel,50.0,37.3,50.0,11,,dezembro/2026
+Campinas,Jardim Chapadão,sala,venda,7939.0,6023.2,9431.0,10,5.89,dezembro/2026
+Campinas,Jardim Chapadão,sala,aluguel,39.0,16.8,51.2,8,5.89,dezembro/2026
+Campinas,Jardim Guanabara,sala,venda,6625.0,4533.6,7978.0,8,8.06,dezembro/2026
+Campinas,Jardim Guanabara,sala,aluguel,44.5,34.4,48.5,12,8.06,dezembro/2026
+Campinas,Jardim Leonor,sala,aluguel,71.0,59.8,76.1,7,,dezembro/2026
+Campinas,Nova Campinas,sala,aluguel,40.7,36.0,120.0,5,,dezembro/2026
+Campinas,Parque dos Resedás,sala,aluguel,75.0,75.0,84.8,5,,dezembro/2026
+Campinas,Swiss Park,sala,aluguel,69.0,60.0,71.4,5,,dezembro/2026
+Campinas,Taquaral,sala,aluguel,50.0,44.2,69.2,7,,dezembro/2026
+Campinas,Vila Itapura,sala,venda,5677.7,4759.7,8387.2,14,9.51,dezembro/2026
+Campinas,Vila Itapura,sala,aluguel,45.0,34.7,67.0,11,9.51,dezembro/2026
+Campinas,Vila Lídia,sala,venda,7242.6,5284.3,8353.1,7,4.19,dezembro/2026
+Campinas,Vila Lídia,sala,aluguel,25.3,16.5,38.7,7,4.19,dezembro/2026
+Campinas,Campinas,galpao,aluguel,20.0,20.0,20.5,8,,dezembro/2026
+Campinas,Centro,galpao,aluguel,37.9,30.9,45.4,6,,dezembro/2026
+Campinas,Distrito Industrial,galpao,aluguel,34.0,34.0,40.0,9,,dezembro/2026
+Campinas,Jardim do Lago,galpao,aluguel,34.4,32.8,34.5,5,,dezembro/2026
+Campinas,Jardim do Trevo,galpao,venda,4654.8,3744.0,5012.2,7,5.59,dezembro/2026
+Campinas,Jardim do Trevo,galpao,aluguel,21.7,19.7,27.2,7,5.59,dezembro/2026
+Campinas,Jardim Santana,galpao,aluguel,42.7,41.9,44.2,5,,dezembro/2026
+Campinas,Parque Industrial,galpao,aluguel,29.2,27.1,31.4,5,,dezembro/2026
+Campinas,Parque Via Norte,galpao,aluguel,22.5,17.8,25.6,6,,dezembro/2026
+Campinas,Techno Park,galpao,aluguel,23.0,20.0,40.4,11,,dezembro/2026
+Campinas,Vila Industrial,galpao,aluguel,18.9,17.7,21.2,6,,dezembro/2026
+Campinas,Vila Pompéia,galpao,aluguel,29.4,28.7,31.6,5,,dezembro/2026

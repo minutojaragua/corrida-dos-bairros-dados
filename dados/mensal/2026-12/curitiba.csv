@@ -1,0 +1,433 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Curitiba,Abranches,casa,venda,5887.6,4792.0,6779.2,105,,dezembro/2026
+Curitiba,Água Verde,casa,venda,6935.5,5882.1,8546.5,115,4.67,dezembro/2026
+Curitiba,Água Verde,casa,aluguel,27.0,23.1,33.7,18,4.67,dezembro/2026
+Curitiba,Ahú,casa,venda,8022.6,6011.0,11131.8,72,,dezembro/2026
+Curitiba,Alto,casa,venda,4885.1,4718.0,5517.0,7,,dezembro/2026
+Curitiba,Alto Boqueirão,casa,venda,5137.8,4144.6,6253.2,116,7.99,dezembro/2026
+Curitiba,Alto Boqueirão,casa,aluguel,34.2,32.5,43.4,8,7.99,dezembro/2026
+Curitiba,Alto da Glória,casa,venda,6016.6,5051.7,6729.8,8,,dezembro/2026
+Curitiba,Alto da Rua XV,casa,venda,7147.4,5630.7,7640.7,24,,dezembro/2026
+Curitiba,Alto da XV,casa,venda,7208.6,5828.0,8526.6,15,5.78,dezembro/2026
+Curitiba,Alto da XV,casa,aluguel,34.7,28.1,42.2,7,5.78,dezembro/2026
+Curitiba,Atuba,casa,venda,6077.4,4969.9,7936.1,118,6.65,dezembro/2026
+Curitiba,Atuba,casa,aluguel,33.7,22.3,43.5,16,6.65,dezembro/2026
+Curitiba,Augusta,casa,venda,3712.1,2916.7,4656.4,30,,dezembro/2026
+Curitiba,Bacacheri,casa,venda,6193.8,4819.8,7484.3,110,7.01,dezembro/2026
+Curitiba,Bacacheri,casa,aluguel,36.2,29.9,40.7,20,7.01,dezembro/2026
+Curitiba,Bairro Alto,casa,venda,5890.9,4833.3,6965.1,185,7.13,dezembro/2026
+Curitiba,Bairro Alto,casa,aluguel,35.0,26.8,44.7,37,7.13,dezembro/2026
+Curitiba,Barigui,casa,venda,11595.1,8938.5,13085.9,21,,dezembro/2026
+Curitiba,Barreirinha,casa,venda,5458.1,4435.4,6882.6,132,6.82,dezembro/2026
+Curitiba,Barreirinha,casa,aluguel,31.0,27.5,39.5,14,6.82,dezembro/2026
+Curitiba,Batel,casa,venda,11315.1,9547.6,15396.3,14,5.1,dezembro/2026
+Curitiba,Batel,casa,aluguel,48.1,46.1,87.9,5,5.1,dezembro/2026
+Curitiba,Bigorrilho,casa,venda,7903.9,6482.5,9609.6,31,8.06,dezembro/2026
+Curitiba,Bigorrilho,casa,aluguel,53.1,40.8,55.0,5,8.06,dezembro/2026
+Curitiba,Boa Vista,casa,venda,6172.7,4999.5,7374.2,163,6.18,dezembro/2026
+Curitiba,Boa Vista,casa,aluguel,31.8,22.7,40.1,32,6.18,dezembro/2026
+Curitiba,Bom Retiro,casa,venda,7298.0,6314.9,8433.3,107,5.49,dezembro/2026
+Curitiba,Bom Retiro,casa,aluguel,33.4,25.6,35.2,9,5.49,dezembro/2026
+Curitiba,Boqueirão,casa,venda,5752.0,4941.1,6810.8,184,6.47,dezembro/2026
+Curitiba,Boqueirão,casa,aluguel,31.0,25.4,37.1,38,6.47,dezembro/2026
+Curitiba,Butiatuvinha,casa,venda,8448.8,6408.3,10515.9,68,,dezembro/2026
+Curitiba,Cabral,casa,venda,7429.7,5917.4,8066.9,15,,dezembro/2026
+Curitiba,Cachoeira,casa,venda,5337.8,4477.3,5991.3,101,6.59,dezembro/2026
+Curitiba,Cachoeira,casa,aluguel,29.3,25.4,41.7,6,6.59,dezembro/2026
+Curitiba,Caiuá,casa,venda,4511.7,3450.0,6013.8,24,,dezembro/2026
+Curitiba,Cajuru,casa,venda,4691.5,3511.2,5896.5,194,6.91,dezembro/2026
+Curitiba,Cajuru,casa,aluguel,27.0,20.6,32.4,20,6.91,dezembro/2026
+Curitiba,Campina do Siqueira,casa,venda,7158.0,5868.0,9215.1,60,,dezembro/2026
+Curitiba,Campo Comprido,casa,venda,7569.7,5673.1,9692.3,197,6.72,dezembro/2026
+Curitiba,Campo Comprido,casa,aluguel,42.4,31.8,53.3,21,6.72,dezembro/2026
+Curitiba,Campo de Santana,casa,venda,5385.0,4199.1,6330.7,158,7.02,dezembro/2026
+Curitiba,Campo de Santana,casa,aluguel,31.5,20.5,36.3,10,7.02,dezembro/2026
+Curitiba,Capão da Imbuia,casa,venda,5670.9,4408.6,6623.9,86,7.03,dezembro/2026
+Curitiba,Capão da Imbuia,casa,aluguel,33.2,26.0,35.3,6,7.03,dezembro/2026
+Curitiba,Capão Raso,casa,venda,6017.7,5088.3,6930.1,99,5.4,dezembro/2026
+Curitiba,Capão Raso,casa,aluguel,27.1,19.3,30.0,5,5.4,dezembro/2026
+Curitiba,Cascatinha,casa,venda,8455.6,6965.2,11016.0,53,6.07,dezembro/2026
+Curitiba,Cascatinha,casa,aluguel,42.8,35.7,51.3,8,6.07,dezembro/2026
+Curitiba,Centro,casa,venda,6115.4,4951.8,8888.9,29,6.28,dezembro/2026
+Curitiba,Centro,casa,aluguel,32.0,22.8,61.5,11,6.28,dezembro/2026
+Curitiba,Centro Cívico,casa,venda,9021.4,6931.0,11092.8,34,5.4,dezembro/2026
+Curitiba,Centro Cívico,casa,aluguel,40.6,30.5,45.2,6,5.4,dezembro/2026
+Curitiba,Cic,casa,venda,5113.1,4618.3,6298.6,10,,dezembro/2026
+Curitiba,Cidade Industrial,casa,venda,5110.0,3937.5,6443.3,185,8.5,dezembro/2026
+Curitiba,Cidade Industrial,casa,aluguel,36.2,22.9,48.5,14,8.5,dezembro/2026
+Curitiba,Cristo Rei,casa,venda,6785.7,6003.0,7433.5,34,,dezembro/2026
+Curitiba,Ecoville,casa,venda,8715.6,7528.2,12359.6,45,8.5,dezembro/2026
+Curitiba,Ecoville,casa,aluguel,61.7,43.8,62.7,5,8.5,dezembro/2026
+Curitiba,Fanny,casa,venda,5330.9,4700.0,6509.4,65,,dezembro/2026
+Curitiba,Fazendinha,casa,venda,5690.5,4217.4,6944.0,152,6.33,dezembro/2026
+Curitiba,Fazendinha,casa,aluguel,30.0,27.4,39.1,7,6.33,dezembro/2026
+Curitiba,Ganchinho,casa,venda,4545.5,3849.2,6198.0,47,,dezembro/2026
+Curitiba,Guabirotuba,casa,venda,6036.5,5201.9,7344.6,130,6.64,dezembro/2026
+Curitiba,Guabirotuba,casa,aluguel,33.4,27.1,56.9,30,6.64,dezembro/2026
+Curitiba,Guaíra,casa,venda,5578.5,4402.6,6399.9,96,6.35,dezembro/2026
+Curitiba,Guaíra,casa,aluguel,29.5,28.1,30.5,6,6.35,dezembro/2026
+Curitiba,Hauer,casa,venda,6080.7,5000.0,7211.6,90,,dezembro/2026
+Curitiba,Hugo Lange,casa,venda,7286.5,6775.2,8764.8,44,,dezembro/2026
+Curitiba,Jardim Botânico,casa,venda,5000.0,4133.4,6088.7,39,,dezembro/2026
+Curitiba,Jardim das Américas,casa,venda,6405.2,5324.7,7500.0,189,6.56,dezembro/2026
+Curitiba,Jardim das Américas,casa,aluguel,35.0,25.8,38.8,27,6.56,dezembro/2026
+Curitiba,Jardim Schaffer,casa,venda,9569.7,6563.2,10360.3,13,,dezembro/2026
+Curitiba,Jardim Social,casa,venda,7500.0,6220.4,8367.3,116,4.8,dezembro/2026
+Curitiba,Jardim Social,casa,aluguel,30.0,27.2,42.7,17,4.8,dezembro/2026
+Curitiba,Juvevê,casa,venda,7929.6,7558.9,8356.1,12,,dezembro/2026
+Curitiba,Lindóia,casa,venda,5568.0,4171.1,6756.7,54,,dezembro/2026
+Curitiba,Mercês,casa,venda,7637.8,6196.0,8984.9,111,6.91,dezembro/2026
+Curitiba,Mercês,casa,aluguel,44.0,34.9,51.5,22,6.91,dezembro/2026
+Curitiba,Mossunguê,casa,venda,7149.5,5764.4,8333.3,53,,dezembro/2026
+Curitiba,Neoville,casa,venda,8831.9,6674.6,10110.8,12,,dezembro/2026
+Curitiba,Novo Mundo,casa,venda,5919.2,4705.5,7313.8,115,5.88,dezembro/2026
+Curitiba,Novo Mundo,casa,aluguel,29.0,21.6,35.6,17,5.88,dezembro/2026
+Curitiba,Orleans,casa,venda,6683.8,5541.7,9290.7,84,6.43,dezembro/2026
+Curitiba,Orleans,casa,aluguel,35.8,30.8,41.3,9,6.43,dezembro/2026
+Curitiba,Parolin,casa,venda,4800.0,3873.2,6223.8,53,,dezembro/2026
+Curitiba,Parque Tanguá,casa,venda,7508.5,7167.2,8663.3,13,,dezembro/2026
+Curitiba,Pilarzinho,casa,venda,6633.3,5169.6,8023.7,163,4.61,dezembro/2026
+Curitiba,Pilarzinho,casa,aluguel,25.5,17.9,30.0,8,4.61,dezembro/2026
+Curitiba,Pinheirinho,casa,venda,6202.5,4858.3,7512.7,167,6.19,dezembro/2026
+Curitiba,Pinheirinho,casa,aluguel,32.0,27.3,36.9,20,6.19,dezembro/2026
+Curitiba,Portão,casa,venda,6824.1,5567.2,8221.9,130,4.99,dezembro/2026
+Curitiba,Portão,casa,aluguel,28.4,22.9,41.0,14,4.99,dezembro/2026
+Curitiba,Prado Velho,casa,venda,3515.6,3157.9,6190.4,7,,dezembro/2026
+Curitiba,Rebouças,casa,venda,5563.7,4532.5,7427.9,34,7.23,dezembro/2026
+Curitiba,Rebouças,casa,aluguel,33.5,27.1,35.7,6,7.23,dezembro/2026
+Curitiba,Riviera,casa,venda,10517.6,8784.9,11402.0,8,,dezembro/2026
+Curitiba,Santa Cândida,casa,venda,6833.3,5637.3,7986.3,197,9.32,dezembro/2026
+Curitiba,Santa Cândida,casa,aluguel,53.1,38.2,65.6,33,9.32,dezembro/2026
+Curitiba,Santa Felicidade,casa,venda,7959.6,6183.0,10132.2,338,6.77,dezembro/2026
+Curitiba,Santa Felicidade,casa,aluguel,44.9,29.8,60.0,76,6.77,dezembro/2026
+Curitiba,Santa Quitéria,casa,venda,6719.7,5610.7,8192.9,98,6.23,dezembro/2026
+Curitiba,Santa Quitéria,casa,aluguel,34.9,27.7,41.0,21,6.23,dezembro/2026
+Curitiba,Santo Inácio,casa,venda,7625.7,6286.3,9789.8,115,5.54,dezembro/2026
+Curitiba,Santo Inácio,casa,aluguel,35.2,24.8,41.4,26,5.54,dezembro/2026
+Curitiba,São Braz,casa,venda,8235.3,5803.0,9798.0,181,4.9,dezembro/2026
+Curitiba,São Braz,casa,aluguel,33.6,29.1,52.8,38,4.9,dezembro/2026
+Curitiba,São Francisco,casa,venda,6312.9,5610.6,7160.7,28,4.98,dezembro/2026
+Curitiba,São Francisco,casa,aluguel,26.2,23.0,33.3,6,4.98,dezembro/2026
+Curitiba,São João,casa,venda,8448.3,6785.1,10473.1,75,4.46,dezembro/2026
+Curitiba,São João,casa,aluguel,31.4,30.3,34.5,8,4.46,dezembro/2026
+Curitiba,São Lourenço,casa,venda,6993.9,5532.1,8846.9,96,5.13,dezembro/2026
+Curitiba,São Lourenço,casa,aluguel,29.9,20.7,34.8,15,5.13,dezembro/2026
+Curitiba,São Miguel,casa,venda,2944.4,2307.7,3500.0,13,,dezembro/2026
+Curitiba,Seminário,casa,venda,7670.5,6000.0,10526.3,97,5.98,dezembro/2026
+Curitiba,Seminário,casa,aluguel,38.2,31.5,42.4,10,5.98,dezembro/2026
+Curitiba,Sítio Cercado,casa,venda,4905.3,3720.6,6208.8,170,6.95,dezembro/2026
+Curitiba,Sítio Cercado,casa,aluguel,28.4,25.9,32.4,10,6.95,dezembro/2026
+Curitiba,Taboão,casa,venda,5789.9,3617.8,7381.3,39,6.96,dezembro/2026
+Curitiba,Taboão,casa,aluguel,33.6,29.9,36.0,7,6.96,dezembro/2026
+Curitiba,Tarumã,casa,venda,6024.8,5119.1,7024.8,67,5.32,dezembro/2026
+Curitiba,Tarumã,casa,aluguel,26.7,24.7,33.4,8,5.32,dezembro/2026
+Curitiba,Tatuquara,casa,venda,5208.3,4157.3,6111.1,132,,dezembro/2026
+Curitiba,Tingui,casa,venda,5833.3,4850.7,6813.7,85,7.84,dezembro/2026
+Curitiba,Tingui,casa,aluguel,38.1,29.5,44.4,9,7.84,dezembro/2026
+Curitiba,Uberaba,casa,venda,6049.5,4984.0,7593.7,306,6.23,dezembro/2026
+Curitiba,Uberaba,casa,aluguel,31.4,25.8,39.9,51,6.23,dezembro/2026
+Curitiba,Umbará,casa,venda,6565.7,5311.9,7687.5,157,6.4,dezembro/2026
+Curitiba,Umbará,casa,aluguel,35.0,33.7,39.3,5,6.4,dezembro/2026
+Curitiba,Vila Izabel,casa,venda,6123.4,5216.1,7378.6,28,6.47,dezembro/2026
+Curitiba,Vila Izabel,casa,aluguel,33.0,28.1,36.9,6,6.47,dezembro/2026
+Curitiba,Vista Alegre,casa,venda,7457.8,6111.9,9536.1,128,5.79,dezembro/2026
+Curitiba,Vista Alegre,casa,aluguel,36.0,28.6,49.0,32,5.79,dezembro/2026
+Curitiba,Vitória Régia,casa,venda,5040.4,4722.2,5590.3,7,,dezembro/2026
+Curitiba,Xaxim,casa,venda,5900.0,4842.4,6993.5,201,6.77,dezembro/2026
+Curitiba,Xaxim,casa,aluguel,33.3,26.7,44.5,35,6.77,dezembro/2026
+Curitiba,Abranches,apartamento,venda,5833.3,4727.3,6831.0,17,,dezembro/2026
+Curitiba,Água Verde,apartamento,venda,11324.2,8032.8,14893.0,825,4.82,dezembro/2026
+Curitiba,Água Verde,apartamento,aluguel,45.5,32.5,70.2,204,4.82,dezembro/2026
+Curitiba,Ahú,apartamento,venda,12849.3,9315.1,15682.9,218,3.98,dezembro/2026
+Curitiba,Ahú,apartamento,aluguel,42.6,31.1,55.2,22,3.98,dezembro/2026
+Curitiba,Alto Boqueirão,apartamento,venda,5465.1,4664.1,6464.3,43,6.63,dezembro/2026
+Curitiba,Alto Boqueirão,apartamento,aluguel,30.2,25.7,37.5,5,6.63,dezembro/2026
+Curitiba,Alto da Glória,apartamento,venda,11279.4,7270.6,15053.7,244,6.07,dezembro/2026
+Curitiba,Alto da Glória,apartamento,aluguel,57.1,48.1,76.0,57,6.07,dezembro/2026
+Curitiba,Alto da Rua XV,apartamento,venda,9815.9,6924.1,13069.1,162,5.49,dezembro/2026
+Curitiba,Alto da Rua XV,apartamento,aluguel,44.9,36.5,61.1,30,5.49,dezembro/2026
+Curitiba,Alto da XV,apartamento,venda,12524.3,8539.7,14959.2,137,5.88,dezembro/2026
+Curitiba,Alto da XV,apartamento,aluguel,61.4,47.1,72.4,39,5.88,dezembro/2026
+Curitiba,Atuba,apartamento,venda,5637.5,4953.5,7378.3,52,7.68,dezembro/2026
+Curitiba,Atuba,apartamento,aluguel,36.1,30.3,42.3,23,7.68,dezembro/2026
+Curitiba,Augusta,apartamento,venda,5380.0,5000.0,5882.4,9,,dezembro/2026
+Curitiba,Bacacheri,apartamento,venda,9359.4,6991.1,11439.9,280,5.21,dezembro/2026
+Curitiba,Bacacheri,apartamento,aluguel,40.6,31.8,53.8,68,5.21,dezembro/2026
+Curitiba,Bairro Alto,apartamento,venda,7707.5,6354.6,9642.4,58,6.18,dezembro/2026
+Curitiba,Bairro Alto,apartamento,aluguel,39.7,33.4,47.8,31,6.18,dezembro/2026
+Curitiba,Barigui,apartamento,venda,18148.7,16755.7,19866.7,34,,dezembro/2026
+Curitiba,Barreirinha,apartamento,venda,5185.2,4745.0,5550.8,11,8.47,dezembro/2026
+Curitiba,Barreirinha,apartamento,aluguel,36.6,31.1,40.3,6,8.47,dezembro/2026
+Curitiba,Batel,apartamento,venda,14835.3,8638.5,21171.6,616,4.34,dezembro/2026
+Curitiba,Batel,apartamento,aluguel,53.6,34.4,80.1,163,4.34,dezembro/2026
+Curitiba,Bigorrilho,apartamento,venda,12186.0,8533.3,16876.2,547,4.24,dezembro/2026
+Curitiba,Bigorrilho,apartamento,aluguel,43.1,34.3,61.2,142,4.24,dezembro/2026
+Curitiba,Boa Vista,apartamento,venda,9438.2,7387.8,11100.5,249,5.31,dezembro/2026
+Curitiba,Boa Vista,apartamento,aluguel,41.8,33.8,52.4,63,5.31,dezembro/2026
+Curitiba,Bom Retiro,apartamento,venda,11813.2,9905.4,14802.4,74,6.15,dezembro/2026
+Curitiba,Bom Retiro,apartamento,aluguel,60.5,50.0,71.2,10,6.15,dezembro/2026
+Curitiba,Boqueirão,apartamento,venda,7459.8,5949.8,9008.5,91,5.16,dezembro/2026
+Curitiba,Boqueirão,apartamento,aluguel,32.1,27.2,38.5,23,5.16,dezembro/2026
+Curitiba,Cabral,apartamento,venda,11975.5,8876.3,16411.5,384,4.59,dezembro/2026
+Curitiba,Cabral,apartamento,aluguel,45.8,35.3,64.4,104,4.59,dezembro/2026
+Curitiba,Cachoeira,apartamento,venda,4777.8,3987.3,5162.3,23,7.26,dezembro/2026
+Curitiba,Cachoeira,apartamento,aluguel,28.9,25.6,35.6,9,7.26,dezembro/2026
+Curitiba,Caiuá,apartamento,venda,4977.3,4904.8,5108.7,5,,dezembro/2026
+Curitiba,Cajuru,apartamento,venda,7172.4,6026.5,9161.3,125,7.04,dezembro/2026
+Curitiba,Cajuru,apartamento,aluguel,42.1,30.9,52.0,31,7.04,dezembro/2026
+Curitiba,Campina do Siqueira,apartamento,venda,13901.2,10058.5,17404.9,168,4.83,dezembro/2026
+Curitiba,Campina do Siqueira,apartamento,aluguel,56.0,42.1,64.7,25,4.83,dezembro/2026
+Curitiba,Campo Comprido,apartamento,venda,9803.9,6947.6,13317.9,227,5.21,dezembro/2026
+Curitiba,Campo Comprido,apartamento,aluguel,42.6,36.1,54.5,63,5.21,dezembro/2026
+Curitiba,Campo de Santana,apartamento,venda,5059.5,4580.7,5986.0,40,8.42,dezembro/2026
+Curitiba,Campo de Santana,apartamento,aluguel,35.5,30.2,39.3,14,8.42,dezembro/2026
+Curitiba,Capão da Imbuia,apartamento,venda,8210.2,7070.4,9377.8,59,6.36,dezembro/2026
+Curitiba,Capão da Imbuia,apartamento,aluguel,43.5,35.7,53.5,15,6.36,dezembro/2026
+Curitiba,Capão Raso,apartamento,venda,7544.5,6091.7,9457.6,156,5.63,dezembro/2026
+Curitiba,Capão Raso,apartamento,aluguel,35.4,28.3,43.8,45,5.63,dezembro/2026
+Curitiba,Cascatinha,apartamento,venda,10061.3,6976.9,13196.6,30,,dezembro/2026
+Curitiba,Centro,apartamento,venda,9594.0,6125.0,13655.7,457,5.73,dezembro/2026
+Curitiba,Centro,apartamento,aluguel,45.8,32.1,68.6,237,5.73,dezembro/2026
+Curitiba,Centro Cívico,apartamento,venda,11389.8,8000.0,15260.6,173,5.58,dezembro/2026
+Curitiba,Centro Cívico,apartamento,aluguel,53.0,39.6,72.0,61,5.58,dezembro/2026
+Curitiba,Champagnat,apartamento,venda,16190.1,10935.7,20605.4,107,4.4,dezembro/2026
+Curitiba,Champagnat,apartamento,aluguel,59.4,45.8,75.8,18,4.4,dezembro/2026
+Curitiba,Cic,apartamento,venda,9239.1,5996.7,10103.1,11,,dezembro/2026
+Curitiba,Cidade Industrial,apartamento,venda,7931.8,5982.1,10000.0,145,6.31,dezembro/2026
+Curitiba,Cidade Industrial,apartamento,aluguel,41.7,31.7,54.5,61,6.31,dezembro/2026
+Curitiba,Cristo Rei,apartamento,venda,9267.2,6859.9,12344.5,317,5.27,dezembro/2026
+Curitiba,Cristo Rei,apartamento,aluguel,40.7,32.1,55.8,124,5.27,dezembro/2026
+Curitiba,Ecoville,apartamento,venda,12301.2,9830.1,15362.5,404,5.4,dezembro/2026
+Curitiba,Ecoville,apartamento,aluguel,55.4,40.8,71.9,131,5.4,dezembro/2026
+Curitiba,Fanny,apartamento,venda,6019.4,5416.7,7209.3,71,5.76,dezembro/2026
+Curitiba,Fanny,apartamento,aluguel,28.9,27.6,31.6,8,5.76,dezembro/2026
+Curitiba,Fazendinha,apartamento,venda,5357.1,4540.1,6153.0,59,7.73,dezembro/2026
+Curitiba,Fazendinha,apartamento,aluguel,34.5,30.4,40.7,20,7.73,dezembro/2026
+Curitiba,Ganchinho,apartamento,venda,4042.6,3734.7,4304.3,25,,dezembro/2026
+Curitiba,Guabirotuba,apartamento,venda,8989.9,6617.2,11098.2,47,5.26,dezembro/2026
+Curitiba,Guabirotuba,apartamento,aluguel,39.4,32.5,43.6,11,5.26,dezembro/2026
+Curitiba,Guaíra,apartamento,venda,6853.5,4861.1,9403.0,85,6.37,dezembro/2026
+Curitiba,Guaíra,apartamento,aluguel,36.4,29.8,53.9,28,6.37,dezembro/2026
+Curitiba,Hauer,apartamento,venda,8139.7,6612.8,9779.7,86,5.44,dezembro/2026
+Curitiba,Hauer,apartamento,aluguel,36.9,30.1,45.8,14,5.44,dezembro/2026
+Curitiba,Hugo Lange,apartamento,venda,11988.2,9312.7,15653.2,171,4.51,dezembro/2026
+Curitiba,Hugo Lange,apartamento,aluguel,45.1,38.6,52.1,12,4.51,dezembro/2026
+Curitiba,Jardim Botânico,apartamento,venda,8361.9,5989.0,11342.2,105,7.18,dezembro/2026
+Curitiba,Jardim Botânico,apartamento,aluguel,50.0,34.7,62.2,39,7.18,dezembro/2026
+Curitiba,Jardim das Américas,apartamento,venda,10073.8,7807.7,11529.9,35,,dezembro/2026
+Curitiba,Jardim Social,apartamento,venda,9655.0,6224.1,11352.2,25,3.58,dezembro/2026
+Curitiba,Jardim Social,apartamento,aluguel,28.8,25.4,34.0,5,3.58,dezembro/2026
+Curitiba,Juvevê,apartamento,venda,12102.4,7836.7,15129.1,334,3.93,dezembro/2026
+Curitiba,Juvevê,apartamento,aluguel,39.6,30.2,59.3,50,3.93,dezembro/2026
+Curitiba,Lindóia,apartamento,venda,7264.2,6071.4,8529.4,85,7.78,dezembro/2026
+Curitiba,Lindóia,apartamento,aluguel,47.1,42.4,50.1,10,7.78,dezembro/2026
+Curitiba,Mercês,apartamento,venda,13266.4,9708.4,16162.6,259,4.41,dezembro/2026
+Curitiba,Mercês,apartamento,aluguel,48.8,34.0,66.4,58,4.41,dezembro/2026
+Curitiba,Mossunguê,apartamento,venda,11453.7,8981.9,16157.7,223,4.93,dezembro/2026
+Curitiba,Mossunguê,apartamento,aluguel,47.1,35.5,62.4,46,4.93,dezembro/2026
+Curitiba,Neoville,apartamento,venda,8738.5,7357.8,9813.7,44,,dezembro/2026
+Curitiba,Novo Mundo,apartamento,venda,8409.1,6650.0,10483.9,205,6.45,dezembro/2026
+Curitiba,Novo Mundo,apartamento,aluguel,45.2,33.3,60.4,64,6.45,dezembro/2026
+Curitiba,Orleans,apartamento,venda,10489.2,8004.2,11629.7,36,4.63,dezembro/2026
+Curitiba,Orleans,apartamento,aluguel,40.5,37.7,41.3,7,4.63,dezembro/2026
+Curitiba,Parolin,apartamento,venda,5815.5,5027.3,7818.8,39,7.99,dezembro/2026
+Curitiba,Parolin,apartamento,aluguel,38.7,37.5,66.7,5,7.99,dezembro/2026
+Curitiba,Pilarzinho,apartamento,venda,8028.9,6060.2,9069.8,27,5.69,dezembro/2026
+Curitiba,Pilarzinho,apartamento,aluguel,38.1,30.8,45.8,6,5.69,dezembro/2026
+Curitiba,Pinheirinho,apartamento,venda,6918.1,5881.0,8691.1,80,7.09,dezembro/2026
+Curitiba,Pinheirinho,apartamento,aluguel,40.9,33.3,46.6,37,7.09,dezembro/2026
+Curitiba,Portão,apartamento,venda,9184.2,7071.5,11515.5,347,5.44,dezembro/2026
+Curitiba,Portão,apartamento,aluguel,41.6,31.6,59.1,131,5.44,dezembro/2026
+Curitiba,Prado Velho,apartamento,venda,9193.5,7386.0,11340.9,69,7.78,dezembro/2026
+Curitiba,Prado Velho,apartamento,aluguel,59.6,47.1,70.6,52,7.78,dezembro/2026
+Curitiba,Rebouças,apartamento,venda,9186.0,6553.6,11791.7,175,6.09,dezembro/2026
+Curitiba,Rebouças,apartamento,aluguel,46.6,34.9,67.1,105,6.09,dezembro/2026
+Curitiba,Santa Cândida,apartamento,venda,6135.7,4775.3,7962.7,96,7.04,dezembro/2026
+Curitiba,Santa Cândida,apartamento,aluguel,36.0,28.1,43.2,52,7.04,dezembro/2026
+Curitiba,Santa Felicidade,apartamento,venda,8454.1,7286.8,9618.6,68,4.98,dezembro/2026
+Curitiba,Santa Felicidade,apartamento,aluguel,35.1,23.8,43.5,19,4.98,dezembro/2026
+Curitiba,Santa Quitéria,apartamento,venda,7776.3,6002.3,9973.6,75,6.93,dezembro/2026
+Curitiba,Santa Quitéria,apartamento,aluguel,44.9,33.3,60.6,23,6.93,dezembro/2026
+Curitiba,Santo Inácio,apartamento,venda,9183.0,8359.9,12615.6,64,5.37,dezembro/2026
+Curitiba,Santo Inácio,apartamento,aluguel,41.1,32.3,52.4,19,5.37,dezembro/2026
+Curitiba,São Braz,apartamento,venda,5222.6,4401.9,6619.1,12,8.06,dezembro/2026
+Curitiba,São Braz,apartamento,aluguel,35.1,30.6,44.2,6,8.06,dezembro/2026
+Curitiba,São Francisco,apartamento,venda,10477.9,7219.4,13529.2,160,6.59,dezembro/2026
+Curitiba,São Francisco,apartamento,aluguel,57.5,34.2,73.8,48,6.59,dezembro/2026
+Curitiba,São Lourenço,apartamento,venda,10119.0,8593.8,12363.6,33,4.48,dezembro/2026
+Curitiba,São Lourenço,apartamento,aluguel,37.8,33.4,45.2,6,4.48,dezembro/2026
+Curitiba,Seminário,apartamento,venda,13161.3,9455.6,16895.2,153,3.8,dezembro/2026
+Curitiba,Seminário,apartamento,aluguel,41.7,28.4,55.9,21,3.8,dezembro/2026
+Curitiba,Sítio Cercado,apartamento,venda,5293.4,4733.7,6099.1,51,7.78,dezembro/2026
+Curitiba,Sítio Cercado,apartamento,aluguel,34.3,30.8,40.2,17,7.78,dezembro/2026
+Curitiba,Tarumã,apartamento,venda,9298.5,7003.7,11270.0,66,6.89,dezembro/2026
+Curitiba,Tarumã,apartamento,aluguel,53.4,39.1,65.0,6,6.89,dezembro/2026
+Curitiba,Tatuquara,apartamento,venda,4628.2,4224.4,5289.4,38,,dezembro/2026
+Curitiba,Tingui,apartamento,venda,7521.3,6305.9,9326.3,138,6.45,dezembro/2026
+Curitiba,Tingui,apartamento,aluguel,40.4,33.3,53.1,44,6.45,dezembro/2026
+Curitiba,Uberaba,apartamento,venda,7194.4,5493.0,8324.0,61,6.22,dezembro/2026
+Curitiba,Uberaba,apartamento,aluguel,37.3,34.0,42.0,36,6.22,dezembro/2026
+Curitiba,Umbará,apartamento,venda,5000.0,3752.7,6301.2,11,7.61,dezembro/2026
+Curitiba,Umbará,apartamento,aluguel,31.7,30.8,34.0,5,7.61,dezembro/2026
+Curitiba,Vila Izabel,apartamento,venda,10687.0,8181.8,13698.6,269,4.95,dezembro/2026
+Curitiba,Vila Izabel,apartamento,aluguel,44.1,33.3,57.1,106,4.95,dezembro/2026
+Curitiba,Vista Alegre,apartamento,venda,8152.2,6599.1,10357.1,33,6.31,dezembro/2026
+Curitiba,Vista Alegre,apartamento,aluguel,42.9,35.0,51.4,9,6.31,dezembro/2026
+Curitiba,Xaxim,apartamento,venda,5739.7,4353.5,6527.1,59,7.88,dezembro/2026
+Curitiba,Xaxim,apartamento,aluguel,37.7,31.9,45.6,19,7.88,dezembro/2026
+Curitiba,Abranches,terreno,venda,1197.9,934.5,1477.5,71,,dezembro/2026
+Curitiba,Água Verde,terreno,venda,2992.5,2568.8,3669.5,48,,dezembro/2026
+Curitiba,Ahú,terreno,venda,2406.8,1978.3,3271.7,26,,dezembro/2026
+Curitiba,Alto Boqueirão,terreno,venda,1278.3,944.4,1466.7,41,,dezembro/2026
+Curitiba,Alto da Glória,terreno,venda,3679.3,3384.4,4497.4,16,,dezembro/2026
+Curitiba,Alto da Rua XV,terreno,venda,3344.7,2805.0,3924.6,29,,dezembro/2026
+Curitiba,Atuba,terreno,venda,1268.3,1074.9,1521.4,58,,dezembro/2026
+Curitiba,Augusta,terreno,venda,1563.2,884.1,2098.8,35,,dezembro/2026
+Curitiba,Bacacheri,terreno,venda,2231.4,1833.7,3000.0,61,,dezembro/2026
+Curitiba,Bairro Alto,terreno,venda,1351.2,1100.6,1997.5,62,,dezembro/2026
+Curitiba,Barigui,terreno,venda,4028.3,3088.9,4276.1,6,,dezembro/2026
+Curitiba,Barreirinha,terreno,venda,1234.6,932.6,1628.2,75,,dezembro/2026
+Curitiba,Batel,terreno,venda,5337.6,4027.6,5490.1,7,,dezembro/2026
+Curitiba,Bigorrilho,terreno,venda,3341.6,2975.4,3946.4,36,,dezembro/2026
+Curitiba,Boa Vista,terreno,venda,1707.9,1469.3,2251.3,71,,dezembro/2026
+Curitiba,Bom Retiro,terreno,venda,2096.8,1676.5,2778.4,44,,dezembro/2026
+Curitiba,Boqueirão,terreno,venda,1325.6,1118.7,1713.9,74,,dezembro/2026
+Curitiba,Butiatuvinha,terreno,venda,1262.6,898.9,2046.4,83,,dezembro/2026
+Curitiba,Cabral,terreno,venda,4257.0,3465.1,4460.9,14,,dezembro/2026
+Curitiba,Cachoeira,terreno,venda,1197.3,749.8,1732.7,34,,dezembro/2026
+Curitiba,Cajuru,terreno,venda,1530.6,1273.9,1827.7,86,,dezembro/2026
+Curitiba,Campina do Siqueira,terreno,venda,2282.2,1799.0,3516.4,28,,dezembro/2026
+Curitiba,Campo Comprido,terreno,venda,1785.7,1322.6,2925.0,117,,dezembro/2026
+Curitiba,Campo de Santana,terreno,venda,1168.2,712.1,1540.2,36,,dezembro/2026
+Curitiba,Capão da Imbuia,terreno,venda,1923.1,1666.7,2142.7,41,,dezembro/2026
+Curitiba,Capão Raso,terreno,venda,1964.4,1497.9,2534.9,60,,dezembro/2026
+Curitiba,Cascatinha,terreno,venda,1950.6,1074.3,3000.0,31,,dezembro/2026
+Curitiba,Centro,terreno,venda,3923.7,2660.0,5016.7,30,,dezembro/2026
+Curitiba,Centro Cívico,terreno,venda,2633.3,2007.6,4514.4,16,,dezembro/2026
+Curitiba,Cidade Industrial,terreno,venda,1468.9,918.7,2139.1,107,,dezembro/2026
+Curitiba,Cristo Rei,terreno,venda,2898.9,2139.0,3590.9,25,,dezembro/2026
+Curitiba,Ecoville,terreno,venda,2285.9,1763.8,2995.8,12,,dezembro/2026
+Curitiba,Fanny,terreno,venda,1436.0,1157.0,1770.7,32,,dezembro/2026
+Curitiba,Fazendinha,terreno,venda,1680.7,1518.3,1998.8,50,,dezembro/2026
+Curitiba,Ganchinho,terreno,venda,661.8,279.0,1468.8,13,,dezembro/2026
+Curitiba,Guabirotuba,terreno,venda,1792.0,1236.6,2057.0,36,,dezembro/2026
+Curitiba,Guaíra,terreno,venda,1623.9,1277.0,2134.9,47,,dezembro/2026
+Curitiba,Hauer,terreno,venda,1904.8,1500.0,2490.8,61,,dezembro/2026
+Curitiba,Hugo Lange,terreno,venda,2886.6,2112.3,3424.1,12,,dezembro/2026
+Curitiba,Jardim Botânico,terreno,venda,2065.7,1765.8,2701.7,30,,dezembro/2026
+Curitiba,Jardim das Américas,terreno,venda,2160.0,1796.7,2363.4,43,,dezembro/2026
+Curitiba,Jardim Social,terreno,venda,2041.7,1802.5,2270.8,25,,dezembro/2026
+Curitiba,Juvevê,terreno,venda,3700.0,2511.6,4272.0,16,,dezembro/2026
+Curitiba,Lamenha Pequena,terreno,venda,292.2,252.7,775.3,7,,dezembro/2026
+Curitiba,Lindóia,terreno,venda,1368.1,1210.9,1713.2,24,,dezembro/2026
+Curitiba,Mercês,terreno,venda,2268.1,1808.0,2985.3,50,,dezembro/2026
+Curitiba,Mossunguê,terreno,venda,2278.3,1831.9,2772.9,42,,dezembro/2026
+Curitiba,Neoville,terreno,venda,2738.6,2021.7,3478.2,9,,dezembro/2026
+Curitiba,Novo Mundo,terreno,venda,1902.3,1553.9,2780.9,70,,dezembro/2026
+Curitiba,Orleans,terreno,venda,995.7,719.3,1472.1,53,,dezembro/2026
+Curitiba,Parolin,terreno,venda,1760.5,1481.9,1994.0,50,,dezembro/2026
+Curitiba,Parque Tanguá,terreno,venda,1459.6,957.1,1642.1,5,,dezembro/2026
+Curitiba,Pilarzinho,terreno,venda,1311.5,959.9,2233.5,116,,dezembro/2026
+Curitiba,Pinheirinho,terreno,venda,1769.5,1347.2,2364.0,82,,dezembro/2026
+Curitiba,Portão,terreno,venda,2133.3,1768.3,3056.0,87,,dezembro/2026
+Curitiba,Prado Velho,terreno,venda,1874.1,1508.2,2330.7,12,,dezembro/2026
+Curitiba,Rebouças,terreno,venda,2334.3,1940.7,3094.9,60,,dezembro/2026
+Curitiba,Riviera,terreno,venda,1735.1,698.2,2063.2,20,,dezembro/2026
+Curitiba,Santa Cândida,terreno,venda,1720.6,1095.3,2538.5,111,,dezembro/2026
+Curitiba,Santa Felicidade,terreno,venda,1687.9,1211.2,2545.8,162,,dezembro/2026
+Curitiba,Santa Quitéria,terreno,venda,2037.6,1727.3,2464.8,53,,dezembro/2026
+Curitiba,Santo Inácio,terreno,venda,2000.0,1300.2,2400.0,49,,dezembro/2026
+Curitiba,São Braz,terreno,venda,1581.5,1057.2,2784.8,75,,dezembro/2026
+Curitiba,São Francisco,terreno,venda,2751.2,2016.2,3370.8,33,,dezembro/2026
+Curitiba,São João,terreno,venda,1510.7,998.7,2134.4,35,,dezembro/2026
+Curitiba,São Lourenço,terreno,venda,1894.2,1645.0,2462.4,56,,dezembro/2026
+Curitiba,Seminário,terreno,venda,2424.2,2000.0,3070.0,29,,dezembro/2026
+Curitiba,Sítio Cercado,terreno,venda,1715.3,1412.5,1994.0,37,,dezembro/2026
+Curitiba,Taboão,terreno,venda,1813.8,913.7,2621.5,64,,dezembro/2026
+Curitiba,Tarumã,terreno,venda,1726.2,1473.2,2017.5,22,,dezembro/2026
+Curitiba,Tatuquara,terreno,venda,1356.8,709.6,1864.6,22,,dezembro/2026
+Curitiba,Tingui,terreno,venda,1536.6,1244.0,1894.4,42,,dezembro/2026
+Curitiba,Uberaba,terreno,venda,1630.4,1336.0,2390.1,112,,dezembro/2026
+Curitiba,Umbará,terreno,venda,1623.9,552.6,2078.1,83,,dezembro/2026
+Curitiba,Vila Izabel,terreno,venda,3307.7,3108.8,3833.9,21,,dezembro/2026
+Curitiba,Vista Alegre,terreno,venda,1490.5,1214.0,1844.4,60,,dezembro/2026
+Curitiba,Xaxim,terreno,venda,1679.7,1388.6,2418.5,65,,dezembro/2026
+Curitiba,Água Verde,sala,venda,8399.2,6169.6,11484.0,46,6.44,dezembro/2026
+Curitiba,Água Verde,sala,aluguel,45.1,37.1,56.9,27,6.44,dezembro/2026
+Curitiba,Ahú,sala,aluguel,27.8,27.3,40.0,5,,dezembro/2026
+Curitiba,Alto da Glória,sala,venda,19116.0,12425.4,22912.2,27,5.96,dezembro/2026
+Curitiba,Alto da Glória,sala,aluguel,95.0,57.0,137.0,16,5.96,dezembro/2026
+Curitiba,Alto da Rua XV,sala,venda,7215.9,4409.7,10079.5,8,7.17,dezembro/2026
+Curitiba,Alto da Rua XV,sala,aluguel,43.1,36.0,82.4,6,7.17,dezembro/2026
+Curitiba,Bacacheri,sala,venda,7157.9,6074.1,8602.4,10,8.43,dezembro/2026
+Curitiba,Bacacheri,sala,aluguel,50.3,32.3,72.3,18,8.43,dezembro/2026
+Curitiba,Bairro Alto,sala,aluguel,37.1,25.3,45.0,7,,dezembro/2026
+Curitiba,Batel,sala,venda,10172.4,7649.0,13265.7,64,7.77,dezembro/2026
+Curitiba,Batel,sala,aluguel,65.9,50.7,123.8,24,7.77,dezembro/2026
+Curitiba,Bigorrilho,sala,venda,7698.9,6000.0,10000.0,49,9.21,dezembro/2026
+Curitiba,Bigorrilho,sala,aluguel,59.1,45.8,74.1,25,9.21,dezembro/2026
+Curitiba,Boa Vista,sala,venda,8673.9,7253.1,11035.3,16,6.1,dezembro/2026
+Curitiba,Boa Vista,sala,aluguel,44.1,38.0,61.9,9,6.1,dezembro/2026
+Curitiba,Bom Retiro,sala,aluguel,37.5,33.3,37.9,5,,dezembro/2026
+Curitiba,Boqueirão,sala,venda,4448.5,3750.0,5424.2,6,10.22,dezembro/2026
+Curitiba,Boqueirão,sala,aluguel,37.9,28.0,49.2,19,10.22,dezembro/2026
+Curitiba,Cabral,sala,venda,8509.0,6874.0,11812.3,27,7.66,dezembro/2026
+Curitiba,Cabral,sala,aluguel,54.3,53.2,89.6,5,7.66,dezembro/2026
+Curitiba,Cajuru,sala,venda,5333.3,3651.7,7495.8,5,10.24,dezembro/2026
+Curitiba,Cajuru,sala,aluguel,45.5,31.0,60.0,5,10.24,dezembro/2026
+Curitiba,Campina do Siqueira,sala,venda,16698.6,15817.9,17042.1,8,6.93,dezembro/2026
+Curitiba,Campina do Siqueira,sala,aluguel,96.4,70.6,137.6,6,6.93,dezembro/2026
+Curitiba,Campo Comprido,sala,aluguel,44.7,37.9,69.2,5,,dezembro/2026
+Curitiba,Capão da Imbuia,sala,venda,3913.0,3527.1,6310.8,7,10.61,dezembro/2026
+Curitiba,Capão da Imbuia,sala,aluguel,34.6,30.8,40.1,6,10.61,dezembro/2026
+Curitiba,Capão Raso,sala,venda,7476.2,4705.9,7654.8,9,6.13,dezembro/2026
+Curitiba,Capão Raso,sala,aluguel,38.2,30.3,57.5,12,6.13,dezembro/2026
+Curitiba,Centro,sala,venda,5750.6,3996.5,8115.0,210,7.28,dezembro/2026
+Curitiba,Centro,sala,aluguel,34.9,20.0,59.9,108,7.28,dezembro/2026
+Curitiba,Centro Cívico,sala,venda,7327.6,6206.9,9508.2,33,7.43,dezembro/2026
+Curitiba,Centro Cívico,sala,aluguel,45.4,37.4,67.0,18,7.43,dezembro/2026
+Curitiba,Cidade Industrial,sala,aluguel,36.7,30.8,47.5,6,,dezembro/2026
+Curitiba,Cristo Rei,sala,venda,6750.0,5355.7,10920.1,29,,dezembro/2026
+Curitiba,Ecoville,sala,venda,17506.4,12256.4,18276.9,8,,dezembro/2026
+Curitiba,Fazendinha,sala,aluguel,65.2,57.9,65.9,7,,dezembro/2026
+Curitiba,Guabirotuba,sala,aluguel,46.4,36.2,46.8,5,,dezembro/2026
+Curitiba,Hauer,sala,aluguel,35.0,27.1,47.4,13,,dezembro/2026
+Curitiba,Juvevê,sala,venda,13658.4,8389.8,21168.6,24,7.2,dezembro/2026
+Curitiba,Juvevê,sala,aluguel,82.0,67.1,97.1,5,7.2,dezembro/2026
+Curitiba,Mercês,sala,venda,7488.6,5486.5,9852.9,10,6.7,dezembro/2026
+Curitiba,Mercês,sala,aluguel,41.8,21.5,58.0,8,6.7,dezembro/2026
+Curitiba,Mossunguê,sala,venda,16394.4,7204.8,17574.1,20,3.18,dezembro/2026
+Curitiba,Mossunguê,sala,aluguel,43.5,36.7,56.0,6,3.18,dezembro/2026
+Curitiba,Novo Mundo,sala,venda,5076.2,4583.3,5454.8,6,11.06,dezembro/2026
+Curitiba,Novo Mundo,sala,aluguel,46.8,42.2,73.8,14,11.06,dezembro/2026
+Curitiba,Pinheirinho,sala,aluguel,60.2,38.0,77.6,10,,dezembro/2026
+Curitiba,Portão,sala,venda,6105.8,4495.3,8958.5,24,8.65,dezembro/2026
+Curitiba,Portão,sala,aluguel,44.0,30.9,59.3,16,8.65,dezembro/2026
+Curitiba,Rebouças,sala,venda,7446.8,4893.6,11127.1,29,4.19,dezembro/2026
+Curitiba,Rebouças,sala,aluguel,26.0,20.0,42.2,16,4.19,dezembro/2026
+Curitiba,Santa Felicidade,sala,aluguel,44.6,40.7,47.7,17,,dezembro/2026
+Curitiba,Santa Quitéria,sala,aluguel,51.8,42.4,98.1,6,,dezembro/2026
+Curitiba,São Braz,sala,aluguel,44.7,36.7,50.4,6,,dezembro/2026
+Curitiba,São Francisco,sala,venda,7185.9,5652.5,9860.9,8,5.73,dezembro/2026
+Curitiba,São Francisco,sala,aluguel,34.3,27.8,39.9,8,5.73,dezembro/2026
+Curitiba,São Lourenço,sala,aluguel,44.4,29.3,60.7,7,,dezembro/2026
+Curitiba,Seminário,sala,venda,13684.2,8352.3,19697.0,5,4.38,dezembro/2026
+Curitiba,Seminário,sala,aluguel,50.0,38.6,55.8,7,4.38,dezembro/2026
+Curitiba,Sítio Cercado,sala,aluguel,60.2,44.2,65.1,18,,dezembro/2026
+Curitiba,Uberaba,sala,aluguel,43.6,30.2,64.1,14,,dezembro/2026
+Curitiba,Vila Izabel,sala,venda,10475.0,6784.7,12884.2,26,7.02,dezembro/2026
+Curitiba,Vila Izabel,sala,aluguel,61.3,55.1,80.0,13,7.02,dezembro/2026
+Curitiba,Vista Alegre,sala,venda,6666.7,6067.0,7050.7,8,,dezembro/2026
+Curitiba,Xaxim,sala,aluguel,45.7,35.8,64.9,20,,dezembro/2026
+Curitiba,Boqueirão,galpao,venda,2351.3,1855.4,3952.5,25,10.97,dezembro/2026
+Curitiba,Boqueirão,galpao,aluguel,21.5,13.2,26.4,17,10.97,dezembro/2026
+Curitiba,Cajuru,galpao,venda,3762.6,3086.4,4214.3,5,,dezembro/2026
+Curitiba,Cidade Industrial,galpao,venda,2813.0,1938.4,5342.9,36,9.64,dezembro/2026
+Curitiba,Cidade Industrial,galpao,aluguel,22.6,19.2,25.0,17,9.64,dezembro/2026
+Curitiba,Fazendinha,galpao,aluguel,32.0,32.0,32.0,6,,dezembro/2026
+Curitiba,Hauer,galpao,venda,3873.9,3042.6,5133.3,13,7.0,dezembro/2026
+Curitiba,Hauer,galpao,aluguel,22.6,19.2,28.6,8,7.0,dezembro/2026
+Curitiba,Novo Mundo,galpao,venda,2375.0,2155.8,5277.8,5,,dezembro/2026
+Curitiba,Pinheirinho,galpao,venda,2374.1,1324.5,3148.1,5,,dezembro/2026
+Curitiba,Uberaba,galpao,venda,4206.5,2394.5,4983.7,8,,dezembro/2026
+Curitiba,Xaxim,galpao,venda,3376.4,2584.8,3979.5,12,,dezembro/2026

@@ -1,0 +1,560 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Porto Alegre,Aberta dos Morros,casa,venda,3785.7,2996.4,4921.9,353,8.5,dezembro/2026
+Porto Alegre,Aberta dos Morros,casa,aluguel,26.8,20.0,32.7,46,8.5,dezembro/2026
+Porto Alegre,Agronomia,casa,venda,4115.6,2985.0,5871.8,70,8.34,dezembro/2026
+Porto Alegre,Agronomia,casa,aluguel,28.6,21.2,33.3,5,8.34,dezembro/2026
+Porto Alegre,Alphaville,casa,venda,8622.6,7654.4,8948.2,39,,dezembro/2026
+Porto Alegre,Anchieta,casa,venda,2564.5,2048.1,4415.0,19,,dezembro/2026
+Porto Alegre,Arquipélago,casa,venda,4083.3,2554.5,6227.6,30,,dezembro/2026
+Porto Alegre,Auxiliadora,casa,venda,6149.1,4558.2,7395.3,48,7.81,dezembro/2026
+Porto Alegre,Auxiliadora,casa,aluguel,40.0,32.5,50.5,21,7.81,dezembro/2026
+Porto Alegre,Azenha,casa,venda,3982.2,3243.4,5447.4,74,8.44,dezembro/2026
+Porto Alegre,Azenha,casa,aluguel,28.0,22.1,35.4,8,8.44,dezembro/2026
+Porto Alegre,Bela Vista,casa,venda,5935.8,4659.8,8320.0,42,6.93,dezembro/2026
+Porto Alegre,Bela Vista,casa,aluguel,34.3,33.2,37.3,10,6.93,dezembro/2026
+Porto Alegre,Belém Novo,casa,venda,5121.2,3351.1,8315.4,118,5.65,dezembro/2026
+Porto Alegre,Belém Novo,casa,aluguel,24.1,20.6,31.1,6,5.65,dezembro/2026
+Porto Alegre,Belém Velho,casa,venda,2960.2,1786.6,4822.9,58,,dezembro/2026
+Porto Alegre,Boa Vista,casa,venda,5384.6,4517.9,6994.7,75,7.42,dezembro/2026
+Porto Alegre,Boa Vista,casa,aluguel,33.3,24.0,48.6,25,7.42,dezembro/2026
+Porto Alegre,Boa Vista do Sul,casa,venda,2672.7,2035.4,3536.4,14,,dezembro/2026
+Porto Alegre,Bom Fim,casa,venda,6000.0,4083.3,7400.0,17,,dezembro/2026
+Porto Alegre,Bom Jesus,casa,venda,2607.5,2049.0,3423.1,50,8.24,dezembro/2026
+Porto Alegre,Bom Jesus,casa,aluguel,17.9,15.1,21.5,10,8.24,dezembro/2026
+Porto Alegre,Camaquã,casa,venda,3575.9,2856.1,4159.4,111,8.99,dezembro/2026
+Porto Alegre,Camaquã,casa,aluguel,26.8,22.8,33.3,33,8.99,dezembro/2026
+Porto Alegre,Campo Novo,casa,venda,3637.8,2250.0,4888.7,94,9.3,dezembro/2026
+Porto Alegre,Campo Novo,casa,aluguel,28.2,22.2,31.1,12,9.3,dezembro/2026
+Porto Alegre,Cascata,casa,venda,2766.7,1734.0,3900.7,87,10.32,dezembro/2026
+Porto Alegre,Cascata,casa,aluguel,23.8,19.1,25.5,5,10.32,dezembro/2026
+Porto Alegre,Cavalhada,casa,venda,3588.5,2767.4,4447.0,203,6.99,dezembro/2026
+Porto Alegre,Cavalhada,casa,aluguel,20.9,18.2,30.6,19,6.99,dezembro/2026
+Porto Alegre,Central Parque,casa,venda,7171.9,6000.1,11850.2,6,,dezembro/2026
+Porto Alegre,Centro Histórico,casa,venda,4447.9,3557.0,6480.0,69,13.49,dezembro/2026
+Porto Alegre,Centro Histórico,casa,aluguel,50.0,28.9,57.8,17,13.49,dezembro/2026
+Porto Alegre,Chácara das Pedras,casa,venda,5813.4,4453.5,6824.0,174,7.51,dezembro/2026
+Porto Alegre,Chácara das Pedras,casa,aluguel,36.4,24.2,49.4,31,7.51,dezembro/2026
+Porto Alegre,Chapéu do Sol,casa,venda,6268.6,3938.0,7804.3,40,5.57,dezembro/2026
+Porto Alegre,Chapéu do Sol,casa,aluguel,29.1,25.4,45.2,6,5.57,dezembro/2026
+Porto Alegre,Cidade Baixa,casa,venda,4869.4,3986.1,6691.5,80,7.27,dezembro/2026
+Porto Alegre,Cidade Baixa,casa,aluguel,29.5,23.2,44.7,14,7.27,dezembro/2026
+Porto Alegre,Coronel Aparício Borges,casa,venda,3107.2,2152.7,4068.2,78,8.46,dezembro/2026
+Porto Alegre,Coronel Aparício Borges,casa,aluguel,21.9,17.5,24.1,6,8.46,dezembro/2026
+Porto Alegre,Costa e Silva,casa,venda,2599.7,2048.3,3904.2,72,,dezembro/2026
+Porto Alegre,Cristal,casa,venda,3809.5,2951.5,4902.2,103,8.22,dezembro/2026
+Porto Alegre,Cristal,casa,aluguel,26.1,19.6,34.5,23,8.22,dezembro/2026
+Porto Alegre,Cristo Redentor,casa,venda,3759.9,2615.8,4441.1,60,8.43,dezembro/2026
+Porto Alegre,Cristo Redentor,casa,aluguel,26.4,19.1,31.7,12,8.43,dezembro/2026
+Porto Alegre,Ecoville,casa,venda,6136.4,5261.1,7590.4,89,7.41,dezembro/2026
+Porto Alegre,Ecoville,casa,aluguel,37.9,33.7,45.2,7,7.41,dezembro/2026
+Porto Alegre,Espírito Santo,casa,venda,3530.3,2811.4,4405.9,225,8.53,dezembro/2026
+Porto Alegre,Espírito Santo,casa,aluguel,25.1,17.3,31.0,51,8.53,dezembro/2026
+Porto Alegre,Extrema,casa,venda,1287.9,1200.0,2285.7,5,,dezembro/2026
+Porto Alegre,Farrapos,casa,venda,2607.1,1919.9,3437.5,60,8.65,dezembro/2026
+Porto Alegre,Farrapos,casa,aluguel,18.8,16.2,30.6,7,8.65,dezembro/2026
+Porto Alegre,Farroupilha,casa,venda,4726.7,3725.4,6138.0,18,,dezembro/2026
+Porto Alegre,Floresta,casa,venda,3368.8,2589.6,5444.4,82,7.09,dezembro/2026
+Porto Alegre,Floresta,casa,aluguel,19.9,17.9,25.9,24,7.09,dezembro/2026
+Porto Alegre,Glória,casa,venda,3211.9,2480.8,4427.8,123,8.63,dezembro/2026
+Porto Alegre,Glória,casa,aluguel,23.1,18.8,29.1,13,8.63,dezembro/2026
+Porto Alegre,Guarujá,casa,venda,3323.2,2727.3,4178.9,222,7.4,dezembro/2026
+Porto Alegre,Guarujá,casa,aluguel,20.5,15.2,26.9,43,7.4,dezembro/2026
+Porto Alegre,Higienópolis,casa,venda,4899.5,3448.3,5914.3,49,9.01,dezembro/2026
+Porto Alegre,Higienópolis,casa,aluguel,36.8,34.3,45.8,20,9.01,dezembro/2026
+Porto Alegre,Hípica,casa,venda,4166.7,3057.7,5287.1,515,9.48,dezembro/2026
+Porto Alegre,Hípica,casa,aluguel,32.9,26.3,40.4,58,9.48,dezembro/2026
+Porto Alegre,Humaitá,casa,venda,3690.0,2510.2,4590.2,70,8.42,dezembro/2026
+Porto Alegre,Humaitá,casa,aluguel,25.9,23.0,33.5,8,8.42,dezembro/2026
+Porto Alegre,Independência,casa,venda,5600.0,3444.4,6397.7,21,5.85,dezembro/2026
+Porto Alegre,Independência,casa,aluguel,27.3,26.1,32.5,10,5.85,dezembro/2026
+Porto Alegre,Ipanema,casa,venda,3645.5,2967.4,4600.0,323,9.38,dezembro/2026
+Porto Alegre,Ipanema,casa,aluguel,28.5,20.9,36.3,87,9.38,dezembro/2026
+Porto Alegre,Jardim Botânico,casa,venda,4161.4,3301.7,4811.7,68,10.12,dezembro/2026
+Porto Alegre,Jardim Botânico,casa,aluguel,35.1,29.7,44.4,6,10.12,dezembro/2026
+Porto Alegre,Jardim Carvalho,casa,venda,2937.6,1953.0,5462.9,96,15.89,dezembro/2026
+Porto Alegre,Jardim Carvalho,casa,aluguel,38.9,23.2,45.5,22,15.89,dezembro/2026
+Porto Alegre,Jardim do Salso,casa,venda,4126.4,3189.5,5167.0,44,7.1,dezembro/2026
+Porto Alegre,Jardim do Salso,casa,aluguel,24.4,22.1,29.7,11,7.1,dezembro/2026
+Porto Alegre,Jardim Europa,casa,venda,4491.6,3205.2,5902.8,21,,dezembro/2026
+Porto Alegre,Jardim Floresta,casa,venda,3289.0,2582.2,4225.6,80,8.83,dezembro/2026
+Porto Alegre,Jardim Floresta,casa,aluguel,24.2,22.0,29.9,7,8.83,dezembro/2026
+Porto Alegre,Jardim Isabel,casa,venda,4196.2,3313.9,5013.9,113,6.18,dezembro/2026
+Porto Alegre,Jardim Isabel,casa,aluguel,21.6,17.3,22.4,5,6.18,dezembro/2026
+Porto Alegre,Jardim Itu,casa,venda,4143.6,3290.0,5107.3,196,8.28,dezembro/2026
+Porto Alegre,Jardim Itu,casa,aluguel,28.6,21.1,40.0,19,8.28,dezembro/2026
+Porto Alegre,Jardim Itu Sabará,casa,venda,4096.2,3098.1,5029.1,135,8.32,dezembro/2026
+Porto Alegre,Jardim Itu Sabará,casa,aluguel,28.4,21.6,37.2,23,8.32,dezembro/2026
+Porto Alegre,Jardim Leopoldina,casa,venda,2983.1,2110.7,4127.7,59,10.02,dezembro/2026
+Porto Alegre,Jardim Leopoldina,casa,aluguel,24.9,21.0,27.1,6,10.02,dezembro/2026
+Porto Alegre,Jardim Lindóia,casa,venda,4461.0,3659.6,5493.8,75,8.96,dezembro/2026
+Porto Alegre,Jardim Lindóia,casa,aluguel,33.3,26.0,43.3,25,8.96,dezembro/2026
+Porto Alegre,Jardim Planalto,casa,venda,4220.1,3511.7,5139.4,62,8.96,dezembro/2026
+Porto Alegre,Jardim Planalto,casa,aluguel,31.5,30.5,33.7,6,8.96,dezembro/2026
+Porto Alegre,Jardim Sabará,casa,venda,3840.0,2829.7,5048.1,143,8.81,dezembro/2026
+Porto Alegre,Jardim Sabará,casa,aluguel,28.2,21.1,33.5,16,8.81,dezembro/2026
+Porto Alegre,Jardim São Pedro,casa,venda,3274.6,2685.5,4257.1,76,9.16,dezembro/2026
+Porto Alegre,Jardim São Pedro,casa,aluguel,25.0,23.6,27.2,5,9.16,dezembro/2026
+Porto Alegre,Lageado,casa,venda,2502.6,1787.5,3363.7,36,,dezembro/2026
+Porto Alegre,Lagos de Nova Ipanema,casa,venda,4781.9,4271.4,5575.5,17,,dezembro/2026
+Porto Alegre,Lami,casa,venda,1852.1,1685.2,2653.6,24,,dezembro/2026
+Porto Alegre,Lomba Pínheiro,casa,venda,3419.0,2193.1,5366.1,130,10.74,dezembro/2026
+Porto Alegre,Lomba Pínheiro,casa,aluguel,30.6,19.0,37.0,7,10.74,dezembro/2026
+Porto Alegre,Mário Quintana,casa,venda,4142.2,2720.6,5243.4,142,,dezembro/2026
+Porto Alegre,Medianeira,casa,venda,3100.6,2465.2,4205.6,148,8.32,dezembro/2026
+Porto Alegre,Medianeira,casa,aluguel,21.5,18.4,28.5,20,8.32,dezembro/2026
+Porto Alegre,Menino Deus,casa,venda,4597.5,3400.0,6077.1,120,7.52,dezembro/2026
+Porto Alegre,Menino Deus,casa,aluguel,28.8,22.2,44.2,48,7.52,dezembro/2026
+Porto Alegre,Moinhos de Vento,casa,venda,5979.8,4795.7,9850.6,24,7.79,dezembro/2026
+Porto Alegre,Moinhos de Vento,casa,aluguel,38.8,30.2,63.3,18,7.79,dezembro/2026
+Porto Alegre,Mont Serrat,casa,venda,7606.6,5800.0,9239.7,26,5.08,dezembro/2026
+Porto Alegre,Mont Serrat,casa,aluguel,32.2,28.0,37.6,9,5.08,dezembro/2026
+Porto Alegre,Morro Santana,casa,venda,3392.9,2615.4,4638.5,101,9.2,dezembro/2026
+Porto Alegre,Morro Santana,casa,aluguel,26.0,21.2,33.9,15,9.2,dezembro/2026
+Porto Alegre,Navegantes,casa,venda,2835.3,2115.4,4086.5,37,9.44,dezembro/2026
+Porto Alegre,Navegantes,casa,aluguel,22.3,16.2,34.7,9,9.44,dezembro/2026
+Porto Alegre,Nonoai,casa,venda,3166.7,2393.2,4336.6,179,9.02,dezembro/2026
+Porto Alegre,Nonoai,casa,aluguel,23.8,16.5,28.4,43,9.02,dezembro/2026
+Porto Alegre,Parque dos Maias,casa,venda,2718.8,2344.5,3014.7,19,,dezembro/2026
+Porto Alegre,Parque Santa Fé,casa,venda,3166.7,2585.6,3943.7,145,5.87,dezembro/2026
+Porto Alegre,Parque Santa Fé,casa,aluguel,15.5,13.5,21.0,8,5.87,dezembro/2026
+Porto Alegre,Partenon,casa,venda,3320.0,2677.9,4482.8,193,7.27,dezembro/2026
+Porto Alegre,Partenon,casa,aluguel,20.1,17.5,22.9,33,7.27,dezembro/2026
+Porto Alegre,Passo da Areia,casa,venda,4353.8,3105.9,5689.6,86,10.36,dezembro/2026
+Porto Alegre,Passo da Areia,casa,aluguel,37.6,26.9,45.8,17,10.36,dezembro/2026
+Porto Alegre,Passo das Pedras,casa,venda,3173.5,2280.0,4831.1,109,9.79,dezembro/2026
+Porto Alegre,Passo das Pedras,casa,aluguel,25.9,20.7,29.2,16,9.79,dezembro/2026
+Porto Alegre,Pedra Redonda,casa,venda,5580.4,4426.6,8633.3,85,9.96,dezembro/2026
+Porto Alegre,Pedra Redonda,casa,aluguel,46.3,41.7,54.5,11,9.96,dezembro/2026
+Porto Alegre,Petrópolis,casa,venda,4519.2,3528.5,5659.9,175,6.93,dezembro/2026
+Porto Alegre,Petrópolis,casa,aluguel,26.1,21.2,32.2,32,6.93,dezembro/2026
+Porto Alegre,Poa,casa,venda,3750.0,2681.8,4500.0,5,,dezembro/2026
+Porto Alegre,Ponta Grossa,casa,venda,3028.6,1971.1,4128.8,99,8.72,dezembro/2026
+Porto Alegre,Ponta Grossa,casa,aluguel,22.0,16.7,26.6,17,8.72,dezembro/2026
+Porto Alegre,Praia de Belas,casa,venda,7303.4,6799.8,7834.9,7,,dezembro/2026
+Porto Alegre,Protásio Alves,casa,venda,3670.4,2649.0,4584.6,70,,dezembro/2026
+Porto Alegre,Restinga,casa,venda,2642.5,1846.6,4387.1,143,12.72,dezembro/2026
+Porto Alegre,Restinga,casa,aluguel,28.0,26.0,39.0,5,12.72,dezembro/2026
+Porto Alegre,Rio Branco,casa,venda,5775.2,4584.9,7156.8,67,6.92,dezembro/2026
+Porto Alegre,Rio Branco,casa,aluguel,33.3,27.7,45.1,19,6.92,dezembro/2026
+Porto Alegre,Rubem Berta,casa,venda,2589.0,1836.5,3462.5,122,9.22,dezembro/2026
+Porto Alegre,Rubem Berta,casa,aluguel,19.9,17.0,30.5,10,9.22,dezembro/2026
+Porto Alegre,Santa Cecília,casa,venda,3821.5,3419.4,5543.3,18,14.0,dezembro/2026
+Porto Alegre,Santa Cecília,casa,aluguel,44.6,35.1,58.7,8,14.0,dezembro/2026
+Porto Alegre,Santa Fé,casa,venda,3314.3,2631.8,3685.5,6,,dezembro/2026
+Porto Alegre,Santa Maria Goretti,casa,venda,2890.1,2324.8,3760.0,66,10.88,dezembro/2026
+Porto Alegre,Santa Maria Goretti,casa,aluguel,26.2,21.5,30.9,10,10.88,dezembro/2026
+Porto Alegre,Santa Rosa de Lima,casa,venda,2471.0,1707.7,2973.0,82,,dezembro/2026
+Porto Alegre,Santa Tereza,casa,venda,3319.3,2400.0,4419.8,149,8.13,dezembro/2026
+Porto Alegre,Santa Tereza,casa,aluguel,22.5,18.0,29.9,40,8.13,dezembro/2026
+Porto Alegre,Santana,casa,venda,4331.7,3200.0,5920.6,110,9.25,dezembro/2026
+Porto Alegre,Santana,casa,aluguel,33.4,27.7,37.6,20,9.25,dezembro/2026
+Porto Alegre,Santo Antônio,casa,venda,3083.3,2363.6,4411.8,77,7.55,dezembro/2026
+Porto Alegre,Santo Antônio,casa,aluguel,19.4,14.8,21.4,7,7.55,dezembro/2026
+Porto Alegre,Sao Caetano,casa,venda,1739.1,1730.8,2500.0,5,,dezembro/2026
+Porto Alegre,São Geraldo,casa,venda,3538.5,2500.0,5344.4,64,6.88,dezembro/2026
+Porto Alegre,São Geraldo,casa,aluguel,20.3,15.9,26.6,16,6.88,dezembro/2026
+Porto Alegre,São João,casa,venda,4801.4,3535.5,6305.0,47,9.02,dezembro/2026
+Porto Alegre,São João,casa,aluguel,36.1,26.5,47.9,20,9.02,dezembro/2026
+Porto Alegre,São Sebastião,casa,venda,4158.9,3269.2,5425.5,89,10.39,dezembro/2026
+Porto Alegre,São Sebastião,casa,aluguel,36.0,30.7,43.8,7,10.39,dezembro/2026
+Porto Alegre,Sarandi,casa,venda,3802.8,2748.6,5752.9,355,6.69,dezembro/2026
+Porto Alegre,Sarandi,casa,aluguel,21.2,16.5,32.6,77,6.69,dezembro/2026
+Porto Alegre,Serraria,casa,venda,3150.0,2493.8,4262.7,85,8.46,dezembro/2026
+Porto Alegre,Serraria,casa,aluguel,22.2,20.2,24.7,10,8.46,dezembro/2026
+Porto Alegre,Sétimo Céu,casa,venda,4303.8,3715.4,5877.5,60,6.89,dezembro/2026
+Porto Alegre,Sétimo Céu,casa,aluguel,24.7,18.5,28.7,5,6.89,dezembro/2026
+Porto Alegre,Teresópolis,casa,venda,4044.1,2809.1,5244.9,167,7.12,dezembro/2026
+Porto Alegre,Teresópolis,casa,aluguel,24.0,18.9,32.6,42,7.12,dezembro/2026
+Porto Alegre,Terraville,casa,venda,8389.3,6666.7,9876.5,65,6.39,dezembro/2026
+Porto Alegre,Terraville,casa,aluguel,44.7,33.7,54.4,12,6.39,dezembro/2026
+Porto Alegre,Três Figueiras,casa,venda,6315.1,5108.7,9108.7,82,7.66,dezembro/2026
+Porto Alegre,Três Figueiras,casa,aluguel,40.3,29.7,60.0,29,7.66,dezembro/2026
+Porto Alegre,Tristeza,casa,venda,4562.7,3639.3,5755.8,224,8.23,dezembro/2026
+Porto Alegre,Tristeza,casa,aluguel,31.3,25.9,36.3,35,8.23,dezembro/2026
+Porto Alegre,Verdes Campos,casa,venda,5200.0,4707.0,5850.0,6,,dezembro/2026
+Porto Alegre,Vila Assunção,casa,venda,5250.0,3921.8,7174.5,155,7.61,dezembro/2026
+Porto Alegre,Vila Assunção,casa,aluguel,33.3,25.0,42.6,35,7.61,dezembro/2026
+Porto Alegre,Vila Conceição,casa,venda,4275.9,3644.7,6295.6,118,8.59,dezembro/2026
+Porto Alegre,Vila Conceição,casa,aluguel,30.6,26.3,46.4,12,8.59,dezembro/2026
+Porto Alegre,Vila Ipiranga,casa,venda,3922.3,3048.2,5229.9,118,9.48,dezembro/2026
+Porto Alegre,Vila Ipiranga,casa,aluguel,31.0,19.9,41.4,16,9.48,dezembro/2026
+Porto Alegre,Vila Jardim,casa,venda,3614.6,2853.9,5374.3,135,9.49,dezembro/2026
+Porto Alegre,Vila Jardim,casa,aluguel,28.6,18.6,40.8,24,9.49,dezembro/2026
+Porto Alegre,Vila João Pessoa,casa,venda,2927.2,2417.5,4282.7,59,,dezembro/2026
+Porto Alegre,Vila Nova,casa,venda,3551.4,2476.7,5309.9,228,9.33,dezembro/2026
+Porto Alegre,Vila Nova,casa,aluguel,27.6,19.1,34.4,50,9.33,dezembro/2026
+Porto Alegre,Vila Operária,casa,venda,3035.7,2280.0,3955.6,33,,dezembro/2026
+Porto Alegre,Vila São José,casa,venda,2750.0,2227.3,3524.6,53,,dezembro/2026
+Porto Alegre,Aberta dos Morros,apartamento,venda,3507.4,3038.4,4322.2,44,8.45,dezembro/2026
+Porto Alegre,Aberta dos Morros,apartamento,aluguel,24.7,21.3,36.8,10,8.45,dezembro/2026
+Porto Alegre,Agronomia,apartamento,venda,3877.6,3285.7,5030.0,61,7.37,dezembro/2026
+Porto Alegre,Agronomia,apartamento,aluguel,23.8,22.5,31.0,5,7.37,dezembro/2026
+Porto Alegre,Anchieta,apartamento,venda,2367.1,2251.1,8253.7,7,,dezembro/2026
+Porto Alegre,Auxiliadora,apartamento,venda,8874.6,5614.5,13961.6,551,7.79,dezembro/2026
+Porto Alegre,Auxiliadora,apartamento,aluguel,57.6,38.7,81.9,182,7.79,dezembro/2026
+Porto Alegre,Azenha,apartamento,venda,4963.7,3862.3,6929.3,274,9.19,dezembro/2026
+Porto Alegre,Azenha,apartamento,aluguel,38.0,29.2,51.6,61,9.19,dezembro/2026
+Porto Alegre,Bela Vista,apartamento,venda,10108.7,7067.0,14759.8,534,6.91,dezembro/2026
+Porto Alegre,Bela Vista,apartamento,aluguel,58.2,42.6,79.5,166,6.91,dezembro/2026
+Porto Alegre,Belém Novo,apartamento,venda,8606.5,6112.4,16698.5,14,,dezembro/2026
+Porto Alegre,Boa Vista,apartamento,venda,9475.6,6316.7,13052.2,337,7.09,dezembro/2026
+Porto Alegre,Boa Vista,apartamento,aluguel,56.0,39.8,90.0,132,7.09,dezembro/2026
+Porto Alegre,Bom Fim,apartamento,venda,6425.0,4914.5,9130.0,368,7.92,dezembro/2026
+Porto Alegre,Bom Fim,apartamento,aluguel,42.4,31.8,57.7,128,7.92,dezembro/2026
+Porto Alegre,Bom Jesus,apartamento,venda,4727.9,3583.4,6221.3,167,10.53,dezembro/2026
+Porto Alegre,Bom Jesus,apartamento,aluguel,41.5,31.6,48.3,52,10.53,dezembro/2026
+Porto Alegre,Camaquã,apartamento,venda,4336.7,3502.8,5737.8,190,9.21,dezembro/2026
+Porto Alegre,Camaquã,apartamento,aluguel,33.3,25.6,44.5,55,9.21,dezembro/2026
+Porto Alegre,Campo Novo,apartamento,venda,3566.4,3058.8,4619.2,44,8.41,dezembro/2026
+Porto Alegre,Campo Novo,apartamento,aluguel,25.0,22.6,28.6,14,8.41,dezembro/2026
+Porto Alegre,Cascata,apartamento,venda,4295.2,3655.3,5420.3,16,,dezembro/2026
+Porto Alegre,Cavalhada,apartamento,venda,4205.9,3509.1,5427.8,226,7.82,dezembro/2026
+Porto Alegre,Cavalhada,apartamento,aluguel,27.4,22.1,35.8,66,7.82,dezembro/2026
+Porto Alegre,Central Parque,apartamento,venda,11071.4,9023.0,13039.3,87,5.91,dezembro/2026
+Porto Alegre,Central Parque,apartamento,aluguel,54.5,40.5,70.8,23,5.91,dezembro/2026
+Porto Alegre,Centro Histórico,apartamento,venda,4805.0,3662.8,6445.0,702,8.47,dezembro/2026
+Porto Alegre,Centro Histórico,apartamento,aluguel,33.9,25.1,48.2,250,8.47,dezembro/2026
+Porto Alegre,Chácara das Pedras,apartamento,venda,6960.0,5079.4,9458.7,175,8.81,dezembro/2026
+Porto Alegre,Chácara das Pedras,apartamento,aluguel,51.1,39.1,67.4,56,8.81,dezembro/2026
+Porto Alegre,Chapéu do Sol,apartamento,venda,2487.8,2058.8,3350.7,48,8.25,dezembro/2026
+Porto Alegre,Chapéu do Sol,apartamento,aluguel,17.1,12.5,19.7,16,8.25,dezembro/2026
+Porto Alegre,Cidade Baixa,apartamento,venda,5971.0,4366.2,9382.4,437,8.68,dezembro/2026
+Porto Alegre,Cidade Baixa,apartamento,aluguel,43.2,31.8,63.9,187,8.68,dezembro/2026
+Porto Alegre,Coronel Aparício Borges,apartamento,venda,4244.6,3671.9,5994.5,32,,dezembro/2026
+Porto Alegre,Costa e Silva,apartamento,venda,3816.2,3317.7,5068.2,74,9.43,dezembro/2026
+Porto Alegre,Costa e Silva,apartamento,aluguel,30.0,27.2,38.2,14,9.43,dezembro/2026
+Porto Alegre,Cristal,apartamento,venda,4708.3,3620.0,7160.5,350,8.33,dezembro/2026
+Porto Alegre,Cristal,apartamento,aluguel,32.7,25.8,46.8,109,8.33,dezembro/2026
+Porto Alegre,Cristo Redentor,apartamento,venda,5603.4,4136.6,8000.0,325,8.29,dezembro/2026
+Porto Alegre,Cristo Redentor,apartamento,aluguel,38.7,30.0,54.5,93,8.29,dezembro/2026
+Porto Alegre,Ecoville,apartamento,venda,4711.9,3784.5,6411.7,19,,dezembro/2026
+Porto Alegre,Espírito Santo,apartamento,venda,3418.8,2626.6,3546.4,10,,dezembro/2026
+Porto Alegre,Farrapos,apartamento,venda,5272.7,3934.4,6541.8,77,8.08,dezembro/2026
+Porto Alegre,Farrapos,apartamento,aluguel,35.5,27.0,40.8,27,8.08,dezembro/2026
+Porto Alegre,Farroupilha,apartamento,venda,5769.2,4269.4,8978.5,251,9.36,dezembro/2026
+Porto Alegre,Farroupilha,apartamento,aluguel,45.0,28.6,74.4,57,9.36,dezembro/2026
+Porto Alegre,Floresta,apartamento,venda,4690.7,3558.6,7050.4,352,9.39,dezembro/2026
+Porto Alegre,Floresta,apartamento,aluguel,36.7,24.8,49.0,108,9.39,dezembro/2026
+Porto Alegre,Glória,apartamento,venda,4636.2,3569.0,6154.8,184,8.9,dezembro/2026
+Porto Alegre,Glória,apartamento,aluguel,34.4,27.1,43.2,44,8.9,dezembro/2026
+Porto Alegre,Golden Lake,apartamento,venda,20931.5,19300.0,21711.4,5,,dezembro/2026
+Porto Alegre,Guarujá,apartamento,venda,3581.1,3046.0,4375.6,37,9.32,dezembro/2026
+Porto Alegre,Guarujá,apartamento,aluguel,27.8,26.2,28.8,9,9.32,dezembro/2026
+Porto Alegre,Higienópolis,apartamento,venda,7172.6,5222.2,10444.9,361,7.39,dezembro/2026
+Porto Alegre,Higienópolis,apartamento,aluguel,44.2,31.3,53.3,84,7.39,dezembro/2026
+Porto Alegre,Hípica,apartamento,venda,4146.3,2926.8,5258.0,61,7.5,dezembro/2026
+Porto Alegre,Hípica,apartamento,aluguel,25.9,20.5,30.4,8,7.5,dezembro/2026
+Porto Alegre,Humaitá,apartamento,venda,3805.9,3102.4,4880.8,162,10.12,dezembro/2026
+Porto Alegre,Humaitá,apartamento,aluguel,32.1,25.2,43.3,95,10.12,dezembro/2026
+Porto Alegre,Independência,apartamento,venda,6167.7,4558.1,8558.0,328,8.56,dezembro/2026
+Porto Alegre,Independência,apartamento,aluguel,44.0,31.0,61.5,121,8.56,dezembro/2026
+Porto Alegre,Ipanema,apartamento,venda,4850.8,3695.8,5768.8,108,7.25,dezembro/2026
+Porto Alegre,Ipanema,apartamento,aluguel,29.3,24.6,36.4,34,7.25,dezembro/2026
+Porto Alegre,Jardim Botânico,apartamento,venda,6901.4,5068.5,9383.0,359,8.0,dezembro/2026
+Porto Alegre,Jardim Botânico,apartamento,aluguel,46.0,32.0,68.7,131,8.0,dezembro/2026
+Porto Alegre,Jardim Carvalho,apartamento,venda,5115.7,3838.9,6383.7,168,9.17,dezembro/2026
+Porto Alegre,Jardim Carvalho,apartamento,aluguel,39.1,31.6,45.6,73,9.17,dezembro/2026
+Porto Alegre,Jardim do Salso,apartamento,venda,6006.5,4090.9,9433.3,225,10.49,dezembro/2026
+Porto Alegre,Jardim do Salso,apartamento,aluguel,52.5,39.2,68.2,85,10.49,dezembro/2026
+Porto Alegre,Jardim Dona Leopoldina,apartamento,venda,3763.6,3417.6,4382.1,14,,dezembro/2026
+Porto Alegre,Jardim Europa,apartamento,venda,12955.5,9326.7,16232.0,163,7.29,dezembro/2026
+Porto Alegre,Jardim Europa,apartamento,aluguel,78.7,60.0,93.9,70,7.29,dezembro/2026
+Porto Alegre,Jardim Floresta,apartamento,venda,4707.3,3639.4,5854.8,80,9.69,dezembro/2026
+Porto Alegre,Jardim Floresta,apartamento,aluguel,38.0,37.0,46.2,9,9.69,dezembro/2026
+Porto Alegre,Jardim Isabel,apartamento,venda,3809.2,3713.7,5327.0,5,,dezembro/2026
+Porto Alegre,Jardim Itu,apartamento,venda,4804.1,3923.6,6236.5,189,8.64,dezembro/2026
+Porto Alegre,Jardim Itu,apartamento,aluguel,34.6,27.4,41.3,30,8.64,dezembro/2026
+Porto Alegre,Jardim Itu Sabará,apartamento,venda,4838.7,3846.7,6114.4,167,8.36,dezembro/2026
+Porto Alegre,Jardim Itu Sabará,apartamento,aluguel,33.7,25.8,38.9,43,8.36,dezembro/2026
+Porto Alegre,Jardim Leopoldina,apartamento,venda,3437.5,2911.4,4166.7,161,9.32,dezembro/2026
+Porto Alegre,Jardim Leopoldina,apartamento,aluguel,26.7,21.3,32.1,36,9.32,dezembro/2026
+Porto Alegre,Jardim Lindóia,apartamento,venda,5929.1,4725.6,8366.0,291,7.27,dezembro/2026
+Porto Alegre,Jardim Lindóia,apartamento,aluguel,35.9,28.8,46.2,54,7.27,dezembro/2026
+Porto Alegre,Jardim Planalto,apartamento,venda,5052.6,3903.3,6323.1,116,7.08,dezembro/2026
+Porto Alegre,Jardim Planalto,apartamento,aluguel,29.8,23.4,35.8,10,7.08,dezembro/2026
+Porto Alegre,Jardim Sabará,apartamento,venda,5092.8,3789.5,6543.9,122,9.21,dezembro/2026
+Porto Alegre,Jardim Sabará,apartamento,aluguel,39.1,31.8,51.8,41,9.21,dezembro/2026
+Porto Alegre,Jardim São Pedro,apartamento,venda,4705.9,3870.7,6528.6,107,8.47,dezembro/2026
+Porto Alegre,Jardim São Pedro,apartamento,aluguel,33.2,27.9,37.2,21,8.47,dezembro/2026
+Porto Alegre,Leopoldina,apartamento,venda,3289.5,3252.7,3859.5,6,,dezembro/2026
+Porto Alegre,Lomba Pínheiro,apartamento,venda,3428.6,2836.7,4318.2,73,,dezembro/2026
+Porto Alegre,Mário Quintana,apartamento,venda,3139.5,2500.0,4158.1,73,9.17,dezembro/2026
+Porto Alegre,Mário Quintana,apartamento,aluguel,24.0,19.7,27.5,10,9.17,dezembro/2026
+Porto Alegre,Medianeira,apartamento,venda,3652.9,3077.2,4584.4,174,9.33,dezembro/2026
+Porto Alegre,Medianeira,apartamento,aluguel,28.4,22.1,32.7,40,9.33,dezembro/2026
+Porto Alegre,Menino Deus,apartamento,venda,6948.2,4878.0,10664.3,752,7.22,dezembro/2026
+Porto Alegre,Menino Deus,apartamento,aluguel,41.8,31.2,55.2,162,7.22,dezembro/2026
+Porto Alegre,Moinhos de Vento,apartamento,venda,9933.8,6534.1,15850.8,459,6.79,dezembro/2026
+Porto Alegre,Moinhos de Vento,apartamento,aluguel,56.2,38.8,79.8,171,6.79,dezembro/2026
+Porto Alegre,Mont Serrat,apartamento,venda,8400.0,6229.2,12519.3,377,7.14,dezembro/2026
+Porto Alegre,Mont Serrat,apartamento,aluguel,50.0,38.7,72.4,145,7.14,dezembro/2026
+Porto Alegre,Morro Santana,apartamento,venda,4292.9,3473.9,5334.3,158,7.88,dezembro/2026
+Porto Alegre,Morro Santana,apartamento,aluguel,28.2,22.4,38.1,56,7.88,dezembro/2026
+Porto Alegre,Navegantes,apartamento,venda,3503.2,2863.5,4661.9,110,7.88,dezembro/2026
+Porto Alegre,Navegantes,apartamento,aluguel,23.0,17.2,45.2,25,7.88,dezembro/2026
+Porto Alegre,Nonoai,apartamento,venda,3902.2,3079.4,4802.6,158,8.76,dezembro/2026
+Porto Alegre,Nonoai,apartamento,aluguel,28.5,25.0,36.9,64,8.76,dezembro/2026
+Porto Alegre,Parque dos Maias,apartamento,venda,2666.3,2320.8,3040.3,56,,dezembro/2026
+Porto Alegre,Parque Santa Fé,apartamento,venda,3951.6,3069.4,4728.8,103,8.32,dezembro/2026
+Porto Alegre,Parque Santa Fé,apartamento,aluguel,27.4,23.6,30.5,16,8.32,dezembro/2026
+Porto Alegre,Partenon,apartamento,venda,4641.0,3715.9,6162.6,302,11.56,dezembro/2026
+Porto Alegre,Partenon,apartamento,aluguel,44.7,29.8,58.6,124,11.56,dezembro/2026
+Porto Alegre,Passo da Areia,apartamento,venda,6874.9,4758.5,9989.4,511,8.52,dezembro/2026
+Porto Alegre,Passo da Areia,apartamento,aluguel,48.8,35.9,66.5,182,8.52,dezembro/2026
+Porto Alegre,Passo das Pedras,apartamento,venda,4012.7,3046.7,4892.8,82,8.13,dezembro/2026
+Porto Alegre,Passo das Pedras,apartamento,aluguel,27.2,24.3,31.6,32,8.13,dezembro/2026
+Porto Alegre,Pedra Redonda,apartamento,venda,4993.5,3164.7,8942.7,38,,dezembro/2026
+Porto Alegre,Petrópolis,apartamento,venda,8510.6,5260.2,13204.0,1135,6.54,dezembro/2026
+Porto Alegre,Petrópolis,apartamento,aluguel,46.4,33.3,67.4,394,6.54,dezembro/2026
+Porto Alegre,Pitinga,apartamento,venda,3809.3,2284.3,4000.0,5,,dezembro/2026
+Porto Alegre,Ponta Grossa,apartamento,venda,4166.7,3969.5,4479.2,8,,dezembro/2026
+Porto Alegre,Praia de Belas,apartamento,venda,6934.8,4533.5,12838.4,231,8.38,dezembro/2026
+Porto Alegre,Praia de Belas,apartamento,aluguel,48.4,32.9,72.3,48,8.38,dezembro/2026
+Porto Alegre,Protásio Alves,apartamento,venda,4095.9,3333.3,5222.2,129,7.91,dezembro/2026
+Porto Alegre,Protásio Alves,apartamento,aluguel,27.0,22.6,35.0,21,7.91,dezembro/2026
+Porto Alegre,Restinga,apartamento,venda,3073.9,2403.8,3913.0,109,8.63,dezembro/2026
+Porto Alegre,Restinga,apartamento,aluguel,22.1,18.9,29.4,29,8.63,dezembro/2026
+Porto Alegre,Rio Branco,apartamento,venda,8379.2,5084.8,13695.7,650,6.77,dezembro/2026
+Porto Alegre,Rio Branco,apartamento,aluguel,47.3,31.8,66.4,189,6.77,dezembro/2026
+Porto Alegre,Rubem Berta,apartamento,venda,3010.2,2364.7,4000.0,150,9.49,dezembro/2026
+Porto Alegre,Rubem Berta,apartamento,aluguel,23.8,19.3,29.9,57,9.49,dezembro/2026
+Porto Alegre,Santa Cecília,apartamento,venda,5445.5,4217.0,9595.2,223,7.56,dezembro/2026
+Porto Alegre,Santa Cecília,apartamento,aluguel,34.3,25.2,43.5,59,7.56,dezembro/2026
+Porto Alegre,Santa Fé,apartamento,venda,5042.2,4883.4,5535.5,8,,dezembro/2026
+Porto Alegre,Santa Maria Goretti,apartamento,venda,4329.9,3389.3,6190.5,114,8.26,dezembro/2026
+Porto Alegre,Santa Maria Goretti,apartamento,aluguel,29.8,18.4,45.7,13,8.26,dezembro/2026
+Porto Alegre,Santa Rosa de Lima,apartamento,venda,2807.0,2206.1,3886.7,59,10.47,dezembro/2026
+Porto Alegre,Santa Rosa de Lima,apartamento,aluguel,24.5,21.9,27.9,18,10.47,dezembro/2026
+Porto Alegre,Santa Tereza,apartamento,venda,4359.0,3389.8,5760.9,193,7.16,dezembro/2026
+Porto Alegre,Santa Tereza,apartamento,aluguel,26.0,20.0,33.3,57,7.16,dezembro/2026
+Porto Alegre,Santana,apartamento,venda,5141.4,4067.0,6967.6,423,8.73,dezembro/2026
+Porto Alegre,Santana,apartamento,aluguel,37.4,28.3,51.9,124,8.73,dezembro/2026
+Porto Alegre,Santana-Santo Antônio,apartamento,venda,7200.0,6384.6,8153.8,5,,dezembro/2026
+Porto Alegre,Santo Antônio,apartamento,venda,4467.4,3643.8,5564.9,220,9.4,dezembro/2026
+Porto Alegre,Santo Antônio,apartamento,aluguel,35.0,26.6,42.7,60,9.4,dezembro/2026
+Porto Alegre,São Geraldo,apartamento,venda,4305.6,3431.7,5709.0,203,8.75,dezembro/2026
+Porto Alegre,São Geraldo,apartamento,aluguel,31.4,21.9,47.1,77,8.75,dezembro/2026
+Porto Alegre,São João,apartamento,venda,5545.5,4111.9,8140.7,347,8.5,dezembro/2026
+Porto Alegre,São João,apartamento,aluguel,39.3,28.2,57.1,113,8.5,dezembro/2026
+Porto Alegre,São Sebastião,apartamento,venda,4956.3,3839.3,6649.1,209,9.73,dezembro/2026
+Porto Alegre,São Sebastião,apartamento,aluguel,40.2,29.5,53.3,75,9.73,dezembro/2026
+Porto Alegre,Sarandi,apartamento,venda,4408.3,3545.3,5976.9,267,8.17,dezembro/2026
+Porto Alegre,Sarandi,apartamento,aluguel,30.0,22.7,39.4,97,8.17,dezembro/2026
+Porto Alegre,Teresópolis,apartamento,venda,4546.3,3452.0,6124.0,244,9.4,dezembro/2026
+Porto Alegre,Teresópolis,apartamento,aluguel,35.6,28.3,50.2,80,9.4,dezembro/2026
+Porto Alegre,Três Figueiras,apartamento,venda,12845.4,9289.7,16107.2,242,6.4,dezembro/2026
+Porto Alegre,Três Figueiras,apartamento,aluguel,68.5,54.7,88.5,68,6.4,dezembro/2026
+Porto Alegre,Tristeza,apartamento,venda,6682.9,4500.0,8981.7,349,6.81,dezembro/2026
+Porto Alegre,Tristeza,apartamento,aluguel,37.9,29.0,48.7,63,6.81,dezembro/2026
+Porto Alegre,Vila Assunção,apartamento,venda,6363.6,3802.6,9620.1,71,8.79,dezembro/2026
+Porto Alegre,Vila Assunção,apartamento,aluguel,46.6,28.2,76.2,58,8.79,dezembro/2026
+Porto Alegre,Vila Conceição,apartamento,venda,4593.2,3325.0,7122.5,37,5.7,dezembro/2026
+Porto Alegre,Vila Conceição,apartamento,aluguel,21.8,16.8,32.4,6,5.7,dezembro/2026
+Porto Alegre,Vila Ipiranga,apartamento,venda,5330.1,4285.8,7395.4,287,9.86,dezembro/2026
+Porto Alegre,Vila Ipiranga,apartamento,aluguel,43.8,33.8,61.4,89,9.86,dezembro/2026
+Porto Alegre,Vila Jardim,apartamento,venda,5150.1,3846.2,7546.5,115,7.34,dezembro/2026
+Porto Alegre,Vila Jardim,apartamento,aluguel,31.5,22.0,45.9,34,7.34,dezembro/2026
+Porto Alegre,Vila João Pessoa,apartamento,venda,4214.5,3368.7,5190.3,68,,dezembro/2026
+Porto Alegre,Vila Nova,apartamento,venda,3582.1,2992.7,4571.4,177,7.74,dezembro/2026
+Porto Alegre,Vila Nova,apartamento,aluguel,23.1,19.7,30.5,74,7.74,dezembro/2026
+Porto Alegre,Vila Operária,apartamento,venda,4991.7,4289.4,5483.5,34,5.51,dezembro/2026
+Porto Alegre,Vila Operária,apartamento,aluguel,22.9,20.6,27.8,13,5.51,dezembro/2026
+Porto Alegre,Vila São José,apartamento,venda,3867.5,3362.3,4318.6,72,7.97,dezembro/2026
+Porto Alegre,Vila São José,apartamento,aluguel,25.7,20.4,32.5,6,7.97,dezembro/2026
+Porto Alegre,Aberta dos Morros,terreno,venda,784.3,410.6,973.8,59,,dezembro/2026
+Porto Alegre,Agronomia,terreno,venda,625.0,477.7,1053.7,19,,dezembro/2026
+Porto Alegre,Anchieta,terreno,venda,995.4,911.6,1142.1,32,,dezembro/2026
+Porto Alegre,Arquipélago,terreno,venda,439.6,223.0,664.2,12,,dezembro/2026
+Porto Alegre,Azenha,terreno,venda,2000.0,1844.6,2028.4,5,,dezembro/2026
+Porto Alegre,Belém Novo,terreno,venda,657.5,511.2,917.8,30,,dezembro/2026
+Porto Alegre,Belém Velho,terreno,venda,201.8,100.0,383.9,26,,dezembro/2026
+Porto Alegre,Boa Vista do Sul,terreno,venda,146.5,82.1,230.3,6,,dezembro/2026
+Porto Alegre,Bom Jesus,terreno,venda,789.0,601.0,1416.8,14,,dezembro/2026
+Porto Alegre,Camaquã,terreno,venda,1117.9,1025.1,1370.3,28,,dezembro/2026
+Porto Alegre,Campo Novo,terreno,venda,575.5,443.3,780.3,14,,dezembro/2026
+Porto Alegre,Cascata,terreno,venda,499.2,156.9,666.1,22,,dezembro/2026
+Porto Alegre,Cavalhada,terreno,venda,1228.6,733.3,1929.3,45,,dezembro/2026
+Porto Alegre,Centro Histórico,terreno,venda,1599.0,888.3,3061.2,8,,dezembro/2026
+Porto Alegre,Chácara das Pedras,terreno,venda,1931.9,1521.9,2192.0,18,,dezembro/2026
+Porto Alegre,Chapéu do Sol,terreno,venda,414.7,107.8,604.1,10,,dezembro/2026
+Porto Alegre,Coronel Aparício Borges,terreno,venda,1009.6,947.4,1240.6,6,,dezembro/2026
+Porto Alegre,Costa e Silva,terreno,venda,720.5,710.1,991.3,7,,dezembro/2026
+Porto Alegre,Cristal,terreno,venda,1128.3,772.4,1551.3,28,,dezembro/2026
+Porto Alegre,Cristo Redentor,terreno,venda,1440.3,1075.1,1810.1,14,,dezembro/2026
+Porto Alegre,Espírito Santo,terreno,venda,704.9,597.9,920.8,20,,dezembro/2026
+Porto Alegre,Floresta,terreno,venda,1910.4,1473.6,2240.0,12,,dezembro/2026
+Porto Alegre,Glória,terreno,venda,975.8,619.6,1317.9,19,,dezembro/2026
+Porto Alegre,Guarujá,terreno,venda,797.1,666.7,890.0,21,,dezembro/2026
+Porto Alegre,Hípica,terreno,venda,941.7,397.5,1120.6,52,,dezembro/2026
+Porto Alegre,Humaitá,terreno,venda,1030.5,698.2,1222.6,6,,dezembro/2026
+Porto Alegre,Ipanema,terreno,venda,1070.3,629.9,1813.1,40,,dezembro/2026
+Porto Alegre,Jardim Botânico,terreno,venda,2259.8,1856.9,2656.4,14,,dezembro/2026
+Porto Alegre,Jardim Floresta,terreno,venda,983.4,904.7,1248.1,10,,dezembro/2026
+Porto Alegre,Jardim Isabel,terreno,venda,904.9,818.2,1053.2,6,,dezembro/2026
+Porto Alegre,Jardim Itu,terreno,venda,1384.6,1064.3,1717.3,23,,dezembro/2026
+Porto Alegre,Jardim Leopoldina,terreno,venda,945.0,819.9,1075.0,12,,dezembro/2026
+Porto Alegre,Jardim São Pedro,terreno,venda,1588.5,1469.0,1911.9,10,,dezembro/2026
+Porto Alegre,Lageado,terreno,venda,159.0,112.8,266.7,21,,dezembro/2026
+Porto Alegre,Lami,terreno,venda,171.4,111.2,283.7,16,,dezembro/2026
+Porto Alegre,Lomba Pínheiro,terreno,venda,622.6,271.9,945.7,35,,dezembro/2026
+Porto Alegre,Mário Quintana,terreno,venda,690.6,605.6,794.9,20,,dezembro/2026
+Porto Alegre,Medianeira,terreno,venda,1396.8,1000.0,1970.9,15,,dezembro/2026
+Porto Alegre,Menino Deus,terreno,venda,2437.7,968.2,3040.5,9,,dezembro/2026
+Porto Alegre,Morro Santana,terreno,venda,993.8,825.7,1092.0,11,,dezembro/2026
+Porto Alegre,Navegantes,terreno,venda,1921.3,1392.8,2261.7,20,,dezembro/2026
+Porto Alegre,Nonoai,terreno,venda,745.7,488.6,993.7,31,,dezembro/2026
+Porto Alegre,Parque Santa Fé,terreno,venda,815.1,716.7,1053.0,21,,dezembro/2026
+Porto Alegre,Partenon,terreno,venda,1455.8,893.1,1922.5,27,,dezembro/2026
+Porto Alegre,Passo da Areia,terreno,venda,2001.5,1813.5,2399.0,25,,dezembro/2026
+Porto Alegre,Passo das Pedras,terreno,venda,876.9,525.5,1034.3,10,,dezembro/2026
+Porto Alegre,Pedra Redonda,terreno,venda,941.5,592.9,1148.0,5,,dezembro/2026
+Porto Alegre,Petrópolis,terreno,venda,1639.3,969.7,2221.2,35,,dezembro/2026
+Porto Alegre,Ponta Grossa,terreno,venda,328.9,174.2,393.8,18,,dezembro/2026
+Porto Alegre,Protásio Alves,terreno,venda,793.1,568.2,833.3,13,,dezembro/2026
+Porto Alegre,Restinga,terreno,venda,738.8,283.2,900.0,21,,dezembro/2026
+Porto Alegre,Rio Branco,terreno,venda,3110.0,2255.1,3452.8,5,,dezembro/2026
+Porto Alegre,Rubem Berta,terreno,venda,703.3,480.6,935.7,17,,dezembro/2026
+Porto Alegre,Santa Maria Goretti,terreno,venda,1648.9,1354.8,1845.7,14,,dezembro/2026
+Porto Alegre,Santa Tereza,terreno,venda,735.1,581.6,1484.8,21,,dezembro/2026
+Porto Alegre,Santana,terreno,venda,1888.6,1693.0,2624.5,12,,dezembro/2026
+Porto Alegre,Santo Antônio,terreno,venda,1097.7,920.5,1458.1,12,,dezembro/2026
+Porto Alegre,São Geraldo,terreno,venda,1919.2,1356.4,2029.9,9,,dezembro/2026
+Porto Alegre,São João,terreno,venda,2608.7,1636.7,2963.0,13,,dezembro/2026
+Porto Alegre,Sarandi,terreno,venda,1283.3,871.2,1596.7,25,,dezembro/2026
+Porto Alegre,Serraria,terreno,venda,414.6,322.5,606.7,6,,dezembro/2026
+Porto Alegre,Sétimo Céu,terreno,venda,1241.6,1022.2,1423.9,16,,dezembro/2026
+Porto Alegre,Teresópolis,terreno,venda,772.9,485.1,944.0,20,,dezembro/2026
+Porto Alegre,Terraville,terreno,venda,732.4,629.8,1041.0,7,,dezembro/2026
+Porto Alegre,Tristeza,terreno,venda,1189.5,895.5,1567.4,47,,dezembro/2026
+Porto Alegre,Verdes Campos,terreno,venda,955.5,939.0,1221.3,5,,dezembro/2026
+Porto Alegre,Vila Assunção,terreno,venda,1257.7,1132.0,1489.6,8,,dezembro/2026
+Porto Alegre,Vila Conceição,terreno,venda,1004.0,748.8,1153.8,17,,dezembro/2026
+Porto Alegre,Vila Ipiranga,terreno,venda,1522.7,1302.2,2056.7,18,,dezembro/2026
+Porto Alegre,Vila Jardim,terreno,venda,1092.5,778.9,2045.8,31,,dezembro/2026
+Porto Alegre,Vila João Pessoa,terreno,venda,1039.9,844.7,1122.0,16,,dezembro/2026
+Porto Alegre,Vila Nova,terreno,venda,512.5,306.5,720.0,62,,dezembro/2026
+Porto Alegre,Vila São José,terreno,venda,815.6,635.2,967.2,6,,dezembro/2026
+Porto Alegre,Auxiliadora,sala,venda,5950.8,4313.7,9210.5,69,7.76,dezembro/2026
+Porto Alegre,Auxiliadora,sala,aluguel,38.5,28.0,50.9,61,7.76,dezembro/2026
+Porto Alegre,Azenha,sala,venda,3732.3,2836.7,4089.3,17,12.35,dezembro/2026
+Porto Alegre,Azenha,sala,aluguel,38.4,24.8,43.7,18,12.35,dezembro/2026
+Porto Alegre,Bela Vista,sala,venda,9464.0,7079.9,13985.7,6,6.73,dezembro/2026
+Porto Alegre,Bela Vista,sala,aluguel,53.1,46.7,74.5,13,6.73,dezembro/2026
+Porto Alegre,Belém Novo,sala,aluguel,50.0,39.2,77.6,11,,dezembro/2026
+Porto Alegre,Boa Vista,sala,venda,7938.1,5846.7,13856.1,7,6.98,dezembro/2026
+Porto Alegre,Boa Vista,sala,aluguel,46.2,33.5,68.0,8,6.98,dezembro/2026
+Porto Alegre,Bom Fim,sala,venda,4839.6,3618.8,7097.0,40,6.67,dezembro/2026
+Porto Alegre,Bom Fim,sala,aluguel,26.9,20.0,34.8,36,6.67,dezembro/2026
+Porto Alegre,Camaquã,sala,aluguel,69.4,27.7,86.3,7,,dezembro/2026
+Porto Alegre,Cavalhada,sala,aluguel,42.0,30.0,61.2,24,,dezembro/2026
+Porto Alegre,Central Parque,sala,venda,7586.2,7273.8,7885.7,5,7.24,dezembro/2026
+Porto Alegre,Central Parque,sala,aluguel,45.8,44.3,50.0,7,7.24,dezembro/2026
+Porto Alegre,Centro Histórico,sala,venda,2957.4,2065.2,4210.0,292,8.12,dezembro/2026
+Porto Alegre,Centro Histórico,sala,aluguel,20.0,14.0,28.3,251,8.12,dezembro/2026
+Porto Alegre,Chácara das Pedras,sala,venda,16292.9,9938.3,19462.2,7,4.42,dezembro/2026
+Porto Alegre,Chácara das Pedras,sala,aluguel,60.0,40.2,91.2,11,4.42,dezembro/2026
+Porto Alegre,Cidade Baixa,sala,venda,6470.6,4134.5,8999.7,37,7.2,dezembro/2026
+Porto Alegre,Cidade Baixa,sala,aluguel,38.8,27.3,56.7,26,7.2,dezembro/2026
+Porto Alegre,Cristal,sala,venda,11158.2,9982.4,13597.6,32,6.4,dezembro/2026
+Porto Alegre,Cristal,sala,aluguel,59.5,40.2,84.4,25,6.4,dezembro/2026
+Porto Alegre,Cristo Redentor,sala,venda,6959.9,5662.9,8764.2,31,7.02,dezembro/2026
+Porto Alegre,Cristo Redentor,sala,aluguel,40.7,30.8,51.4,17,7.02,dezembro/2026
+Porto Alegre,Espírito Santo,sala,aluguel,32.7,30.0,37.1,5,,dezembro/2026
+Porto Alegre,Farroupilha,sala,venda,4895.8,4337.1,5957.2,7,7.21,dezembro/2026
+Porto Alegre,Farroupilha,sala,aluguel,29.4,26.8,52.1,8,7.21,dezembro/2026
+Porto Alegre,Floresta,sala,venda,4339.0,2941.2,6540.2,88,6.78,dezembro/2026
+Porto Alegre,Floresta,sala,aluguel,24.5,19.5,41.8,68,6.78,dezembro/2026
+Porto Alegre,Glória,sala,venda,10000.0,8035.1,11555.6,5,4.66,dezembro/2026
+Porto Alegre,Glória,sala,aluguel,38.8,24.8,55.1,18,4.66,dezembro/2026
+Porto Alegre,Higienópolis,sala,venda,6202.9,4749.8,8837.2,29,10.91,dezembro/2026
+Porto Alegre,Higienópolis,sala,aluguel,56.4,30.7,80.0,18,10.91,dezembro/2026
+Porto Alegre,Independência,sala,venda,7579.5,4633.6,10458.5,44,5.76,dezembro/2026
+Porto Alegre,Independência,sala,aluguel,36.4,27.4,53.1,27,5.76,dezembro/2026
+Porto Alegre,Ipanema,sala,aluguel,34.5,30.0,37.5,9,,dezembro/2026
+Porto Alegre,Jardim Botânico,sala,aluguel,40.9,30.7,45.0,7,,dezembro/2026
+Porto Alegre,Jardim Itu,sala,aluguel,44.0,41.7,45.8,5,,dezembro/2026
+Porto Alegre,Jardim Lindóia,sala,venda,8030.4,6670.4,8788.5,26,6.07,dezembro/2026
+Porto Alegre,Jardim Lindóia,sala,aluguel,40.6,36.3,44.6,5,6.07,dezembro/2026
+Porto Alegre,Menino Deus,sala,venda,6900.0,5225.0,8852.5,73,5.79,dezembro/2026
+Porto Alegre,Menino Deus,sala,aluguel,33.3,22.2,57.1,37,5.79,dezembro/2026
+Porto Alegre,Moinhos de Vento,sala,venda,7450.7,4993.4,10000.0,78,6.44,dezembro/2026
+Porto Alegre,Moinhos de Vento,sala,aluguel,40.0,32.8,51.1,57,6.44,dezembro/2026
+Porto Alegre,Mont Serrat,sala,venda,6886.8,3365.1,14464.6,21,7.39,dezembro/2026
+Porto Alegre,Mont Serrat,sala,aluguel,42.4,34.0,75.6,6,7.39,dezembro/2026
+Porto Alegre,Navegantes,sala,venda,2963.0,2000.0,3360.0,5,8.38,dezembro/2026
+Porto Alegre,Navegantes,sala,aluguel,20.7,17.9,27.5,12,8.38,dezembro/2026
+Porto Alegre,Nonoai,sala,aluguel,30.6,30.3,33.2,6,,dezembro/2026
+Porto Alegre,Partenon,sala,venda,5888.3,3248.6,7612.9,8,6.89,dezembro/2026
+Porto Alegre,Partenon,sala,aluguel,33.8,22.5,45.4,11,6.89,dezembro/2026
+Porto Alegre,Passo da Areia,sala,venda,3571.4,2767.1,5714.3,85,6.99,dezembro/2026
+Porto Alegre,Passo da Areia,sala,aluguel,20.8,15.5,33.2,35,6.99,dezembro/2026
+Porto Alegre,Petrópolis,sala,venda,5322.9,3750.0,7337.8,94,9.69,dezembro/2026
+Porto Alegre,Petrópolis,sala,aluguel,43.0,25.5,60.0,95,9.69,dezembro/2026
+Porto Alegre,Praia de Belas,sala,venda,9966.7,7711.0,11703.6,59,8.25,dezembro/2026
+Porto Alegre,Praia de Belas,sala,aluguel,68.5,52.3,85.4,51,8.25,dezembro/2026
+Porto Alegre,Restinga,sala,aluguel,35.3,31.6,42.9,8,,dezembro/2026
+Porto Alegre,Rio Branco,sala,venda,5282.3,4543.5,8294.9,47,6.27,dezembro/2026
+Porto Alegre,Rio Branco,sala,aluguel,27.6,23.5,35.1,30,6.27,dezembro/2026
+Porto Alegre,Santa Maria Goretti,sala,venda,6146.1,4831.1,9013.9,8,4.96,dezembro/2026
+Porto Alegre,Santa Maria Goretti,sala,aluguel,25.4,22.3,35.2,7,4.96,dezembro/2026
+Porto Alegre,Santana,sala,venda,9537.1,5892.1,14287.5,58,7.34,dezembro/2026
+Porto Alegre,Santana,sala,aluguel,58.3,33.3,68.8,21,7.34,dezembro/2026
+Porto Alegre,Santo Antônio,sala,aluguel,29.5,25.5,36.0,5,,dezembro/2026
+Porto Alegre,São Geraldo,sala,venda,4300.0,2522.9,7013.4,14,7.06,dezembro/2026
+Porto Alegre,São Geraldo,sala,aluguel,25.3,20.0,31.8,20,7.06,dezembro/2026
+Porto Alegre,São João,sala,venda,4210.5,3000.0,6980.0,29,6.53,dezembro/2026
+Porto Alegre,São João,sala,aluguel,22.9,18.4,34.0,45,6.53,dezembro/2026
+Porto Alegre,São Sebastião,sala,venda,7836.6,6138.0,10869.0,18,8.13,dezembro/2026
+Porto Alegre,São Sebastião,sala,aluguel,53.1,39.7,57.1,12,8.13,dezembro/2026
+Porto Alegre,Sarandi,sala,venda,10366.3,5302.0,10793.2,12,3.45,dezembro/2026
+Porto Alegre,Sarandi,sala,aluguel,29.8,22.1,40.0,20,3.45,dezembro/2026
+Porto Alegre,Teresópolis,sala,venda,6044.1,3650.4,11622.5,14,9.35,dezembro/2026
+Porto Alegre,Teresópolis,sala,aluguel,47.1,41.4,55.4,8,9.35,dezembro/2026
+Porto Alegre,Três Figueiras,sala,venda,6870.9,5406.0,9098.7,18,11.2,dezembro/2026
+Porto Alegre,Três Figueiras,sala,aluguel,64.1,39.4,86.1,12,11.2,dezembro/2026
+Porto Alegre,Tristeza,sala,venda,7574.6,5086.5,10243.5,32,9.3,dezembro/2026
+Porto Alegre,Tristeza,sala,aluguel,58.7,36.4,77.4,43,9.3,dezembro/2026
+Porto Alegre,Vila Ipiranga,sala,aluguel,59.4,40.0,64.3,5,,dezembro/2026
+Porto Alegre,Vila Nova,sala,aluguel,31.1,25.7,42.2,6,,dezembro/2026
+Porto Alegre,Anchieta,galpao,venda,2000.0,1648.4,2851.7,25,9.0,dezembro/2026
+Porto Alegre,Anchieta,galpao,aluguel,15.0,10.6,19.5,30,9.0,dezembro/2026
+Porto Alegre,Cavalhada,galpao,venda,3222.2,2500.6,4450.8,7,,dezembro/2026
+Porto Alegre,Centro Histórico,galpao,venda,2735.6,1744.5,3359.0,16,13.16,dezembro/2026
+Porto Alegre,Centro Histórico,galpao,aluguel,30.0,8.3,30.0,5,13.16,dezembro/2026
+Porto Alegre,Cristal,galpao,venda,2705.1,1770.6,5820.2,10,,dezembro/2026
+Porto Alegre,Cristo Redentor,galpao,venda,3390.8,2981.7,5714.3,9,7.5,dezembro/2026
+Porto Alegre,Cristo Redentor,galpao,aluguel,21.2,19.3,26.3,7,7.5,dezembro/2026
+Porto Alegre,Farrapos,galpao,venda,1916.5,1820.4,2112.9,6,8.33,dezembro/2026
+Porto Alegre,Farrapos,galpao,aluguel,13.3,12.5,16.4,5,8.33,dezembro/2026
+Porto Alegre,Floresta,galpao,venda,2122.5,1676.0,2902.2,39,8.42,dezembro/2026
+Porto Alegre,Floresta,galpao,aluguel,14.9,11.5,18.3,20,8.42,dezembro/2026
+Porto Alegre,Glória,galpao,venda,1383.4,1320.9,1562.5,5,,dezembro/2026
+Porto Alegre,Humaitá,galpao,venda,2352.9,2018.9,2527.0,7,7.96,dezembro/2026
+Porto Alegre,Humaitá,galpao,aluguel,15.6,13.6,20.1,16,7.96,dezembro/2026
+Porto Alegre,Jardim Botânico,galpao,venda,3311.2,2969.6,4759.7,8,,dezembro/2026
+Porto Alegre,Jardim Floresta,galpao,venda,2188.8,1929.2,2557.0,8,,dezembro/2026
+Porto Alegre,Jardim Itu,galpao,venda,3638.3,2867.4,4992.5,6,3.69,dezembro/2026
+Porto Alegre,Jardim Itu,galpao,aluguel,11.2,10.3,29.1,5,3.69,dezembro/2026
+Porto Alegre,Jardim São Pedro,galpao,venda,2308.8,2200.3,2575.8,5,,dezembro/2026
+Porto Alegre,Menino Deus,galpao,venda,3615.9,2213.1,5000.0,5,,dezembro/2026
+Porto Alegre,Navegantes,galpao,venda,2842.4,2274.6,3584.2,45,6.92,dezembro/2026
+Porto Alegre,Navegantes,galpao,aluguel,16.4,13.0,22.0,32,6.92,dezembro/2026
+Porto Alegre,Partenon,galpao,venda,2490.3,1910.4,3062.7,24,14.22,dezembro/2026
+Porto Alegre,Partenon,galpao,aluguel,29.5,20.0,40.0,13,14.22,dezembro/2026
+Porto Alegre,Passo da Areia,galpao,venda,4069.5,3221.2,6149.4,5,,dezembro/2026
+Porto Alegre,Petrópolis,galpao,venda,3751.9,3197.1,4661.2,10,,dezembro/2026
+Porto Alegre,Rubem Berta,galpao,venda,1801.2,1575.9,2386.0,7,8.73,dezembro/2026
+Porto Alegre,Rubem Berta,galpao,aluguel,13.1,8.9,13.8,5,8.73,dezembro/2026
+Porto Alegre,Santa Maria Goretti,galpao,venda,2388.5,1761.8,3538.5,21,7.03,dezembro/2026
+Porto Alegre,Santa Maria Goretti,galpao,aluguel,14.0,10.0,21.3,11,7.03,dezembro/2026
+Porto Alegre,Santa Rosa de Lima,galpao,aluguel,17.4,7.8,23.4,8,,dezembro/2026
+Porto Alegre,Santana,galpao,venda,3658.5,2863.1,4926.5,7,,dezembro/2026
+Porto Alegre,São Geraldo,galpao,venda,2300.2,1840.5,2881.4,30,10.02,dezembro/2026
+Porto Alegre,São Geraldo,galpao,aluguel,19.2,14.4,21.1,22,10.02,dezembro/2026
+Porto Alegre,São João,galpao,venda,2990.1,1691.5,3594.2,16,7.18,dezembro/2026
+Porto Alegre,São João,galpao,aluguel,17.9,13.4,19.7,14,7.18,dezembro/2026
+Porto Alegre,São Sebastião,galpao,aluguel,36.4,24.2,38.4,5,,dezembro/2026
+Porto Alegre,Sarandi,galpao,venda,2743.1,2117.8,3921.1,51,7.7,dezembro/2026
+Porto Alegre,Sarandi,galpao,aluguel,17.6,14.0,19.0,35,7.7,dezembro/2026
+Porto Alegre,Tristeza,galpao,venda,3736.0,1740.1,5378.1,7,,dezembro/2026
+Porto Alegre,Vila Jardim,galpao,venda,3347.5,2177.3,5574.6,6,,dezembro/2026

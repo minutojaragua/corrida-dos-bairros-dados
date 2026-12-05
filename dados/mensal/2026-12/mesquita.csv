@@ -1,0 +1,11 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Mesquita,Bnh,casa,venda,2550.0,2083.3,3583.3,10,,dezembro/2026
+Mesquita,Centro,casa,venda,2583.3,1881.0,3600.0,17,,dezembro/2026
+Mesquita,Coréia,casa,venda,2970.1,1622.8,3523.8,7,,dezembro/2026
+Mesquita,Cosmorama,casa,venda,4461.5,2687.5,5500.0,9,,dezembro/2026
+Mesquita,Edson Passos,casa,venda,3300.0,1806.3,4205.6,7,,dezembro/2026
+Mesquita,Juscelino,casa,venda,2378.0,2281.2,2826.3,6,,dezembro/2026
+Mesquita,Santa Terezinha,casa,venda,1555.6,1225.0,2295.0,7,,dezembro/2026
+Mesquita,Vila Emil,casa,venda,2400.0,1895.0,3148.5,11,,dezembro/2026
+Mesquita,Centro,apartamento,venda,3333.3,3000.0,4300.0,9,,dezembro/2026
+Mesquita,Centro,sala,aluguel,46.6,37.0,53.7,10,,dezembro/2026
